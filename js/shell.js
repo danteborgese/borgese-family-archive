@@ -22,6 +22,23 @@ export function setTheme(color) {
   if (theme) theme.setAttribute("content", color);
 }
 
+const nav = document.querySelector(".top nav");
+if (nav && !document.querySelector("#nav-menu")) {
+  const menu = document.createElement("button");
+  menu.id = "nav-menu";
+  menu.type = "button";
+  menu.className = "nav-toggle";
+  menu.textContent = "Menu";
+  menu.setAttribute("aria-expanded", "false");
+  menu.setAttribute("aria-controls", "site-nav");
+  nav.id = "site-nav";
+  nav.before(menu);
+  menu.addEventListener("click", () => {
+    const open = nav.classList.toggle("is-open");
+    menu.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+}
+
 document.querySelector("#open-search")?.addEventListener("click", openSearch);
 
 function openSearch() {

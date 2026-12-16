@@ -1019,5 +1019,70 @@
       "pierino-saracco"
     ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-woods-hole-visit-1958",
+    "sort": 19580701,
+    "yearLabel": "Summer 1958",
+    "kind": "family",
+    "title": "Elisa and Giovanni visit Woods Hole",
+    "text": "Nana said that in the summer of 1958 her mother and father came for a weekend. The family met them at the train by the Steamship Authority. They stayed in a rooming house facing the Coast Guard station. She said, \"my mother and father came to visit us for a weekend.\" This is a family story. It does not add a birthday.",
+    "confidence": "family-story",
+    "sourceIds": [
+      "src-podcast-ep3"
+    ],
+    "personIds": [
+      "elisa-mariotti",
+      "giovanni-saracco",
+      "thomas-borgese"
+    ]
+  },
+  {
+    "id": "tl-blackout-1965",
+    "sort": 19651109,
+    "yearLabel": "November 1965",
+    "kind": "family",
+    "title": "Elisa in the 1965 blackout",
+    "text": "The Falmouth Enterprise obituary says that during the November 1965 blackout Elisa was stranded for five hours in a subway, pulled out through a manhole, and hitchhiked home. In episode 5 Nana said she was working in the Garment District, was in the tunnel five hours, was pulled out through a manhole in Long Island City, and reached Forest Hills at 11:00. She said, \"she was in that Tunnel 5 hours before Rescuers came.\" The obituary and the podcast are both cited.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-falmouth-elisa-2010",
+      "src-podcast-ep5"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ]
+  },
+  {
+    "id": "tl-wtc-2001",
+    "sort": 20010911,
+    "yearLabel": "11 September 2001",
+    "kind": "family",
+    "title": "A call from Italy after 9/11",
+    "text": "Nana said that on 11 September 2001 she and Tom were at a doctor's appointment in Manhattan. Rosalía and her husband had dined with them at a restaurant on top of the World Trade Center during a honeymoon visit. The next day Rosalía's mother called from Italy to ask if they were all right. Rosalía is living, so this line is the name only. Nana first said \"a cousin in Italy,\" then named Rosalía. She said, \"rosalia's mother called me.\"",
+    "confidence": "family-story",
+    "sourceIds": [
+      "src-podcast-ep5"
+    ],
+    "personIds": [
+      "thomas-borgese",
+      "rosalia-ocello"
+    ]
+  },
+  {
+    "id": "tl-epiphany",
+    "sort": 90000020,
+    "undated": true,
+    "yearLabel": "Year not remembered",
+    "kind": "family",
+    "title": "The tree stayed up until Epiphany",
+    "text": "Nana said that when she was a child the Christmas tree went up a day or two before Christmas and stayed until 6 January, Epiphany. Her mother told her that, as a little girl, presents were given on 6 January, not on Christmas Day. No year is attached to the custom. She said, \"we also always kept it up until January 6th which is Epiphany.\"",
+    "confidence": "family-story",
+    "sourceIds": [
+      "src-podcast-holiday"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ]
   }
 ]

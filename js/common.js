@@ -29,7 +29,8 @@ export function pill(confidence) {
     possible: "Possible",
     "family-story": "Family story",
     history: "History",
-    living: "Living"
+    living: "Living",
+    podcast: "Oral history (podcast)"
   };
   const tips = {
     confirmed: "A record says this.",
@@ -37,7 +38,8 @@ export function pill(confidence) {
     possible: "A record might name this person. The image was not opened, or the reading is uncertain. Weaker than Likely.",
     "family-story": "Told by Nana or written in a relative's tree. Not proved by a record we have opened.",
     history: "Well-known history, to show the times. Not a family fact.",
-    living: "This person is living, or may be. We show a name only."
+    living: "This person is living, or may be. We show a name only.",
+    podcast: "Nana talking with Dante on YouTube. A family story, not a record, unless a record is cited with it."
   };
   const span = document.createElement("span");
   span.className = `pill pill-${confidence}`;

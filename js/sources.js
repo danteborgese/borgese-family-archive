@@ -62,6 +62,7 @@ function yearsIn(source) {
 
 function bucket(source) {
   const text = `${source.title} ${source.covers || ""}`.toLowerCase();
+  if (source.kind === "podcast") return "podcast";
   if (source.kind === "story") return "story";
   if (source.kind === "history") return "history";
   if (/obituar|newspaper|enterprise|daily news/.test(text)) return "newspaper";
@@ -100,7 +101,8 @@ function draw(data) {
       when.textContent = year;
       article.appendChild(when);
     }
-    article.appendChild(pill(source.kind === "story" ? "family-story" : source.kind === "history" ? "history" : "confirmed"));
+    const mark = source.kind === "story" ? "family-story" : source.kind === "history" ? "history" : source.kind === "podcast" ? "podcast" : "confirmed";
+    article.appendChild(pill(mark));
     const h = document.createElement("h3");
     h.textContent = source.title;
     article.appendChild(h);

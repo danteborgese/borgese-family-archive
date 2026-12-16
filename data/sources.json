@@ -537,5 +537,47 @@
     "url": "",
     "covers": "35 photos of the town cemetery. No stone in the set names Saracco, Palmerina, Palmarina, or Giovanni Saracco. None is proven to be our family.",
     "kind": "record"
+  },
+  {
+    "id": "src-podcast-ep2",
+    "title": "Breakfast with Nana, episode 2, Career, Education, Teaching (YouTube, uploaded 5 September 2024)",
+    "url": "https://youtu.be/CMMEK5L47no",
+    "covers": "oral history. Dante asks and Nana answers. Uploaded English captions. Upload date 5 September 2024.",
+    "kind": "podcast"
+  },
+  {
+    "id": "src-podcast-ep3",
+    "title": "Breakfast with Nana, episode 3, Woods Hole, Community, Friendship (YouTube, uploaded 5 September 2024)",
+    "url": "https://youtu.be/pR397qOv3m0",
+    "covers": "oral history. Dante asks and Nana answers. Uploaded English captions. Upload date 5 September 2024.",
+    "kind": "podcast"
+  },
+  {
+    "id": "src-podcast-ep4",
+    "title": "Breakfast with Nana, episode 4, WW2, Overcoming Prejudice (YouTube, uploaded 24 September 2024)",
+    "url": "https://youtu.be/S3F1B7vPMyY",
+    "covers": "oral history. Dante asks and Nana answers. Uploaded English captions. Upload date 24 September 2024.",
+    "kind": "podcast"
+  },
+  {
+    "id": "src-podcast-ep5",
+    "title": "Breakfast with Nana, episode 5, Surviving Blackouts, 9/11, Family Traditions (YouTube, uploaded 1 October 2024)",
+    "url": "https://youtu.be/-fDU4qgpLS4",
+    "covers": "oral history. Dante asks and Nana answers. Uploaded English captions. Upload date 1 October 2024.",
+    "kind": "podcast"
+  },
+  {
+    "id": "src-podcast-live",
+    "title": "Live with No Regrets, Breakfast with Nana (YouTube, uploaded 22 October 2024)",
+    "url": "https://youtu.be/7n_GKS4Ty1Y",
+    "covers": "oral history. Dante asks and Nana answers. Uploaded English captions. Upload date 22 October 2024.",
+    "kind": "podcast"
+  },
+  {
+    "id": "src-podcast-holiday",
+    "title": "Breakfast with Nana, Holiday Special (YouTube, uploaded 4 January 2025)",
+    "url": "https://youtu.be/YDgsYOMEG3g",
+    "covers": "oral history. Dante asks and Nana answers. YouTube auto-captions, so a word may be off. The episode says it was recorded on 18 December. Upload date 4 January 2025.",
+    "kind": "podcast"
   }
 ]

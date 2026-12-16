@@ -423,6 +423,17 @@
           "src-enrico-death-1939"
         ],
         "conflict": true
+      },
+      {
+        "label": "When she was 11, as she remembers it",
+        "value": "Nana said of her mother's father, \"I think he passed away when I was 11 years old.\" She hedges. Andrew Borgese's Ancestry tree says Enrico died 12 May 1939, and a New York City death index gives that day. The index image has not been fully opened. Her memory and the index day both stay. This page does not use her birth year, and it does not turn \"when I was 11\" into a calendar year.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep4",
+          "src-andrew-tree",
+          "src-ancestry-enrico-death"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -439,6 +450,16 @@
         "sourceIds": [
           "src-nana-call"
         ]
+      },
+      {
+        "quote": "I think he passed away when I was 11 years old",
+        "context": "Nana, on her mother's father. Episode 4. The Ancestry tree and a death index say 12 May 1939. Both stay. Her birth year is not written here.",
+        "sourceIds": [
+          "src-podcast-ep4",
+          "src-ancestry-enrico-death"
+        ],
+        "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=291",
+        "when": "about 4:51"
       }
     ]
   },
@@ -687,10 +708,11 @@
       },
       {
         "label": "The 1965 blackout",
-        "value": "The obituary says she told this story. During the November 1965 blackout she was stranded for five hours in a subway, pulled out through a manhole, and hitchhiked home. This is her story as the paper reported it.",
+        "value": "The Falmouth Enterprise obituary, 31 August 2010, says that during the November 1965 blackout she was stranded for five hours in a subway, pulled out through a manhole, and hitchhiked home. In episode 5 Nana told the same story in more detail: Elisa was working in the Garment District, was in the tunnel five hours, was pulled out through a manhole in Long Island City, got a lift, and reached home in Forest Hills at 11:00. Nana said, \"she was in that Tunnel 5 hours before Rescuers came.\" The obituary and the podcast tell the same event. Both are cited.",
         "confidence": "confirmed",
         "sourceIds": [
-          "src-falmouth-elisa-2010"
+          "src-falmouth-elisa-2010",
+          "src-podcast-ep5"
         ]
       },
       {
@@ -728,6 +750,30 @@
           "src-elisa-petition-1942"
         ],
         "conflict": true
+      },
+      {
+        "label": "Presents on Epiphany",
+        "value": "Nana said that when she was a child the Christmas tree stayed up until 6 January, Epiphany. Her mother told her that, as a little girl in Italy, presents were given on 6 January, not on Christmas Day. Nana said, \"my mother tells me that when she was a little little girl no one got presents on Christmas day all the presents were given on the 6th of January.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-holiday"
+        ]
+      },
+      {
+        "label": "A favorite aunt in northern Italy",
+        "value": "Nana said her mother had a favored aunt in northern Italy during the Second World War. They exchanged letters. Elisa sent coffee and clothing. The aunt is not named. Nana also spoke of Auntie Madeline, her mother's aunt, who had died. The podcast does not say these are the same woman, so both stay. Nana said, \"my mother had a very favored Aunt who was in Italy at the time of the war.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep4"
+        ]
+      },
+      {
+        "label": "A weekend in Woods Hole, 1958",
+        "value": "Nana said that in the summer of 1958 her mother and father came for a weekend. The family met them at the train by the Steamship Authority. They stayed in a rooming house facing the Coast Guard station. This is a family story about that visit. It does not add a birthday.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep3"
+        ]
       }
     ],
     "stories": [
@@ -763,6 +809,34 @@
         ],
         "when": "about 50:23",
         "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=3023s"
+      },
+      {
+        "quote": "my mother tells me that when she was a little little girl no one got presents on Christmas day all the presents were given on the 6th of January",
+        "context": "Nana, on Elisa's childhood Christmases. Holiday Special. Auto-captions.",
+        "sourceIds": [
+          "src-podcast-holiday"
+        ],
+        "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=564",
+        "when": "about 9:24",
+        "captionNote": "Auto-captions. A word may be off."
+      },
+      {
+        "quote": "my mother had a very favored Aunt who was in Italy at the time of the war and um and they exchanged letters",
+        "context": "Nana, on Elisa's aunt during the war. Episode 4.",
+        "sourceIds": [
+          "src-podcast-ep4"
+        ],
+        "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1024",
+        "when": "about 17:04"
+      },
+      {
+        "quote": "when I came here in 1958 during the summer my mother and father came to visit us for a weekend and they we met them at the railroad right at the Steamship Authority",
+        "context": "Nana, on Elisa and Giovanni visiting Woods Hole. Episode 3.",
+        "sourceIds": [
+          "src-podcast-ep3"
+        ],
+        "url": "https://www.youtube.com/watch?v=pR397qOv3m0&t=284",
+        "when": "about 4:44"
       }
     ]
   },
@@ -1275,7 +1349,11 @@
       },
       {
         "label": "Birth act, 1903",
-        "imageIds": ["img-act-top", "img-act-bottom", "img-act-extract"],
+        "imageIds": [
+          "img-act-top",
+          "img-act-bottom",
+          "img-act-extract"
+        ],
         "value": "The act was registered at 10 in the morning on 7 June 1903, in the town hall of Castelnuovo Belbo, before Francesco Beri (the surname is a little uncertain), secretary delegated by the mayor. Angelo Saracco, son of the late Francesco, age 33, a blacksmith, living in town, declared a male child born at 1:30 a.m. on 4 June 1903. The house is written as Via Giovanni Maraldi, number 12. Maraldi is uncertain. The mother is Palmerina Soave, a housewife, his wife, living with him. The child was named Giovanni. Witnesses: Giovanni Delponte, 43, a surveyor, and Menotti Rattazzi (that surname is uncertain), about 37, a shopkeeper. Both lived in town. Angelo, the witnesses, and the officer signed. The multilingual extract says SARACCO Giovanni, male, born 04/06/1903 at Castelnuovo Belbo, father SARACCO Angelo, mother SOAVE Palmerina, with no annotations. The act does not name Palmerina's father.",
         "confidence": "confirmed",
         "sourceIds": [
@@ -1337,6 +1415,35 @@
           "src-nana-video"
         ],
         "conflict": true
+      },
+      {
+        "label": "Restaurants, hotels, and catering",
+        "value": "Nana said that when she was very young her father was in a restaurant. Later he worked in a nightclub. After the nightclub he had restaurants and hotels, and catering. Dante said her father was managing the restaurant, and she did not correct him. In another episode a lawyer who had been a customer of her father \"in the restaurant\" called about speech therapy. The nightclub Leon and Eddie's, already on this page, stays. The 1940 census index still lists him as a waiter. The later restaurants, hotels, and catering are her memory. She said, \"after the nightclub he did go in he did have restaurants and hotels as well.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-holiday",
+          "src-podcast-ep4",
+          "src-podcast-live",
+          "src-nana-video"
+        ]
+      },
+      {
+        "label": "Cooking, dancing, and opera",
+        "value": "Nana said her father loved to cook and did the cooking on his day off. He taught her to cook and to shop. He liked smoked fish, lox, lobster, clams, frogs' legs, and calf's brains. He loved opera and symphonies and listened to opera on the radio on Saturdays. He liked to sing and was a good dancer. He taught her to dance. Their first dance was a polka, then the waltz or the mazurka. She said, \"the first dance I ever danced was with my father, and it was a polka.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep5",
+          "src-podcast-live"
+        ]
+      },
+      {
+        "label": "French, and Swiss friends",
+        "value": "Nana said her father came from very northern Italy, near the French border, and could speak French. His close friends were Swiss. At home they spoke French with her when they learned she was studying it. She asked one of them whether she had an accent. He said there was very little. This agrees with her earlier memory that the town was near France. The Swiss friends are new. She said, \"my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep4",
+          "src-nana-call"
+        ]
       }
     ],
     "stories": [
@@ -1365,6 +1472,34 @@
         ],
         "when": "about 34:01",
         "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=2041s"
+      },
+      {
+        "quote": "after the nightclub he did go in he did have restaurants and hotels as well you know so caterings and such",
+        "context": "Nana, on Giovanni's work after the nightclub. Holiday Special. Auto-captions.",
+        "sourceIds": [
+          "src-podcast-holiday"
+        ],
+        "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=635",
+        "when": "about 10:35",
+        "captionNote": "Auto-captions. A word may be off."
+      },
+      {
+        "quote": "the first dance I ever danced was with my father, and it was a polka.",
+        "context": "Nana, on learning to dance from Giovanni. Live with No Regrets.",
+        "sourceIds": [
+          "src-podcast-live"
+        ],
+        "url": "https://www.youtube.com/watch?v=7n_GKS4Ty1Y&t=2834",
+        "when": "about 47:14"
+      },
+      {
+        "quote": "my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss",
+        "context": "Nana, on Giovanni and French. Episode 4.",
+        "sourceIds": [
+          "src-podcast-ep4"
+        ],
+        "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1440",
+        "when": "about 24:00"
       }
     ]
   },
@@ -1598,6 +1733,18 @@
           "sourceIds": [
             "src-andrew-tree"
           ]
+        },
+        {
+          "date": "December 18",
+          "detail": "Family story. In the holiday episode Dante said December 18 was Grandpa's birthday, and Nana agreed it was Tom's father, Paul. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree also says 18 December 1895. The draft card, the 1938 petition, and the Social Security index say 15 December 1895. The tree and the podcast are not the draft card. Both days stay.",
+          "confidence": "family-story",
+          "sourceIds": [
+            "src-podcast-holiday",
+            "src-andrew-tree",
+            "src-draft-1942",
+            "src-petition-1938",
+            "src-ssdi-paul"
+          ]
         }
       ]
     },
@@ -1734,6 +1881,19 @@
         "sourceIds": [
           "src-ancestry-paul-1961"
         ]
+      },
+      {
+        "label": "December 18, as the family remembers it",
+        "value": "Dante said, \"December 18th was Grandpa's birthday,\" and Nana agreed it was Tom's father, Paul. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree says 18 December 1895. The World War II draft card, the 1938 naturalization petition, and the Social Security Death Index say 15 December 1895. The memory and the records are both kept.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-holiday",
+          "src-andrew-tree",
+          "src-draft-1942",
+          "src-petition-1938",
+          "src-ssdi-paul"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -1750,6 +1910,19 @@
         "sourceIds": [
           "src-nana-call"
         ]
+      },
+      {
+        "quote": "December 18th was Grandpa's birthday",
+        "context": "Dante, and Nana agreed it was Tom's father, Paul. Holiday Special. Auto-captions. The draft card, the petition, and the Social Security index say 15 December 1895.",
+        "sourceIds": [
+          "src-podcast-holiday",
+          "src-draft-1942",
+          "src-petition-1938",
+          "src-ssdi-paul"
+        ],
+        "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=494",
+        "when": "about 8:14",
+        "captionNote": "Auto-captions. A word may be off. The records and this memory do not agree. Both stay."
       }
     ]
   },
@@ -1930,9 +2103,46 @@
           "src-ancestry-census-1920-farinella",
           "src-ancestry-census-1940-borgese"
         ]
+      },
+      {
+        "label": "The southern naming tradition",
+        "value": "Nana said Tom's family, from the south, followed a naming order: the first son for the father's father, the first daughter for the father's mother, then the mother's parents. Her own northern family did not. By that order the first daughter would have been Josephine, after Tom's mother. Nana said the mother-in-law offered to give up the tradition if the baby were named for a child in her sister's family who had died at three or four, named Joanne. Nana did not want to name a child after a child who had died. The name they used was Joan. Joan is living, so this line is the name only. Nana said, \"his mother's name was Josephine\" and \"that how she came to be named Joan.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep5"
+        ]
+      },
+      {
+        "label": "Holiday cooking with her sisters",
+        "value": "Nana said the holiday meal was made by her mother-in-law and her sisters. She said, \"there were five women in the family\" and \"my mother-in-law was a great cook.\" Tom's family gathered for Christmas Eve and Christmas Day, about 25 people. This matches Nana's earlier list of five daughters. It does not add a new sister.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-holiday",
+          "src-nana-call"
+        ]
       }
     ],
-    "stories": []
+    "stories": [
+      {
+        "quote": "his mother's name was Josephine",
+        "context": "Nana, on the naming tradition in Tom's family. Episode 5.",
+        "sourceIds": [
+          "src-podcast-ep5"
+        ],
+        "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2489",
+        "when": "about 41:29"
+      },
+      {
+        "quote": "all the all of the women my my mother-in-law and her sisters",
+        "context": "Nana, on who cooked the holiday meal. Holiday Special. Auto-captions.",
+        "sourceIds": [
+          "src-podcast-holiday"
+        ],
+        "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=821",
+        "when": "about 13:41",
+        "captionNote": "Auto-captions. A word may be off."
+      }
+    ]
   },
   {
     "id": "francis-farinella",
@@ -2281,6 +2491,30 @@
           "src-ancestry-tom-cemetery",
           "src-numident-tom"
         ]
+      },
+      {
+        "label": "A fight over a promotion",
+        "value": "Nana said Tom was held back from full professor. He had a heart attack then and recovered. He became a full professor with the backing of the chemistry department. He led a group for over ten years. She said a suit against the City University, with 13 plaintiffs, was heard by Judge Constance Baker Motley, and that they won. The caption once says \"defendants.\" She means plaintiffs. She has framed his letter to his board saying he was retiring as president of the higher education and legal fund. The letter has not been photographed. She said, \"he had a heart attack as a matter of fact at that time but he recuperated.\"",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep4"
+        ]
+      },
+      {
+        "label": "A framed photograph with Jesse",
+        "value": "Nana said she keeps a framed snapshot of Tom walking hand in hand with Jesse, seen from behind. Jesse is living, so this line is the name only. The photograph has not been scanned.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep5"
+        ]
+      },
+      {
+        "label": "Holiday dinners",
+        "value": "Nana said Tom's family always gathered for the holidays, Christmas Eve and Christmas Day, about 25 people at tables put together. The meal was cooked by Josephine and her sisters.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-holiday"
+        ]
       }
     ],
     "stories": [
@@ -2290,6 +2524,24 @@
         "sourceIds": [
           "src-nana-call"
         ]
+      },
+      {
+        "quote": "he had a heart attack as a matter of fact at that time but he recuperated",
+        "context": "Nana, on the years Tom was held back from full professor. Episode 4.",
+        "sourceIds": [
+          "src-podcast-ep4"
+        ],
+        "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=2038",
+        "when": "about 33:58"
+      },
+      {
+        "quote": "I have a picture here on one of the uh tables",
+        "context": "Nana, on a framed snapshot of Tom and Jesse. Episode 5. No age is copied here.",
+        "sourceIds": [
+          "src-podcast-ep5"
+        ],
+        "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2315",
+        "when": "about 38:35"
       }
     ]
   },
@@ -2397,7 +2649,7 @@
     "displayName": "Rosalia Ocello",
     "alsoKnownAs": [
       "Rosalia Tubiolo",
-      "Rosalía",
+      "Rosal\u00eda",
       "Rosalie"
     ],
     "living": true,
@@ -2577,5 +2829,58 @@
       }
     ],
     "stories": []
+  },
+  {
+    "id": "auntie-madeline",
+    "displayName": "Auntie Madeline",
+    "alsoKnownAs": [
+      "Madeline"
+    ],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Dante called her Auntie Madeline, his mother's aunt. Nana said she had died. The podcast does not say whether she was a sister of Enrico Mariotti or of Maria Della Costanza.",
+    "birth": null,
+    "death": {
+      "date": "Before the 2024 interview",
+      "place": "Not named.",
+      "confidence": "family-story",
+      "sourceIds": [
+        "src-podcast-ep2"
+      ],
+      "note": "Nana said she passed away quite a while ago. No day and no place."
+    },
+    "facts": [
+      {
+        "label": "Elisa's aunt, side unknown",
+        "value": "Dante called her \"your mother's aunt.\" Nana agreed: \"yes auntie madlin.\" The captions also hear madine. She lived next door to Leticia Robichek, a Board of Education speech supervisor, and knew her well. Nana said she had died quite a while before the interview. Which side of Elisa's family she belongs to is not said. A favorite aunt in northern Italy, on Elisa's page, is not stated to be the same woman.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-podcast-ep2"
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "quote": "yes auntie madlin auntie madlin",
+        "context": "Nana, after Dante called her his mother's aunt. Episode 2. The captions hear madlin.",
+        "sourceIds": [
+          "src-podcast-ep2"
+        ],
+        "url": "https://www.youtube.com/watch?v=CMMEK5L47no&t=4025",
+        "when": "about 67:05",
+        "captionNote": "Uploaded captions. The name is heard as madlin and madine. We spell Madeline."
+      }
+    ]
+  },
+  {
+    "id": "jesse",
+    "displayName": "Jesse",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": [
+      "src-podcast-ep5"
+    ],
+    "blurb": "Living. Name only."
   }
 ]
