@@ -66,7 +66,16 @@ export function fillQuoted(parent, text, quotes) {
     link.rel = "noopener noreferrer";
     link.textContent = hit.text;
     parent.appendChild(link);
-    cursor = hit.end;
+    let after = hit.end;
+    if (source[after] === "\"" || source[after] === "”") after += 1;
+    if (after > hit.end) parent.append(document.createTextNode(source.slice(hit.end, after)));
+    if (hit.speakerVerified === false) {
+      const note = document.createElement("span");
+      note.className = "speaker-note";
+      note.textContent = " speaker not yet verified";
+      parent.appendChild(note);
+    }
+    cursor = after;
   }
   if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
 }

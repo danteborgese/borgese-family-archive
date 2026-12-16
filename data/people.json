@@ -438,12 +438,14 @@
           {
             "text": "I think he passed away when I was 11 years old",
             "at": 291,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           },
           {
             "text": "when I was 11",
             "at": 291,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           }
         ]
       }
@@ -473,7 +475,8 @@
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=291",
         "when": "about 4:51",
         "at": 291,
-        "quoteSourceId": "src-podcast-ep4"
+        "quoteSourceId": "src-podcast-ep4",
+        "speakerVerified": false
       }
     ]
   },
@@ -732,7 +735,8 @@
           {
             "text": "she was in that Tunnel 5 hours before Rescuers came",
             "at": 480,
-            "sourceId": "src-podcast-ep5"
+            "sourceId": "src-podcast-ep5",
+            "speakerVerified": false
           }
         ]
       },
@@ -783,7 +787,8 @@
           {
             "text": "my mother tells me that when she was a little little girl no one got presents on Christmas day all the presents were given on the 6th of January",
             "at": 564,
-            "sourceId": "src-podcast-holiday"
+            "sourceId": "src-podcast-holiday",
+            "speakerVerified": false
           }
         ]
       },
@@ -798,7 +803,8 @@
           {
             "text": "my mother had a very favored Aunt who was in Italy at the time of the war",
             "at": 1024,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           }
         ]
       },
@@ -855,7 +861,8 @@
         "when": "about 9:24",
         "captionNote": "Auto-captions. A word may be off.",
         "at": 564,
-        "quoteSourceId": "src-podcast-holiday"
+        "quoteSourceId": "src-podcast-holiday",
+        "speakerVerified": false
       },
       {
         "quote": "my mother had a very favored Aunt who was in Italy at the time of the war and um and they exchanged letters",
@@ -866,7 +873,8 @@
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1024",
         "when": "about 17:04",
         "at": 1024,
-        "quoteSourceId": "src-podcast-ep4"
+        "quoteSourceId": "src-podcast-ep4",
+        "speakerVerified": false
       },
       {
         "quote": "when I came here in 1958 during the summer my mother and father came to visit us for a weekend and they we met them at the railroad right at the Steamship Authority",
@@ -877,7 +885,8 @@
         "url": "https://www.youtube.com/watch?v=pR397qOv3m0&t=284",
         "when": "about 4:44",
         "at": 284,
-        "quoteSourceId": "src-podcast-ep3"
+        "quoteSourceId": "src-podcast-ep3",
+        "speakerVerified": false
       }
     ]
   },
@@ -1471,12 +1480,14 @@
           {
             "text": "after the nightclub he did go in he did have restaurants and hotels as well",
             "at": 635,
-            "sourceId": "src-podcast-holiday"
+            "sourceId": "src-podcast-holiday",
+            "speakerVerified": false
           },
           {
             "text": "in the restaurant",
             "at": 602,
-            "sourceId": "src-podcast-live"
+            "sourceId": "src-podcast-live",
+            "speakerVerified": false
           }
         ]
       },
@@ -1492,7 +1503,8 @@
           {
             "text": "the first dance I ever danced was with my father, and it was a polka.",
             "at": 2834,
-            "sourceId": "src-podcast-live"
+            "sourceId": "src-podcast-live",
+            "speakerVerified": false
           }
         ]
       },
@@ -1508,7 +1520,8 @@
           {
             "text": "my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss",
             "at": 1440,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           }
         ]
       }
@@ -1550,7 +1563,8 @@
         "when": "about 10:35",
         "captionNote": "Auto-captions. A word may be off.",
         "at": 635,
-        "quoteSourceId": "src-podcast-holiday"
+        "quoteSourceId": "src-podcast-holiday",
+        "speakerVerified": false
       },
       {
         "quote": "the first dance I ever danced was with my father, and it was a polka.",
@@ -1561,7 +1575,8 @@
         "url": "https://www.youtube.com/watch?v=7n_GKS4Ty1Y&t=2834",
         "when": "about 47:14",
         "at": 2834,
-        "quoteSourceId": "src-podcast-live"
+        "quoteSourceId": "src-podcast-live",
+        "speakerVerified": false
       },
       {
         "quote": "my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss",
@@ -1572,7 +1587,8 @@
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1440",
         "when": "about 24:00",
         "at": 1440,
-        "quoteSourceId": "src-podcast-ep4"
+        "quoteSourceId": "src-podcast-ep4",
+        "speakerVerified": false
       }
     ]
   },
@@ -1809,7 +1825,7 @@
         },
         {
           "date": "December 18",
-          "detail": "Family story. In the holiday episode Dante said December 18 was Grandpa's birthday, and Nana agreed it was Tom's father, Paul. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree also says 18 December 1895. The draft card, the 1938 petition, and the Social Security index say 15 December 1895. The tree and the podcast are not the draft card. Both days stay.",
+          "detail": "Family story. In the holiday episode Nana said December 18 was Grandpa's birthday, Tom's father, Paul. Dante has confirmed that this line is hers. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree also says 18 December 1895. The draft card, the 1938 petition, and the Social Security index say 15 December 1895. The tree and the podcast are not the draft card. Both days stay.",
           "confidence": "family-story",
           "sourceIds": [
             "src-podcast-holiday",
@@ -1957,7 +1973,7 @@
       },
       {
         "label": "December 18, as the family remembers it",
-        "value": "Dante said, \"December 18th was Grandpa's birthday,\" and Nana agreed it was Tom's father, Paul. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree says 18 December 1895. The World War II draft card, the 1938 naturalization petition, and the Social Security Death Index say 15 December 1895. The memory and the records are both kept.",
+        "value": "Nana said, \"December 18th was Grandpa's birthday,\" meaning Tom's father, Paul. Dante has confirmed that she is the one who says this. She said she never knew whether he had a middle name. Andrew Borgese's Ancestry tree says 18 December 1895. The World War II draft card, the 1938 naturalization petition, and the Social Security Death Index say 15 December 1895. The memory and the records are both kept.",
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-holiday",
@@ -1971,7 +1987,8 @@
           {
             "text": "December 18th was Grandpa's birthday",
             "at": 494,
-            "sourceId": "src-podcast-holiday"
+            "sourceId": "src-podcast-holiday",
+            "speakerVerified": true
           }
         ]
       }
@@ -1993,7 +2010,7 @@
       },
       {
         "quote": "December 18th was Grandpa's birthday",
-        "context": "Dante, and Nana agreed it was Tom's father, Paul. Holiday Special. Auto-captions. The draft card, the petition, and the Social Security index say 15 December 1895.",
+        "context": "Nana, on Tom's father, Paul. Holiday Special. Dante confirmed this line is hers. Auto-captions. The draft card, the petition, and the Social Security index say 15 December 1895.",
         "sourceIds": [
           "src-podcast-holiday",
           "src-draft-1942",
@@ -2004,7 +2021,8 @@
         "when": "about 8:14",
         "captionNote": "Auto-captions. A word may be off. The records and this memory do not agree. Both stay.",
         "at": 494,
-        "quoteSourceId": "src-podcast-holiday"
+        "quoteSourceId": "src-podcast-holiday",
+        "speakerVerified": true
       }
     ]
   },
@@ -2197,12 +2215,14 @@
           {
             "text": "his mother's name was Josephine",
             "at": 2489,
-            "sourceId": "src-podcast-ep5"
+            "sourceId": "src-podcast-ep5",
+            "speakerVerified": false
           },
           {
             "text": "that how she came to be named Joan",
             "at": 2658,
-            "sourceId": "src-podcast-ep5"
+            "sourceId": "src-podcast-ep5",
+            "speakerVerified": false
           }
         ]
       },
@@ -2218,12 +2238,14 @@
           {
             "text": "there were five women in the family",
             "at": 821,
-            "sourceId": "src-podcast-holiday"
+            "sourceId": "src-podcast-holiday",
+            "speakerVerified": false
           },
           {
-"text": "my mother-in-law was a great cook",
-          "at": 821,
-            "sourceId": "src-podcast-holiday"
+            "text": "my mother-in-law was a great cook",
+            "at": 821,
+            "sourceId": "src-podcast-holiday",
+            "speakerVerified": false
           }
         ]
       }
@@ -2238,7 +2260,8 @@
         "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2489",
         "when": "about 41:29",
         "at": 2489,
-        "quoteSourceId": "src-podcast-ep5"
+        "quoteSourceId": "src-podcast-ep5",
+        "speakerVerified": false
       },
       {
         "quote": "all the all of the women my my mother-in-law and her sisters",
@@ -2250,7 +2273,8 @@
         "when": "about 13:41",
         "captionNote": "Auto-captions. A word may be off.",
         "at": 821,
-        "quoteSourceId": "src-podcast-holiday"
+        "quoteSourceId": "src-podcast-holiday",
+        "speakerVerified": false
       }
     ]
   },
@@ -2613,12 +2637,14 @@
           {
             "text": "he had a heart attack as a matter of fact at that time but he recuperated",
             "at": 2038,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           },
           {
             "text": "defendants",
             "at": 2203,
-            "sourceId": "src-podcast-ep4"
+            "sourceId": "src-podcast-ep4",
+            "speakerVerified": false
           }
         ]
       },
@@ -2656,7 +2682,8 @@
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=2038",
         "when": "about 33:58",
         "at": 2038,
-        "quoteSourceId": "src-podcast-ep4"
+        "quoteSourceId": "src-podcast-ep4",
+        "speakerVerified": false
       },
       {
         "quote": "I have a picture here on one of the uh tables",
@@ -2667,7 +2694,8 @@
         "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2315",
         "when": "about 38:35",
         "at": 2315,
-        "quoteSourceId": "src-podcast-ep5"
+        "quoteSourceId": "src-podcast-ep5",
+        "speakerVerified": false
       }
     ]
   },
@@ -2987,12 +3015,14 @@
           {
             "text": "yes auntie madlin",
             "at": 4025,
-            "sourceId": "src-podcast-ep2"
+            "sourceId": "src-podcast-ep2",
+            "speakerVerified": false
           },
           {
             "text": "your mother's aunt",
             "at": 4025,
-            "sourceId": "src-podcast-ep2"
+            "sourceId": "src-podcast-ep2",
+            "speakerVerified": false
           }
         ]
       }
@@ -3008,7 +3038,8 @@
         "when": "about 67:05",
         "captionNote": "Uploaded captions. The name is heard as madlin and madine. We spell Madeline.",
         "at": 4025,
-        "quoteSourceId": "src-podcast-ep2"
+        "quoteSourceId": "src-podcast-ep2",
+        "speakerVerified": false
       }
     ]
   },

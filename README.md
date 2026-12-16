@@ -32,6 +32,8 @@ On a story, set `at` to the caption cue, in whole seconds, where those words beg
 
 Take `at` from the transcript cue that starts the quoted words, not from a rounded minute. The Holiday Special uses auto-captions, so say so. Do not put Nana's birth year on a page, and do not turn "when I was 11" into a year.
 
+Captions do not name who is speaking. Set `speakerVerified` to `false` on every podcast quote until someone checks that line. The page shows a quiet "speaker not yet verified" beside those quotes. One line is already checked: in the Holiday Special at 8:14, Nana says "December 18th was Grandpa's birthday." That quote has `speakerVerified: true`. Do not attribute it to Dante.
+
 ## How to add a person
 
 1. Add an object to `data/people.json`.

@@ -1040,7 +1040,8 @@
       {
         "text": "my mother and father came to visit us for a weekend",
         "at": 284,
-        "sourceId": "src-podcast-ep3"
+        "sourceId": "src-podcast-ep3",
+        "speakerVerified": false
       }
     ]
   },
@@ -1063,7 +1064,8 @@
       {
         "text": "she was in that Tunnel 5 hours before Rescuers came",
         "at": 480,
-        "sourceId": "src-podcast-ep5"
+        "sourceId": "src-podcast-ep5",
+        "speakerVerified": false
       }
     ]
   },
@@ -1086,12 +1088,14 @@
       {
         "text": "a cousin in Italy",
         "at": 1302,
-        "sourceId": "src-podcast-ep5"
+        "sourceId": "src-podcast-ep5",
+        "speakerVerified": false
       },
       {
         "text": "rosalia's mother called me",
         "at": 1334,
-        "sourceId": "src-podcast-ep5"
+        "sourceId": "src-podcast-ep5",
+        "speakerVerified": false
       }
     ]
   },
@@ -1114,7 +1118,8 @@
       {
         "text": "we also always kept it up until January 6th which is Epiphany",
         "at": 544,
-        "sourceId": "src-podcast-holiday"
+        "sourceId": "src-podcast-holiday",
+        "speakerVerified": false
       }
     ]
   }

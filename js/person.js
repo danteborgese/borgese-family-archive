@@ -212,6 +212,12 @@ function storyBlock(person) {
       p.append(story.quote);
     }
     p.append("”");
+    if (quotedUrl && story.speakerVerified === false) {
+      const note = document.createElement("span");
+      note.className = "speaker-note";
+      note.textContent = " speaker not yet verified";
+      p.appendChild(note);
+    }
     const foot = document.createElement("footer");
     foot.textContent = story.context + (story.when ? " " + story.when + "." : "");
     q.append(p, foot);

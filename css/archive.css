@@ -114,6 +114,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .page { max-width: 68rem; margin: 0 auto; padding: 1.6rem 1.2rem 3rem; }
 .narrow { max-width: 40rem; }
 .quiet { color: var(--muted); }
+.speaker-note { color: var(--muted); font-size: 0.78rem; font-family: var(--sans); white-space: nowrap; }
 .draft {
   display: inline-block;
   font-family: var(--sans);
