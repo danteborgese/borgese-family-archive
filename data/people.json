@@ -433,7 +433,19 @@
           "src-andrew-tree",
           "src-ancestry-enrico-death"
         ],
-        "conflict": true
+        "conflict": true,
+        "quotes": [
+          {
+            "text": "I think he passed away when I was 11 years old",
+            "at": 291,
+            "sourceId": "src-podcast-ep4"
+          },
+          {
+            "text": "when I was 11",
+            "at": 291,
+            "sourceId": "src-podcast-ep4"
+          }
+        ]
       }
     ],
     "stories": [
@@ -459,7 +471,9 @@
           "src-ancestry-enrico-death"
         ],
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=291",
-        "when": "about 4:51"
+        "when": "about 4:51",
+        "at": 291,
+        "quoteSourceId": "src-podcast-ep4"
       }
     ]
   },
@@ -713,6 +727,13 @@
         "sourceIds": [
           "src-falmouth-elisa-2010",
           "src-podcast-ep5"
+        ],
+        "quotes": [
+          {
+            "text": "she was in that Tunnel 5 hours before Rescuers came",
+            "at": 480,
+            "sourceId": "src-podcast-ep5"
+          }
         ]
       },
       {
@@ -757,6 +778,13 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-holiday"
+        ],
+        "quotes": [
+          {
+            "text": "my mother tells me that when she was a little little girl no one got presents on Christmas day all the presents were given on the 6th of January",
+            "at": 564,
+            "sourceId": "src-podcast-holiday"
+          }
         ]
       },
       {
@@ -765,6 +793,13 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-ep4"
+        ],
+        "quotes": [
+          {
+            "text": "my mother had a very favored Aunt who was in Italy at the time of the war",
+            "at": 1024,
+            "sourceId": "src-podcast-ep4"
+          }
         ]
       },
       {
@@ -818,7 +853,9 @@
         ],
         "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=564",
         "when": "about 9:24",
-        "captionNote": "Auto-captions. A word may be off."
+        "captionNote": "Auto-captions. A word may be off.",
+        "at": 564,
+        "quoteSourceId": "src-podcast-holiday"
       },
       {
         "quote": "my mother had a very favored Aunt who was in Italy at the time of the war and um and they exchanged letters",
@@ -827,7 +864,9 @@
           "src-podcast-ep4"
         ],
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1024",
-        "when": "about 17:04"
+        "when": "about 17:04",
+        "at": 1024,
+        "quoteSourceId": "src-podcast-ep4"
       },
       {
         "quote": "when I came here in 1958 during the summer my mother and father came to visit us for a weekend and they we met them at the railroad right at the Steamship Authority",
@@ -836,7 +875,9 @@
           "src-podcast-ep3"
         ],
         "url": "https://www.youtube.com/watch?v=pR397qOv3m0&t=284",
-        "when": "about 4:44"
+        "when": "about 4:44",
+        "at": 284,
+        "quoteSourceId": "src-podcast-ep3"
       }
     ]
   },
@@ -1425,6 +1466,18 @@
           "src-podcast-ep4",
           "src-podcast-live",
           "src-nana-video"
+        ],
+        "quotes": [
+          {
+            "text": "after the nightclub he did go in he did have restaurants and hotels as well",
+            "at": 635,
+            "sourceId": "src-podcast-holiday"
+          },
+          {
+            "text": "in the restaurant",
+            "at": 602,
+            "sourceId": "src-podcast-live"
+          }
         ]
       },
       {
@@ -1434,6 +1487,13 @@
         "sourceIds": [
           "src-podcast-ep5",
           "src-podcast-live"
+        ],
+        "quotes": [
+          {
+            "text": "the first dance I ever danced was with my father, and it was a polka.",
+            "at": 2834,
+            "sourceId": "src-podcast-live"
+          }
         ]
       },
       {
@@ -1443,6 +1503,13 @@
         "sourceIds": [
           "src-podcast-ep4",
           "src-nana-call"
+        ],
+        "quotes": [
+          {
+            "text": "my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss",
+            "at": 1440,
+            "sourceId": "src-podcast-ep4"
+          }
         ]
       }
     ],
@@ -1481,7 +1548,9 @@
         ],
         "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=635",
         "when": "about 10:35",
-        "captionNote": "Auto-captions. A word may be off."
+        "captionNote": "Auto-captions. A word may be off.",
+        "at": 635,
+        "quoteSourceId": "src-podcast-holiday"
       },
       {
         "quote": "the first dance I ever danced was with my father, and it was a polka.",
@@ -1490,7 +1559,9 @@
           "src-podcast-live"
         ],
         "url": "https://www.youtube.com/watch?v=7n_GKS4Ty1Y&t=2834",
-        "when": "about 47:14"
+        "when": "about 47:14",
+        "at": 2834,
+        "quoteSourceId": "src-podcast-live"
       },
       {
         "quote": "my father came from very Northern Italy very near the French border and could speak French and his very close friends were Swiss",
@@ -1499,7 +1570,9 @@
           "src-podcast-ep4"
         ],
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=1440",
-        "when": "about 24:00"
+        "when": "about 24:00",
+        "at": 1440,
+        "quoteSourceId": "src-podcast-ep4"
       }
     ]
   },
@@ -1893,7 +1966,14 @@
           "src-petition-1938",
           "src-ssdi-paul"
         ],
-        "conflict": true
+        "conflict": true,
+        "quotes": [
+          {
+            "text": "December 18th was Grandpa's birthday",
+            "at": 494,
+            "sourceId": "src-podcast-holiday"
+          }
+        ]
       }
     ],
     "stories": [
@@ -1922,7 +2002,9 @@
         ],
         "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=494",
         "when": "about 8:14",
-        "captionNote": "Auto-captions. A word may be off. The records and this memory do not agree. Both stay."
+        "captionNote": "Auto-captions. A word may be off. The records and this memory do not agree. Both stay.",
+        "at": 494,
+        "quoteSourceId": "src-podcast-holiday"
       }
     ]
   },
@@ -2110,6 +2192,18 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-ep5"
+        ],
+        "quotes": [
+          {
+            "text": "his mother's name was Josephine",
+            "at": 2489,
+            "sourceId": "src-podcast-ep5"
+          },
+          {
+            "text": "that how she came to be named Joan",
+            "at": 2658,
+            "sourceId": "src-podcast-ep5"
+          }
         ]
       },
       {
@@ -2119,6 +2213,18 @@
         "sourceIds": [
           "src-podcast-holiday",
           "src-nana-call"
+        ],
+        "quotes": [
+          {
+            "text": "there were five women in the family",
+            "at": 821,
+            "sourceId": "src-podcast-holiday"
+          },
+          {
+"text": "my mother-in-law was a great cook",
+          "at": 821,
+            "sourceId": "src-podcast-holiday"
+          }
         ]
       }
     ],
@@ -2130,7 +2236,9 @@
           "src-podcast-ep5"
         ],
         "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2489",
-        "when": "about 41:29"
+        "when": "about 41:29",
+        "at": 2489,
+        "quoteSourceId": "src-podcast-ep5"
       },
       {
         "quote": "all the all of the women my my mother-in-law and her sisters",
@@ -2140,7 +2248,9 @@
         ],
         "url": "https://www.youtube.com/watch?v=YDgsYOMEG3g&t=821",
         "when": "about 13:41",
-        "captionNote": "Auto-captions. A word may be off."
+        "captionNote": "Auto-captions. A word may be off.",
+        "at": 821,
+        "quoteSourceId": "src-podcast-holiday"
       }
     ]
   },
@@ -2498,6 +2608,18 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-ep4"
+        ],
+        "quotes": [
+          {
+            "text": "he had a heart attack as a matter of fact at that time but he recuperated",
+            "at": 2038,
+            "sourceId": "src-podcast-ep4"
+          },
+          {
+            "text": "defendants",
+            "at": 2203,
+            "sourceId": "src-podcast-ep4"
+          }
         ]
       },
       {
@@ -2532,7 +2654,9 @@
           "src-podcast-ep4"
         ],
         "url": "https://www.youtube.com/watch?v=S3F1B7vPMyY&t=2038",
-        "when": "about 33:58"
+        "when": "about 33:58",
+        "at": 2038,
+        "quoteSourceId": "src-podcast-ep4"
       },
       {
         "quote": "I have a picture here on one of the uh tables",
@@ -2541,7 +2665,9 @@
           "src-podcast-ep5"
         ],
         "url": "https://www.youtube.com/watch?v=-fDU4qgpLS4&t=2315",
-        "when": "about 38:35"
+        "when": "about 38:35",
+        "at": 2315,
+        "quoteSourceId": "src-podcast-ep5"
       }
     ]
   },
@@ -2856,6 +2982,18 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-podcast-ep2"
+        ],
+        "quotes": [
+          {
+            "text": "yes auntie madlin",
+            "at": 4025,
+            "sourceId": "src-podcast-ep2"
+          },
+          {
+            "text": "your mother's aunt",
+            "at": 4025,
+            "sourceId": "src-podcast-ep2"
+          }
         ]
       }
     ],
@@ -2868,7 +3006,9 @@
         ],
         "url": "https://www.youtube.com/watch?v=CMMEK5L47no&t=4025",
         "when": "about 67:05",
-        "captionNote": "Uploaded captions. The name is heard as madlin and madine. We spell Madeline."
+        "captionNote": "Uploaded captions. The name is heard as madlin and madine. We spell Madeline.",
+        "at": 4025,
+        "quoteSourceId": "src-podcast-ep2"
       }
     ]
   },

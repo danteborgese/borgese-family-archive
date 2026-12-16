@@ -1,4 +1,4 @@
-import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError } from "./common.js";
+import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl } from "./common.js";
 
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
@@ -174,7 +174,7 @@ function renderFact(fact, data) {
   label.className = "label";
   label.textContent = fact.label;
   const value = document.createElement("p");
-  value.textContent = fact.value;
+  fillQuoted(value, fact.value, fact.quotes);
   div.append(label, value, pill(fact.confidence));
   if (fact.conflict) {
     const flag = document.createElement("p");
@@ -198,7 +198,20 @@ function storyBlock(person) {
     const q = document.createElement("blockquote");
     q.className = "quote";
     const p = document.createElement("p");
-    p.textContent = "“" + story.quote + "”";
+    const podcastId = story.quoteSourceId || (story.sourceIds || []).find((id) => podcastQuoteUrl(id, story.at));
+    const quotedUrl = podcastQuoteUrl(podcastId, story.at);
+    p.append("“");
+    if (quotedUrl) {
+      const link = document.createElement("a");
+      link.href = quotedUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = story.quote;
+      p.appendChild(link);
+    } else {
+      p.append(story.quote);
+    }
+    p.append("”");
     const foot = document.createElement("footer");
     foot.textContent = story.context + (story.when ? " " + story.when + "." : "");
     q.append(p, foot);
@@ -208,7 +221,7 @@ function storyBlock(person) {
       note.textContent = story.captionNote;
       q.appendChild(note);
     }
-    if (story.url) {
+    if (story.url && !quotedUrl) {
       const a = document.createElement("a");
       a.href = story.url;
       a.target = "_blank";

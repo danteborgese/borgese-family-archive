@@ -1035,6 +1035,13 @@
       "elisa-mariotti",
       "giovanni-saracco",
       "thomas-borgese"
+    ],
+    "quotes": [
+      {
+        "text": "my mother and father came to visit us for a weekend",
+        "at": 284,
+        "sourceId": "src-podcast-ep3"
+      }
     ]
   },
   {
@@ -1051,6 +1058,13 @@
     ],
     "personIds": [
       "elisa-mariotti"
+    ],
+    "quotes": [
+      {
+        "text": "she was in that Tunnel 5 hours before Rescuers came",
+        "at": 480,
+        "sourceId": "src-podcast-ep5"
+      }
     ]
   },
   {
@@ -1059,7 +1073,7 @@
     "yearLabel": "11 September 2001",
     "kind": "family",
     "title": "A call from Italy after 9/11",
-    "text": "Nana said that on 11 September 2001 she and Tom were at a doctor's appointment in Manhattan. Rosalía and her husband had dined with them at a restaurant on top of the World Trade Center during a honeymoon visit. The next day Rosalía's mother called from Italy to ask if they were all right. Rosalía is living, so this line is the name only. Nana first said \"a cousin in Italy,\" then named Rosalía. She said, \"rosalia's mother called me.\"",
+    "text": "Nana said that on 11 September 2001 she and Tom were at a doctor's appointment in Manhattan. Rosal\u00eda and her husband had dined with them at a restaurant on top of the World Trade Center during a honeymoon visit. The next day Rosal\u00eda's mother called from Italy to ask if they were all right. Rosal\u00eda is living, so this line is the name only. Nana first said \"a cousin in Italy,\" then named Rosal\u00eda. She said, \"rosalia's mother called me.\"",
     "confidence": "family-story",
     "sourceIds": [
       "src-podcast-ep5"
@@ -1067,6 +1081,18 @@
     "personIds": [
       "thomas-borgese",
       "rosalia-ocello"
+    ],
+    "quotes": [
+      {
+        "text": "a cousin in Italy",
+        "at": 1302,
+        "sourceId": "src-podcast-ep5"
+      },
+      {
+        "text": "rosalia's mother called me",
+        "at": 1334,
+        "sourceId": "src-podcast-ep5"
+      }
     ]
   },
   {
@@ -1083,6 +1109,13 @@
     ],
     "personIds": [
       "elisa-mariotti"
+    ],
+    "quotes": [
+      {
+        "text": "we also always kept it up until January 6th which is Epiphany",
+        "at": 544,
+        "sourceId": "src-podcast-holiday"
+      }
     ]
   }
 ]

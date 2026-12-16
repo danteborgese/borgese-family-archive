@@ -24,6 +24,14 @@ When two records disagree, both stay on the page.
 
 Living people, and anyone who might be living, are names only. The person page hides dates even if a later edit adds them by mistake only when `living` is true and the fields are left out. Do not put birth, death, address, or stories on a living person.
 
+## Quoting a Breakfast with Nana episode
+
+The six oral-history episodes are source ids `src-podcast-ep2`, `src-podcast-ep3`, `src-podcast-ep4`, `src-podcast-ep5`, `src-podcast-live`, and `src-podcast-holiday`. When a page quotes words from one of them, the quoted words themselves are the link. Do not add a separate "watch" link for that quote.
+
+On a story, set `at` to the caption cue, in whole seconds, where those words begin, and include the episode in `sourceIds`. On a fact or a timeline line, add `quotes`: a list of `{ "text", "at", "sourceId" }`. `text` must be copied exactly from the sentence around it. `podcastQuoteUrl` in `js/common.js` builds `https://youtu.be/<id>?t=<seconds>`. The pages call `fillQuoted`, so a new quote is linked without a new renderer.
+
+Take `at` from the transcript cue that starts the quoted words, not from a rounded minute. The Holiday Special uses auto-captions, so say so. Do not put Nana's birth year on a page, and do not turn "when I was 11" into a year.
+
 ## How to add a person
 
 1. Add an object to `data/people.json`.

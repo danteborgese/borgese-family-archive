@@ -1,4 +1,4 @@
-import { loadFamily, pill, sourceList, figureFor, scanSoon, showError } from "./common.js";
+import { loadFamily, pill, sourceList, figureFor, scanSoon, showError, fillQuoted } from "./common.js";
 
 loadFamily().then((data) => {
   const list = document.querySelector("#timeline");
@@ -92,7 +92,7 @@ function renderEvent(item, data) {
   const h = document.createElement("h3");
   h.textContent = item.title;
   const p = document.createElement("p");
-  p.textContent = item.text;
+  fillQuoted(p, item.text, item.quotes);
   body.append(h, p);
   if (item.conflict) {
     const box = document.createElement("p");

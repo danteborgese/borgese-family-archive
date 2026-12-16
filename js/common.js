@@ -22,6 +22,55 @@ export async function loadFamily() {
   return { people, unions, sources, images, timeline, groups, peopleById, sourceById, imageById, parentOf, marriagesOf };
 }
 
+/** The six Breakfast with Nana episodes. Seconds are caption-cue starts. */
+export const PODCAST_VIDEOS = {
+  "src-podcast-ep2": "CMMEK5L47no",
+  "src-podcast-ep3": "pR397qOv3m0",
+  "src-podcast-ep4": "S3F1B7vPMyY",
+  "src-podcast-ep5": "-fDU4qgpLS4",
+  "src-podcast-live": "7n_GKS4Ty1Y",
+  "src-podcast-holiday": "YDgsYOMEG3g"
+};
+
+export function podcastQuoteUrl(sourceId, at) {
+  const id = PODCAST_VIDEOS[sourceId];
+  const seconds = Number(at);
+  if (!id || !Number.isFinite(seconds)) return "";
+  return `https://youtu.be/${id}?t=${Math.floor(seconds)}`;
+}
+
+/** Put quote strings inside text into links. quotes: [{text, at, sourceId}]. Longer phrases win. */
+export function fillQuoted(parent, text, quotes) {
+  const source = text || "";
+  const marks = (quotes || []).filter((item) => item && item.text && podcastQuoteUrl(item.sourceId, item.at));
+  if (!marks.length) {
+    parent.append(document.createTextNode(source));
+    return;
+  }
+  const found = [];
+  const ranked = marks.slice().sort((a, b) => b.text.length - a.text.length);
+  for (const item of ranked) {
+    const start = source.indexOf(item.text);
+    if (start < 0) continue;
+    const end = start + item.text.length;
+    if (found.some((hit) => start < hit.end && hit.start < end)) continue;
+    found.push({ ...item, start, end });
+  }
+  found.sort((a, b) => a.start - b.start);
+  let cursor = 0;
+  for (const hit of found) {
+    if (hit.start > cursor) parent.append(document.createTextNode(source.slice(cursor, hit.start)));
+    const link = document.createElement("a");
+    link.href = podcastQuoteUrl(hit.sourceId, hit.at);
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = hit.text;
+    parent.appendChild(link);
+    cursor = hit.end;
+  }
+  if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
+}
+
 export function pill(confidence) {
   const labels = {
     confirmed: "Confirmed",
