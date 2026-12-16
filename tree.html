@@ -4,51 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fbf9f6">
   <title>Family tree · Borgese family</title>
   <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/archive.css">
+  <script type="speculationrules">
+  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
+  </script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to the tree</a>
-  <header class="site-header">
-    <a class="brand" href="index.html">Borgese family</a>
+  <header class="top">
+    <a class="wordmark" href="index.html">Borgese family</a>
     <nav aria-label="Sections">
-      <a href="index.html">Home</a>
-      <a href="tree.html" aria-current="page">Tree</a>
-      <a href="fan.html">Fan</a>
       <a href="people.html">People</a>
+      <a href="tree.html" aria-current="page">Family tree</a>
+      <a href="gallery.html">Gallery</a>
       <a href="timeline.html">Timeline</a>
-      <a href="map.html">Map</a>
-      <a href="voyages.html">Voyages</a>
-      <a href="gallery.html">Records</a>
-      <a href="crest.html">Crest</a>
-      <a href="how.html">How we know</a>
+      <a href="sources.html">Sources</a>
     </nav>
+    <div class="tools">
+      <button type="button" id="open-search">Search</button>
+      <button type="button" id="text-size">Aa</button>
+    </div>
   </header>
-  <main id="content">
-    <div class="wide ft-page">
-      <p class="eyebrow">Family tree</p>
-      <h1>How we are connected</h1>
-      <p class="lede">Dad's family. Borgese on the left, Nana's line on the right. They meet at Tom and Gloria.</p>
-      <div class="legend">
-        <span class="pill pill-confirmed">Confirmed</span>
-        <span class="pill pill-likely">Likely</span>
-        <span class="pill pill-possible">Possible</span>
-        <span class="pill pill-family-story">Family story</span>
-        <span class="key-item"><span class="avatar-key">AB</span> Letters in the circle mean no photo yet.</span>
+  <main id="content" class="page">
+    <div class="find-row">
+      <h1>Family tree</h1>
+      <a href="people.html">People directory</a>
+    </div>
+    <div class="find-row">
+      <div class="tabs">
+        <button type="button" data-panel="fan">Fan chart</button>
+        <button type="button" data-panel="full" aria-pressed="true">Full tree</button>
+        <button type="button" data-panel="list">List</button>
       </div>
-      <div class="toolbar">
+      <label>Find a person
+        <select id="find-person"><option value="">Choose</option></select>
+      </label>
+    </div>
+    <section id="panel-fan" hidden>
+      <p class="quiet">Parents sit in the first ring. An empty slice is someone we do not know yet.</p>
+      <p>
+        <label>Start from <select id="fan-who"></select></label>
+        <button type="button" id="fan-zoom-in">+</button>
+        <button type="button" id="fan-zoom-out">−</button>
+        <button type="button" id="fan-zoom-fit">See the whole fan</button>
+      </p>
+      <div class="viewport" id="fan-view" tabindex="0"><div class="pan-content"></div></div>
+      <div id="fan-list"></div>
+    </section>
+    <section id="panel-full">
+      <p class="quiet">Borgese on the left, Nana’s line on the right. A dashed line is not fully proved. + on a couple opens brothers and sisters.</p>
+      <p>
         <button type="button" id="zoom-in">+</button>
         <button type="button" id="zoom-out">−</button>
         <button type="button" id="zoom-fit">Fit</button>
         <button type="button" id="zoom-sibs">Show brothers and sisters</button>
-      </div>
-      <p class="hint">Drag to move. Pinch, or use + and −, to zoom. A dashed line is not fully proved. + on a couple opens brothers and sisters.</p>
+      </p>
       <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
         <div class="pan-content" id="chart"></div>
       </div>
-    </div>
+    </section>
+    <section id="panel-list" hidden>
+      <div id="tree-list"></div>
+    </section>
   </main>
-  <footer class="site-footer">A family link, hidden from search engines. No tracking.</footer>
+  <footer class="site-footer">
+    <a href="map.html">Map</a>
+    <a href="fan.html">Fan on its own page</a>
+  </footer>
+  <script type="module" src="js/shell.js"></script>
+  <script type="module" src="js/tree-page.js"></script>
   <script type="module" src="js/tree.js"></script>
+  <script type="module" src="js/fan.js"></script>
 </body>
 </html>

@@ -30,6 +30,53 @@ loadFamily().then((data) => {
       draw();
     });
   }
+  const tick = document.querySelector("#year-tick");
+  let fromYear = 0;
+  if (tick) {
+    const years = [...new Set(items.map((item) => (String(item.yearLabel).match(/\d{4}/) || [])[0]).filter(Boolean))].sort();
+    const all = document.createElement("button");
+    all.type = "button";
+    all.textContent = "All";
+    all.setAttribute("aria-pressed", "true");
+    all.addEventListener("click", () => {
+      fromYear = 0;
+      for (const button of tick.querySelectorAll("button")) button.setAttribute("aria-pressed", "false");
+      all.setAttribute("aria-pressed", "true");
+      draw();
+    });
+    tick.appendChild(all);
+    for (const year of years) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = year;
+      button.addEventListener("click", () => {
+        fromYear = Number(year);
+        for (const other of tick.querySelectorAll("button")) other.setAttribute("aria-pressed", "false");
+        button.setAttribute("aria-pressed", "true");
+        draw();
+      });
+      tick.appendChild(button);
+    }
+  }
+  const original = draw;
+  draw = function drawFiltered() {
+    list.textContent = "";
+    let openedUndated = false;
+    for (const item of items) {
+      if (mode === "family" && item.kind !== "family") continue;
+      if (mode === "context" && item.kind !== "context") continue;
+      const year = Number((String(item.yearLabel).match(/\d{4}/) || [])[0] || 0);
+      if (fromYear && year && year < fromYear) continue;
+      if (item.undated && !openedUndated) {
+        openedUndated = true;
+        const h = document.createElement("h2");
+        h.textContent = "Told without a year";
+        list.appendChild(h);
+      }
+      list.appendChild(renderEvent(item, data));
+    }
+  };
+  void original;
   draw();
 }).catch(showError);
 

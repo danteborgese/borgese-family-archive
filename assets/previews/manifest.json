@@ -1,0 +1,292 @@
+{
+  "items": {
+    "assets/photos/graves/img_7224.jpg": {
+      "thumb": "assets/thumbs/969851ffe6e1.webp",
+      "restored": "assets/photos/graves/img_7224.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 0,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7225.jpg": {
+      "thumb": "assets/thumbs/e8b468dde37c.webp",
+      "restored": "assets/photos/graves/img_7225.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 1,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7233.jpg": {
+      "thumb": "assets/thumbs/ac945a16d53e.webp",
+      "restored": "assets/photos/graves/img_7233.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 2,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7235.jpg": {
+      "thumb": "assets/thumbs/3a39bf3b1f3b.webp",
+      "restored": "assets/photos/graves/img_7235.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 3,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7239.jpg": {
+      "thumb": "assets/thumbs/f3455e2632fd.webp",
+      "restored": "assets/photos/graves/img_7239.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 4,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7240.jpg": {
+      "thumb": "assets/thumbs/d35875f1ba6f.webp",
+      "restored": "assets/photos/graves/img_7240.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 5,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7250.jpg": {
+      "thumb": "assets/thumbs/80b3df8c9158.webp",
+      "restored": "assets/photos/graves/img_7250.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 6,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/graves/img_7253.jpg": {
+      "thumb": "assets/thumbs/934e5fb7e944.webp",
+      "restored": "assets/photos/graves/img_7253.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 7,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/places/castelnuovo-belbo-town-hall.jpg": {
+      "thumb": "assets/thumbs/cb714efe2d83.webp",
+      "restored": "assets/photos/places/castelnuovo-belbo-town-hall.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 8,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/places/cattolica-beach.jpg": {
+      "thumb": "assets/thumbs/cba1708eea01.webp",
+      "restored": "assets/photos/places/cattolica-beach.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 9,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/places/misilmeri-duomo.jpg": {
+      "thumb": "assets/thumbs/d43101882ee1.webp",
+      "restored": "assets/photos/places/misilmeri-duomo.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 10,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/places/pesaro-panorama.jpg": {
+      "thumb": "assets/thumbs/37c34e8ea167.webp",
+      "restored": "assets/photos/places/pesaro-panorama.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 11,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/ships/conte-di-savoia.jpg": {
+      "thumb": "assets/thumbs/f5c053dc7c7a.webp",
+      "restored": "assets/photos/ships/conte-di-savoia.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 12,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/ships/giuseppe-verdi.jpg": {
+      "thumb": "assets/thumbs/37da7b62d272.webp",
+      "restored": "assets/photos/ships/giuseppe-verdi.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 13,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/photos/ships/roma.jpg": {
+      "thumb": "assets/thumbs/290799f6e2c0.webp",
+      "restored": "assets/photos/ships/roma.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 14,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/birth-act/act-bottom.jpg": {
+      "thumb": "assets/thumbs/a9219045a0bd.webp",
+      "restored": "assets/records/birth-act/act-bottom.restored.jpg",
+      "sprite": "assets/previews/sheet-00.webp",
+      "sheet": 0,
+      "index": 15,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/birth-act/act-top.jpg": {
+      "thumb": "assets/thumbs/28c919334a17.webp",
+      "restored": "assets/records/birth-act/act-top.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 0,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/birth-act/extract.jpg": {
+      "thumb": "assets/thumbs/0f1f60d3b9d3.webp",
+      "restored": "assets/records/birth-act/extract.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 1,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/birth-act/full-act.jpg": {
+      "thumb": "assets/thumbs/bbb4ddb6a50f.webp",
+      "restored": "assets/records/birth-act/full-act.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 2,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/misilmeri-1884-births-index-borgese.jpg": {
+      "thumb": "assets/thumbs/0af52026ca9e.webp",
+      "restored": "assets/records/misilmeri-1884-births-index-borgese.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 3,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/misilmeri-1892-births-index-borgese.jpg": {
+      "thumb": "assets/thumbs/01b8cbeb3d31.webp",
+      "restored": "assets/records/misilmeri-1892-births-index-borgese.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 4,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/borgese_1005_p2_part1-column.jpg": {
+      "thumb": "assets/thumbs/3dd43c41ee67.webp",
+      "restored": "assets/records/obits/borgese_1005_p2_part1-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 5,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/borgese_1005_p2_part2-column.jpg": {
+      "thumb": "assets/thumbs/b01363e9e248.webp",
+      "restored": "assets/records/obits/borgese_1005_p2_part2-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 6,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/borgese_1005_p2_part3-column.jpg": {
+      "thumb": "assets/thumbs/dc9c401f33c8.webp",
+      "restored": "assets/records/obits/borgese_1005_p2_part3-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 7,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/borgese_1005_p2_part4-column.jpg": {
+      "thumb": "assets/thumbs/fdabcf0a17a4.webp",
+      "restored": "assets/records/obits/borgese_1005_p2_part4-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 8,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/saracco_20100831_p2_part1-column.jpg": {
+      "thumb": "assets/thumbs/d11057c5d30f.webp",
+      "restored": "assets/records/obits/saracco_20100831_p2_part1-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 9,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/saracco_20100831_p2_part2-column.jpg": {
+      "thumb": "assets/thumbs/19d627fc6541.webp",
+      "restored": "assets/records/obits/saracco_20100831_p2_part2-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 10,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/saracco_20100831_p2_part3-column.jpg": {
+      "thumb": "assets/thumbs/c1925301a1ac.webp",
+      "restored": "assets/records/obits/saracco_20100831_p2_part3-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 11,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/obits/saracco_20100831_p2_part4-column.jpg": {
+      "thumb": "assets/thumbs/9242778de5ae.webp",
+      "restored": "assets/records/obits/saracco_20100831_p2_part4-column.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 12,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/paul-borgese-1938-naturalization-petition.jpg": {
+      "thumb": "assets/thumbs/6967e14ad21a.webp",
+      "restored": "assets/records/paul-borgese-1938-naturalization-petition.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 13,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/paul-borgese-1938-petition-transcript.jpg": {
+      "thumb": "assets/thumbs/547c9068d91e.webp",
+      "restored": "assets/records/paul-borgese-1938-petition-transcript.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 14,
+      "cols": 4,
+      "cell": 96
+    },
+    "assets/records/paul-borgese-1942-draft-card.jpg": {
+      "thumb": "assets/thumbs/38132cf51d6b.webp",
+      "restored": "assets/records/paul-borgese-1942-draft-card.restored.jpg",
+      "sprite": "assets/previews/sheet-01.webp",
+      "sheet": 1,
+      "index": 15,
+      "cols": 4,
+      "cell": 96
+    }
+  }
+}

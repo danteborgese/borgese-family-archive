@@ -1,7 +1,12 @@
 import { loadFamily, parentsOf, mountPanzoom, pill, showError } from "./common.js";
 
+function fanNode(id) {
+  return document.querySelector("#fan-" + id) || document.querySelector("#" + id);
+}
+
 loadFamily().then((data) => {
-  const select = document.querySelector("#who");
+  const select = fanNode("who");
+  if (!select) return;
   const people = data.people.slice().sort((a, b) => a.displayName.localeCompare(b.displayName));
   for (const person of people) {
     const opt = document.createElement("option");
@@ -12,10 +17,10 @@ loadFamily().then((data) => {
   const params = new URLSearchParams(location.search);
   const start = params.get("id") || "dante-borgese";
   select.value = data.peopleById[start] ? start : "paul-borgese";
-  const viewport = document.querySelector("#fan-view");
+  const viewport = fanNode("view");
   const content = viewport.querySelector(".pan-content");
   const pan = mountPanzoom(viewport);
-  const list = document.querySelector("#fan-list");
+  const list = fanNode("list");
 
   function draw() {
     const id = select.value;
@@ -33,9 +38,9 @@ loadFamily().then((data) => {
     else pan.fit(size, size);
   }
   select.addEventListener("change", draw);
-  document.querySelector("#zoom-in").addEventListener("click", () => pan.zoomBy(1.2));
-  document.querySelector("#zoom-out").addEventListener("click", () => pan.zoomBy(1 / 1.2));
-  document.querySelector("#zoom-fit").addEventListener("click", () => pan.fit(1180, 1180));
+  fanNode("zoom-in").addEventListener("click", () => pan.zoomBy(1.2));
+  fanNode("zoom-out").addEventListener("click", () => pan.zoomBy(1 / 1.2));
+  fanNode("zoom-fit").addEventListener("click", () => pan.fit(1180, 1180));
   draw();
 }).catch(showError);
 

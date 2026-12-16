@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fbf9f6">
+  <title>Sources · Borgese family</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/archive.css">
+  <script type="speculationrules">
+  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#source-list">Skip to the sources</a>
+  <header class="top">
+    <a class="wordmark" href="index.html">Borgese family</a>
+    <nav aria-label="Sections">
+      <a href="people.html">People</a>
+      <a href="tree.html">Family tree</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="sources.html" aria-current="page">Sources</a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="open-search">Search</button>
+      <button type="button" id="text-size">Aa</button>
+    </div>
+  </header>
+  <main class="page narrow">
+    <h1>Sources</h1>
+    <p class="quiet" id="source-count"></p>
+    <p><button type="button" data-open-filters>Filters</button></p>
+    <div id="source-list"></div>
+  </main>
+  <div id="filter-back" class="sheet-back" hidden></div>
+  <div id="filter-sheet" class="sheet" hidden>
+    <h2>Filters</h2>
+    <div class="chips">
+      <button type="button" data-kind="all" aria-pressed="true">Everything</button>
+      <button type="button" data-kind="vital">Births and deaths</button>
+      <button type="button" data-kind="census">Censuses</button>
+      <button type="button" data-kind="ship">Ships</button>
+      <button type="button" data-kind="newspaper">Newspapers</button>
+      <button type="button" data-kind="story">Family stories</button>
+      <button type="button" data-kind="history">History</button>
+    </div>
+    <p><label>Decade <select id="filter-decade"><option value="any">Any decade</option></select></label></p>
+    <p><label>Person <select id="filter-person"><option value="any">Any person</option></select></label></p>
+    <p><label>Place <select id="filter-place"><option value="any">Any place</option></select></label></p>
+    <button type="button" class="apply" id="apply-filters">Apply</button>
+  </div>
+  <footer class="site-footer">
+    <a href="map.html">Map</a>
+    <a href="voyages.html">Voyages</a>
+    <a href="how.html">How we know</a>
+  </footer>
+  <script type="module" src="js/sources.js"></script>
+</body>
+</html>
