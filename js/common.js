@@ -82,15 +82,20 @@ function maidenSurname(birthName) {
 }
 
 function displayName(person) {
+  const raw = String(person.name || "");
+  const base = raw.replace(/\s*\([^)]*\)\s*$/, "").trim() || raw;
   const married = (person.married_names || [])[0];
   const birth = person.birth_name || "";
+  let name = base;
   if (married && birth && married !== birth) {
     const maiden = maidenSurname(birth);
-    if (maiden && !String(person.name).includes(`née ${maiden}`)) {
-      return `${person.name} (née ${maiden})`;
+    if (maiden && !name.includes(`née ${maiden}`)) {
+      name = `${name} (née ${maiden})`;
     }
   }
-  return person.name;
+  if (person.living) return name;
+  const years = raw.match(/\(([^)]*\d{4}[^)]*)\)\s*$/);
+  return years ? `${name} (${years[1]})` : name;
 }
 
 function lifeBlock(date, place, confidence, sourceIds) {
@@ -526,6 +531,8 @@ function buildLightbox() {
   document.body.appendChild(root);
   const stage = root.querySelector(".lightbox-stage");
   const img = document.createElement("img");
+  img.alt = "";
+  img.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==";
   stage.appendChild(img);
   const cap = root.querySelector(".lightbox-cap");
   const link = document.createElement("a");

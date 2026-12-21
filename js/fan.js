@@ -24,7 +24,9 @@ loadFamily().then((data) => {
 
   function draw() {
     const id = select.value;
-    history.replaceState(null, "", `fan.html?id=${encodeURIComponent(id)}`);
+    if (location.pathname.endsWith("fan.html")) {
+      history.replaceState(null, "", `fan.html?id=${encodeURIComponent(id)}`);
+    }
     content.textContent = "";
     const size = 1180;
     content.style.width = size + "px";
