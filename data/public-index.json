@@ -2,8 +2,8 @@
   "generated_from": "data/people, data/sources, data/stories, data/photos",
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
-    "people": 60,
-    "sources": 48,
+    "people": 61,
+    "sources": 52,
     "stories": 16,
     "photos": 26
   },
@@ -256,6 +256,27 @@
       ],
       "confidence": "family-story",
       "summary": "Son of Andrew Borgese. Brother of Gio Borgese. Living: name and family links only."
+    },
+    {
+      "id": "delia-mariotti",
+      "name": "Delia Mariotti (d. 1986)",
+      "birth_name": "Delia Mariotti",
+      "married_names": [],
+      "also_known_as": [],
+      "living": false,
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "places": [
+        "East Farmingdale, New York"
+      ],
+      "sources": [
+        "src-findagrave-delia-mariotti-1986"
+      ],
+      "confidence": "likely",
+      "summary": "Find a Grave memorial 177758544 records Delia Mariotti buried on 23 July 1986 at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. The memorial marks that date as the interment date. No grave photo. She shares that grave with Guido Mariotti. Her exact relationship to Guido Mariotti is unproven and unknown. She is not treated as his wife.",
+      "death_date": "1986-07-23",
+      "death_place": "Saint Charles Cemetery, East Farmingdale, New York"
     },
     {
       "id": "della-costanza-husband",
@@ -659,17 +680,19 @@
       ],
       "places": [
         "Castelnuovo Belbo",
-        "New York"
+        "New York",
+        "East Farmingdale, New York"
       ],
       "sources": [
         "src-1903-giovanni-saracco-birth",
         "src-1925-saracco-mariotti-marriage",
         "src-2010-elisa-saracco-obit",
         "src-bwn-ep1-nana",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-findagrave-john-saracco-1969"
       ],
       "confidence": "confirmed",
-      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Gloria Borgese also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.",
+      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Gloria Borgese also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened. Find a Grave memorial 253760675 lists John Saracco, 1903-1969, at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. A photo is posted, but the stone inscription has not been read. That memorial is likely his.",
       "birth_date": "1903-06-04",
       "birth_place": "Castelnuovo Belbo, Italy",
       "death_date": 1969,
@@ -745,15 +768,17 @@
       "children": [],
       "places": [
         "Pesaro",
-        "Astoria, New York"
+        "Astoria, New York",
+        "East Farmingdale, New York"
       ],
       "sources": [
         "src-nana-call-2026-12-05",
         "src-bwn-ep1-nana",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-findagrave-guido-mariotti-1990"
       ],
       "confidence": "family-story",
-      "summary": "One of the four Mariotti children named by Gloria Borgese. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best.",
+      "summary": "One of the four Mariotti children named by Gloria Borgese. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best. Find a Grave memorial 177826029 lists Guido Mariotti buried on 29 June 1990 at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No photo. The memorial marks 29 June 1990 as the interment date, which lines up with the tree's 25 June 1990 death in Astoria. Delia Mariotti is buried in the same grave; her relationship to Guido is unknown.",
       "birth_date": "1904-09-28",
       "birth_place": "Pesaro, Italy",
       "death_date": "1990-06-25",
@@ -1503,10 +1528,11 @@
         "src-1938-paul-borgese-naturalization",
         "src-2005-thomas-borgese-obit",
         "src-1940-census-borgese",
-        "src-mbl-thomas-borgese"
+        "src-mbl-thomas-borgese",
+        "src-findagrave-thomas-borgese-2005"
       ],
       "confidence": "confirmed",
-      "summary": "Only child of Paul and Josephine Borgese. Birth in January 1929, New York City. The petition and one Social Security line say January 21; another Social Security line says January 11. Both stay. Died June 8, 2005. A funeral-home page title says June 6; that conflict stays. Married Gloria Borgese.",
+      "summary": "Only child of Paul and Josephine Borgese. Birth in January 1929, New York City. The petition and one Social Security line say January 21; another Social Security line says January 11. Find a Grave also says 21 January 1929. Both birth days stay. Died June 8, 2005. A funeral-home page title says June 6; that conflict stays. Married Gloria Borgese. Find a Grave memorial 179160187 places burial at Woods Hole Village Cemetery, Woods Hole, Massachusetts, and a photo is posted. The 2005 obituary says Churchyard Cemetery, Church of the Messiah. The church cemetery page treats the Churchyard and Woods Hole Village Cemetery as parts of the same church-run burial ground: https://www.churchofthemessiahwoodshole.org/cemetery. Which part holds him is not shown.",
       "birth_date": "1929-01",
       "birth_place": "New York City",
       "death_date": "2005-06-08",
@@ -2051,6 +2077,42 @@
       "summary": "Match names and research questions only. Kit numbers and centimorgan counts stay out of this public layer. No one was contacted."
     },
     {
+      "id": "src-findagrave-delia-mariotti-1986",
+      "title": "Find a Grave memorial for Delia Mariotti, Saint Charles Cemetery, East Farmingdale",
+      "type": "gravestone",
+      "date_covered": 1986,
+      "url": "https://www.findagrave.com/memorial/177758544/delia-mariotti",
+      "people": [
+        "delia-mariotti"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 177758544, opened. Birth unknown. Find a Grave shows death 23 July 1986 and burial at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No grave photo. The memorial says the death date is the interment date. A plot search returned only Delia Mariotti and Guido Mariotti in that grave. The burial record itself is likely. Nothing on the memorial says how Delia was related to Guido Mariotti. That relationship is unknown."
+    },
+    {
+      "id": "src-findagrave-guido-mariotti-1990",
+      "title": "Find a Grave memorial for Guido Mariotti, Saint Charles Cemetery, East Farmingdale",
+      "type": "gravestone",
+      "date_covered": 1990,
+      "url": "https://www.findagrave.com/memorial/177826029/guido-mariotti",
+      "people": [
+        "guido-mariotti-1904"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 177826029, opened. Birth unknown. Find a Grave shows death 29 June 1990 and burial at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No grave photo. The memorial says the death date is the interment date. Dad's Ancestry tree gives death on 25 June 1990 in Astoria. The two dates can both stand: 25 June as the tree's death day, and 29 June as the burial day marked on the memorial. Likely the same man; not proved by a stone inscription."
+    },
+    {
+      "id": "src-findagrave-john-saracco-1969",
+      "title": "Find a Grave memorial for John Saracco, Saint Charles Cemetery, East Farmingdale",
+      "type": "gravestone",
+      "date_covered": "1903-1969",
+      "url": "https://www.findagrave.com/memorial/253760675/john-saracco",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 253760675, opened. Find a Grave shows John Saracco, 1903-1969, buried at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. A photo is posted, but the image was not viewed and the stone inscription has not been read. The memorial gives years only and does not name a spouse.\n\nThis is likely Giovanni Saracco, known as John: the years match his 1903 birth and 1969 death. It is not confirmed from the stone."
+    },
+    {
       "id": "src-findagrave-thomas-borgese",
       "title": "Find a Grave search listing for Thomas Borgese, death year 2005",
       "type": "civil-record",
@@ -2061,6 +2123,18 @@
       ],
       "confidence": "likely",
       "summary": "A search listing for Thomas A. Borgese, death year 2005. The memorial page was not opened."
+    },
+    {
+      "id": "src-findagrave-thomas-borgese-2005",
+      "title": "Find a Grave memorial for Thomas A. Borgese, Woods Hole Village Cemetery",
+      "type": "gravestone",
+      "date_covered": "1929-2005",
+      "url": "https://www.findagrave.com/memorial/179160187/thomas-a-borgese",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 179160187, opened and read. Find a Grave shows birth 21 January 1929, death 8 June 2005, and burial at Woods Hole Village Cemetery, Woods Hole, Barnstable County, Massachusetts. A photo is posted; it has not yet been viewed, so it is not confirmed that the photo shows the stone.\n\nBirth-day conflict: Find a Grave and Dad's Ancestry tree say 21 January 1929. BIRLS and the Social Security records say 11 January 1929. Both stay.\n\nCemetery-name note: the 2005 Falmouth Enterprise obituary says burial at Churchyard Cemetery, Church of the Messiah, Woods Hole. Find a Grave says Woods Hole Village Cemetery. The church cemetery page, https://www.churchofthemessiahwoodshole.org/cemetery, treats the Churchyard and Woods Hole Village Cemetery as named parts of the same church-run burial ground. Which part holds Thomas is not shown. This memorial is likely ours because the dates and place fit; it is not treated as a fully confirmed stone reading."
     },
     {
       "id": "src-general-history-context",

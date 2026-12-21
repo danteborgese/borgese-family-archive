@@ -30,7 +30,7 @@ const LEGACY_SOURCE_IDS = {
   "src-mbl": "src-mbl-thomas-borgese",
   "src-aps-obit": "src-aps-thomas-borgese-obit",
   "src-chapman": "src-chapman-thomas-borgese",
-  "src-findagrave-tom": "src-findagrave-thomas-borgese",
+  "src-findagrave-tom": "src-findagrave-thomas-borgese-2005",
   "src-falmouth-tom-2005": "src-2005-thomas-borgese-obit",
   "src-falmouth-elisa": "src-2010-elisa-saracco-obit",
   "src-falmouth-elisa-2010": "src-2010-elisa-saracco-obit",
