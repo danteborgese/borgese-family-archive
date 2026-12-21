@@ -103,8 +103,11 @@ function lifeBlock(date, place, confidence, sourceIds) {
   };
 }
 
-function adaptPerson(person, stories) {
+function adaptPerson(person, stories, photos) {
   const related = (stories || []).filter((story) => (story.people || []).includes(person.id));
+  const imageIds = person.living ? [] : (photos || [])
+    .filter((photo) => (photo.people || []).includes(person.id))
+    .map((photo) => photo.id);
   return {
     id: person.id,
     displayName: displayName(person),
@@ -122,7 +125,8 @@ function adaptPerson(person, stories) {
       label: "What the notes say",
       value: person.summary || "",
       confidence: person.confidence,
-      sourceIds: person.sources || []
+      sourceIds: person.sources || [],
+      imageIds
     }],
     stories: person.living ? [] : related.map((story) => ({
       context: story.title,
@@ -228,7 +232,8 @@ function buildUnions(people) {
 
 function indexFamily(index, timeline, groups) {
   const stories = index.stories || [];
-  const people = (index.people || []).map((person) => adaptPerson(person, stories));
+  const photos = index.photos || [];
+  const people = (index.people || []).map((person) => adaptPerson(person, stories, photos));
   const unions = buildUnions(index.people || []);
   const sources = (index.sources || []).map(adaptSource);
   const images = (index.photos || []).map(adaptPhoto);
@@ -302,12 +307,48 @@ export function podcastQuoteUrl(sourceId, at) {
   return `https://youtu.be/${id}?t=${Math.floor(seconds)}`;
 }
 
+const MARKDOWN_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+
+function safeHttpUrl(url) {
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") return parsed.href;
+  } catch {
+    return "";
+  }
+  return "";
+}
+
+/** Turn Markdown links such as [Italy stay](https://youtu.be/...) into HTML anchors. */
+export function appendMarkdown(parent, text) {
+  const source = text || "";
+  MARKDOWN_LINK_RE.lastIndex = 0;
+  let cursor = 0;
+  let match;
+  while ((match = MARKDOWN_LINK_RE.exec(source))) {
+    if (match.index > cursor) parent.append(document.createTextNode(source.slice(cursor, match.index)));
+    const href = safeHttpUrl(match[2]);
+    if (href) {
+      const link = document.createElement("a");
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = match[1];
+      parent.appendChild(link);
+    } else {
+      parent.append(document.createTextNode(match[0]));
+    }
+    cursor = match.index + match[0].length;
+  }
+  if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
+}
+
 /** Put quote strings inside text into links. quotes: [{text, at, sourceId}]. Longer phrases win. */
 export function fillQuoted(parent, text, quotes) {
   const source = text || "";
   const marks = (quotes || []).filter((item) => item && item.text && podcastQuoteUrl(item.sourceId, item.at));
   if (!marks.length) {
-    parent.append(document.createTextNode(source));
+    appendMarkdown(parent, source);
     return;
   }
   const found = [];
@@ -322,7 +363,7 @@ export function fillQuoted(parent, text, quotes) {
   found.sort((a, b) => a.start - b.start);
   let cursor = 0;
   for (const hit of found) {
-    if (hit.start > cursor) parent.append(document.createTextNode(source.slice(cursor, hit.start)));
+    if (hit.start > cursor) appendMarkdown(parent, source.slice(cursor, hit.start));
     const link = document.createElement("a");
     link.href = podcastQuoteUrl(hit.sourceId, hit.at);
     link.target = "_blank";
@@ -340,7 +381,7 @@ export function fillQuoted(parent, text, quotes) {
     }
     cursor = after;
   }
-  if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
+  if (cursor < source.length) appendMarkdown(parent, source.slice(cursor));
 }
 
 export function pill(confidence) {
@@ -386,11 +427,17 @@ export function sourceList(ids, data) {
       li.appendChild(a);
       if (src.covers) {
         const span = document.createElement("span");
-        span.textContent = ` Covers ${src.covers}.`;
+        span.append(" Covers ");
+        appendMarkdown(span, src.covers);
+        span.append(".");
         li.appendChild(span);
       }
     } else {
-      li.textContent = src.covers ? `${src.title}. Covers ${src.covers}.` : src.title;
+      li.append(src.covers ? `${src.title}. Covers ` : src.title);
+      if (src.covers) {
+        appendMarkdown(li, src.covers);
+        li.append(".");
+      }
     }
     ul.appendChild(li);
   }

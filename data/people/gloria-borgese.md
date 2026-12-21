@@ -19,6 +19,7 @@ children:
   - andrew-borgese
 places: []
 sources:
+  - src-1969-john-saracco-obit
   - src-2010-elisa-saracco-obit
   - src-2005-thomas-borgese-obit
   - src-nana-call-2026-12-05

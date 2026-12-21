@@ -2,10 +2,10 @@
   "generated_from": "data/people, data/sources, data/stories, data/photos",
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
-    "people": 63,
-    "sources": 57,
+    "people": 66,
+    "sources": 63,
     "stories": 16,
-    "photos": 26
+    "photos": 38
   },
   "people": [
     {
@@ -158,7 +158,7 @@
         "src-gravestone-sweeps-2026"
       ],
       "confidence": "likely",
-      "summary": "Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved. Find a Grave memorial 306500626, Anthony Farinella, born 1910 and died 6 August 1951, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-16, is a strong candidate that still needs verification. The 1910 birth year matches the brother born about 1910 on Dad's Ancestry tree, and the grave is next to Peter Farinella. His canonical name and dates stay unchanged until the match is confirmed."
+      "summary": "Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved. Find a Grave memorial 306500626, Anthony Farinella, born 1910 and died 6 August 1951, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-16, is a strong candidate that still needs verification. The stone photograph reads FARINELLA / ANTHONY 1910–1951 | 49/16 | ANTONIO 1869–1956. The 1910 birth year matches the brother born about 1910 on Dad's Ancestry tree, and the grave is next to Peter Farinella. His canonical name and dates stay unchanged until the match is confirmed."
     },
     {
       "id": "antonino-borgese",
@@ -235,10 +235,11 @@
       "sources": [
         "src-1921-sofia-paolo-borgese",
         "src-findagrave-carlo-mirto-1959",
+        "src-1959-carlo-mirto-obit",
         "src-gravestone-sweeps-2026"
       ],
       "confidence": "confirmed",
-      "summary": "Named as a cousin on Paolo Borgese's 1921 passenger list. No birth or death dates for our Carlo are in the notes. Find a Grave memorial 109317715, Carlo \"Charles\" Mirto, born 7 March 1889 in Misilmeri and died 14 November 1959, is a candidate only and needs verification. The Misilmeri origin matches, but without dates for our Carlo it is not confirmed as the same man. His canonical name and dates stay unchanged."
+      "summary": "Named as a cousin on Paolo Borgese's 1921 passenger list. No birth or death dates for our Carlo are in the notes. Find a Grave memorial 109317715, Carlo \"Charles\" Mirto, born 7 March 1889 in Misilmeri and died 14 November 1959, is a candidate only and needs verification. The stone photograph reads MIRTO / CARLO 1889–1959 / FRANCES 1885–1971. A candidate clipping from the Poughkeepsie New Yorker of November 14, 1959, names Carlo (Charles) Mirto, retired barber. The Misilmeri origin matches, but without dates for our Carlo it is not confirmed as the same man. His canonical name and dates stay unchanged."
     },
     {
       "id": "dante-borgese",
@@ -359,6 +360,7 @@
         "src-1942-elisa-naturalization",
         "src-1922-verdi-mariotti",
         "src-1925-saracco-mariotti-marriage",
+        "src-1969-john-saracco-obit",
         "src-2010-elisa-saracco-obit",
         "src-ssdi-elisa-saracco",
         "src-dante-noni-name",
@@ -366,7 +368,7 @@
         "src-gravestone-sweeps-2026"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010. A firsthand family account from Dante Borgese, labeled family-story, says she was not buried. She was cremated in Falmouth, Massachusetts, and her ashes were spread over Vineyard Sound in Woods Hole by Gloria Borgese, her grandchildren, and her great-grandchildren. Priestess Deborah Warner of the Church of the Messiah in Woods Hole was present and said a few words. That account explains why no burial or Find a Grave memorial for her has been found in Woods Hole Village Cemetery or Saint Charles Cemetery.",
+      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. John's 1969 Daily News death notice names his wife as Elisa (Mariotti). The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010. A firsthand family account from Dante Borgese, labeled family-story, says she was not buried. She was cremated in Falmouth, Massachusetts, and her ashes were spread over Vineyard Sound in Woods Hole by Gloria Borgese, her grandchildren, and her great-grandchildren. Priestess Deborah Warner of the Church of the Messiah in Woods Hole was present and said a few words. That account explains why no burial or Find a Grave memorial for her has been found in Woods Hole Village Cemetery or Saint Charles Cemetery.",
       "birth_date": "1907-05-31",
       "birth_place": "Pesaro, Italy",
       "death_date": "2010-08-28",
@@ -688,21 +690,23 @@
       "places": [
         "Castelnuovo Belbo",
         "New York",
+        "Rego Park, New York",
         "East Farmingdale, New York"
       ],
       "sources": [
         "src-1903-giovanni-saracco-birth",
         "src-1925-saracco-mariotti-marriage",
+        "src-1969-john-saracco-obit",
         "src-2010-elisa-saracco-obit",
         "src-bwn-ep1-nana",
         "src-dad-ancestry-tree",
         "src-findagrave-john-saracco-1969"
       ],
       "confidence": "confirmed",
-      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Gloria Borgese also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened. Find a Grave memorial 253760675 lists John Saracco, 1903-1969, at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. A photo is posted, but the stone inscription has not been read. That memorial is likely his.",
+      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. The Daily News death notice of July 24, 1969, says John Saracco died on July 22, 1969, beloved husband of Elisa (Mariotti), devoted father of Gloria Borgese, and survived by 3 grandchildren. Funeral Saturday from Leo F. Kearns Funeral Home, Rego Park; Mass at Our Lady Queen of Martyrs Church; interment St. Charles Cemetery. Elisa's 2010 obituary also says John Saracco died in 1969. Find a Grave memorial 253760675 and the stone photograph show SARACCO / IN GOD'S CARE / 1903 JOHN 1969 at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. The stone does not name Elisa, which fits the family account that she was later cremated.",
       "birth_date": "1903-06-04",
       "birth_place": "Castelnuovo Belbo, Italy",
-      "death_date": 1969,
+      "death_date": "1969-07-22",
       "death_place": "United States"
     },
     {
@@ -752,6 +756,7 @@
       ],
       "places": [],
       "sources": [
+        "src-1969-john-saracco-obit",
         "src-2010-elisa-saracco-obit",
         "src-2005-thomas-borgese-obit",
         "src-nana-call-2026-12-05",
@@ -915,6 +920,27 @@
       "summary": "Married to Joan Ripple. Dad's Ancestry tree lists John W Ripple. Living: name and family links only."
     },
     {
+      "id": "joseph-borgese",
+      "name": "Joseph Borgese",
+      "birth_name": "Joseph Borgese",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record",
+        "src-1972-thomas-borgese-obit-star-ledger"
+      ],
+      "confidence": "confirmed",
+      "summary": "Named as a son of Thomas Borgese and Rosalia. Living: name and family links only."
+    },
+    {
       "id": "josephine-citta-farinella-1911",
       "name": "Josephine Citta Farinella (1911-1943)",
       "birth_name": "Josephine Citta",
@@ -933,7 +959,7 @@
         "src-findagrave-peter-farinella-1962"
       ],
       "confidence": "likely",
-      "summary": "Named on Find a Grave memorial 306500836 as the spouse of Peter Farinella, with the married name Josephine Citta Farinella and the years 1911-1943. That married name is taken from the memorial. Her link to our Farinella family depends on whether Peter Farinella is Josephine Farinella's brother, which is still unverified.",
+      "summary": "Named on Find a Grave memorial 306500836 as the spouse of Peter Farinella, with the married name Josephine Citta Farinella and the years 1911-1943. The stone photograph reads JOSEPHINE 1911–1943 beside PETER 1907–1962. That married name is taken from the memorial. Her link to our Farinella family depends on whether Peter Farinella is Josephine Farinella's brother, which is still unverified.",
       "birth_date": 1911,
       "death_date": 1943
     },
@@ -1269,6 +1295,30 @@
       "summary": "Gloria Borgese said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which."
     },
     {
+      "id": "peter-anthony-borgese",
+      "name": "Peter Anthony Borgese",
+      "birth_name": "Peter Anthony Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Peter Borgese"
+      ],
+      "living": true,
+      "parents": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record",
+        "src-1972-thomas-borgese-obit-star-ledger",
+        "src-1972-dicamillo-borgese-engagement"
+      ],
+      "confidence": "confirmed",
+      "summary": "Named as a son of Thomas Borgese and Rosalia. Living: name and family links only."
+    },
+    {
       "id": "peter-farinella-1907",
       "name": "Peter Farinella (1907-1962)",
       "birth_name": "Peter Farinella",
@@ -1285,10 +1335,11 @@
         "Middle Village, Queens, New York"
       ],
       "sources": [
-        "src-findagrave-peter-farinella-1962"
+        "src-findagrave-peter-farinella-1962",
+        "src-gravestone-sweeps-2026"
       ],
       "confidence": "likely",
-      "summary": "Find a Grave memorial 306500836 lists Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, and buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-15. A photo is posted. The memorial lists spouse Josephine Citta Farinella. This Peter is a likely candidate, still needing verification, for Josephine Farinella's brother Peter, born about 1908 on Dad's Ancestry tree. His grave is next to Anthony Farinella, 1910-1951. He is not yet placed as a proved brother on this tree.",
+      "summary": "Find a Grave memorial 306500836 lists Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, and buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-15. The stone photograph reads FARINELLA / JOSEPHINE 1911–1943 | 49/15 | PETER 1907–1962. The memorial lists spouse Josephine Citta Farinella. This Peter is a likely candidate, still needing verification, for Josephine Farinella's brother Peter, born about 1908 on Dad's Ancestry tree. His grave is next to Anthony Farinella, 1910-1951. He is not yet placed as a proved brother on this tree.",
       "birth_date": 1907,
       "death_date": "1962-10-27",
       "death_place": "Hempstead, Nassau County, New York"
@@ -1409,6 +1460,36 @@
       "summary": "Birth name Rosa Leone. The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link and the married form Farrinella. The other children are Gloria Borgese's list; it is not proved that Rose was the mother of each of them.",
       "birth_date": "about 1880",
       "birth_place": "Italy"
+    },
+    {
+      "id": "rosalia-borgese-hackensack",
+      "name": "Rosalia Borgese (Hackensack)",
+      "birth_name": "Rosalia Borgese",
+      "married_names": [
+        "Rosalia Borgese"
+      ],
+      "also_known_as": [],
+      "living": false,
+      "parents": [],
+      "spouses": [
+        "thomas-borgese-1915"
+      ],
+      "children": [
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
+      "places": [
+        "Hackensack, New Jersey"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record",
+        "src-1972-thomas-borgese-obit-star-ledger",
+        "src-1972-dicamillo-borgese-engagement",
+        "src-findagrave-thomas-borgese-1972"
+      ],
+      "confidence": "confirmed",
+      "summary": "Wife of Thomas Borgese (1915-1972). The August 11, 1972 engagement notice and the October 12, 1972 death notices call her the late Rosalia / the late Mrs. Rosalia Borgese. No birth or death year is in the notices we opened. Find a Grave lists a spouse Rosalia Lodico Borgese on memorial 273883746; that maiden name is not confirmed from a newspaper notice we opened. She is not Rosalía Ocello.",
+      "death_place": "Hackensack, New Jersey"
     },
     {
       "id": "rosalia-farinella-1877",
@@ -1535,17 +1616,26 @@
       "also_known_as": [],
       "living": false,
       "parents": [],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "rosalia-borgese-hackensack"
+      ],
+      "children": [
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
       "places": [
         "Palermo",
         "Hackensack, New Jersey"
       ],
       "sources": [
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-1972-thomas-borgese-obit-record",
+        "src-1972-thomas-borgese-obit-star-ledger",
+        "src-1972-dicamillo-borgese-engagement",
+        "src-findagrave-thomas-borgese-1972"
       ],
       "confidence": "likely",
-      "summary": "A different Thomas Borgese, born February 25, 1915, Palermo, died October 1972, buried in Hackensack. Link to our family is unproven. He is not the father of Thomas Borgese (1929-2005).",
+      "summary": "A different Thomas Borgese from Thomas Borgese (1929-2005). Born February 25, 1915, Palermo, died October 1972. The Record and The Star-Ledger of October 12, 1972, say he lived at 779 Summit Ave., Hackensack; that he was the widower of Rosalia; that he was the father of Joseph and Peter Borgese; and that he was the son of Mrs. Anna Borgese, then living. Funeral Saturday, October 14, 1972, from J. Rocciola Funeral Home; Mass at Holy Trinity R.C. Church; interment St. Joseph's Cemetery. The August 11, 1972 engagement notice also names him as the father of Peter Anthony Borgese and names the late Mrs. Rosalia Borgese. Find a Grave memorial 273883746 is a possible match with no photo; it lists death on 6 October 1972 in Palermo and burial at Saint Joseph's Cemetery, Hackensack. That memorial still needs verification. Link to our family is unproven. He is not the father of Thomas Borgese (1929-2005).",
       "birth_date": "1915-02-25",
       "birth_place": "Palermo, Italy",
       "death_date": "1972-10",
@@ -1587,7 +1677,7 @@
         "src-findagrave-thomas-borgese-2005"
       ],
       "confidence": "confirmed",
-      "summary": "Only child of Paul and Josephine Borgese. Birth in January 1929, New York City. The petition and one Social Security line say January 21; another Social Security line says January 11. Find a Grave also says 21 January 1929. Both birth days stay. Died June 8, 2005. A funeral-home page title says June 6; that conflict stays. Married Gloria Borgese. Find a Grave memorial 179160187 places burial at Woods Hole Village Cemetery, Woods Hole, Massachusetts, and a photo is posted. The 2005 obituary says Churchyard Cemetery, Church of the Messiah. The church cemetery page treats the Churchyard and Woods Hole Village Cemetery as parts of the same church-run burial ground: https://www.churchofthemessiahwoodshole.org/cemetery. Which part holds him is not shown.",
+      "summary": "Only child of Paul and Josephine Borgese. Birth in January 1929, New York City. The petition and one Social Security line say January 21; another Social Security line says January 11. The Find a Grave stone photograph reads THOMAS A. / JAN. 21. 1929 / JUNE 8. 2005. Both birth days stay. Died June 8, 2005. A funeral-home page title says June 6; that conflict stays. Married Gloria Borgese. Find a Grave memorial 179160187 places burial at Woods Hole Village Cemetery, Woods Hole, Massachusetts. The 2005 obituary says Churchyard Cemetery, Church of the Messiah. The church cemetery page treats the Churchyard and Woods Hole Village Cemetery as parts of the same church-run burial ground: https://www.churchofthemessiahwoodshole.org/cemetery. Which part holds him is not shown.",
       "birth_date": "1929-01",
       "birth_place": "New York City",
       "death_date": "2005-06-08",
@@ -1902,6 +1992,76 @@
       "summary": "Groom Thomas Borgese and bride Gloria Babacco. Babacco is read as a slip for Saracco. The certificate image has not been seen."
     },
     {
+      "id": "src-1959-carlo-mirto-obit",
+      "title": "Poughkeepsie New Yorker, November 14, 1959, Carlo Mirto, Retired Barber",
+      "type": "obituary",
+      "date_covered": "1959-11-14",
+      "url": "https://www.findagrave.com/memorial/109317715/carlo-mirto",
+      "people": [
+        "carlo-mirto"
+      ],
+      "confidence": "likely",
+      "summary": "Candidate clipping only. The photograph of this notice is posted on Find a Grave memorial 109317715. The clipping is headed \"Carlo Mirto, Retired Barber,\" from the Poughkeepsie New Yorker, Saturday, November 14, 1959.\n\nThe notice says Carlo (Charles) Mirto died at 71 at his home after a brief illness, after operating barber shops for 54 years, including the Columbia barbershop. It gives a birth in Italy on March 7, 1888. The stone and the memorial say 1889. Both readings stay. Survivors named include his wife and children. Funeral at Torsone Memorial Funeral Home, requiem at Holy Trinity church, burial in St. Peter's Cemetery.\n\nThis clipping belongs to the candidate memorial. It is not confirmed as the cousin Carlo Mirto named on Paolo Borgese's 1921 passenger list. Our Carlo's canonical name and dates stay unchanged."
+    },
+    {
+      "id": "src-1969-john-saracco-obit",
+      "title": "Daily News, New York, July 24, 1969, page 69, death notice of John Saracco",
+      "type": "obituary",
+      "date_covered": "1969-07-22",
+      "url": "https://www.newspapers.com/image/395231016/?article=b4abbfe2-6360-4a8a-a6f4-2af763f5efc8",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907",
+        "gloria-borgese"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed death notice. Daily News (New York, NY), Thursday, July 24, 1969, page 69. Page image: https://www.newspapers.com/image/395231016/?match=1\n\nVerbatim: \"SARACCO—John. On July 22, 1969. Beloved husband of Elisa (Mariotti). Devoted father of Gloria Borgese. Also survived by 3 grandchildren. Reposing Leo F. Kearns Funeral Home, 61-40 Woodhaven Blvd., Rego Park. Funeral Sat., 9 A.M. Mass, Our Lady Queen of Martyrs Church, 9:30 A.M. Interment, St. Charles Cemetery.\"\n\nConfirmed facts: died July 22, 1969; husband of Elisa (née Mariotti); father of Gloria Borgese; survived by 3 grandchildren; funeral Saturday, July 26, 1969, from Leo F. Kearns Funeral Home, Rego Park; Mass at Our Lady Queen of Martyrs Church; interment St. Charles Cemetery. This notice is primary-source confirmation for the married names Elisa Saracco (née Mariotti) and Gloria Borgese (née Saracco)."
+    },
+    {
+      "id": "src-1972-dicamillo-borgese-engagement",
+      "title": "The Record, Hackensack, August 11, 1972, page 15, Di Camillo-Borgese engagement notice",
+      "type": "newspaper",
+      "date_covered": "1972-08-11",
+      "url": "https://www.newspapers.com/article/the-record-di-camillo-borgese-engageme/212600621/",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "peter-anthony-borgese"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed engagement notice. The Record (Hackensack, NJ), Friday, August 11, 1972, page 15.\n\nThe notice announces the engagement of Judith Ann Di Camillo to Peter Anthony Borgese, son of Thomas Borgese of Hackensack and the late Mrs. Rosalia Borgese. A December wedding is planned. Living relatives are named only. Street addresses, schools, and employers of living people are omitted from this public record, and those lines are blacked out on the clipping kept with this source.\n\nThis notice confirms that Rosalia was already deceased by August 1972, and that Peter Anthony Borgese is a son of Thomas Borgese (1915-1972)."
+    },
+    {
+      "id": "src-1972-thomas-borgese-obit-record",
+      "title": "The Record, Hackensack, October 12, 1972, page 40, death notice of Thomas Borgese",
+      "type": "obituary",
+      "date_covered": "1972-10",
+      "url": "https://www.newspapers.com/image/491649679/?clipping_id=212600664",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed death notice. The Record (Hackensack, NJ), Thursday, October 12, 1972, page 40. The same notice also ran October 12, page 17, and October 13, pages 15 and 24.\n\nVerbatim: \"BORGESE—Thomas of 779 Summit Avenue, Hackensack. Beloved husband of the late Rosalia and loving father of Joseph and Peter Borgese. Devoted son of Mrs. Anna Borgese. Funeral from the J. Rocciola Funeral Home, 119 Essex Street, Hackensack on Saturday October 14 at 8:30 A.M. Burial Mass Holy Trinity R.C. Church at 9:30 A.M. Interment St. Joseph's Cemetery. Visiting hours Thursday 7-10 P.M., Friday 2-4 and 7-10 P.M.\"\n\nConfirmed facts: residence 779 Summit Ave., Hackensack; widower of Rosalia; father of Joseph and Peter Borgese; son of Mrs. Anna Borgese, who was still living in October 1972; funeral Saturday, October 14, 1972, from J. Rocciola Funeral Home; Mass at Holy Trinity R.C. Church; interment St. Joseph's Cemetery. Joseph Borgese and Peter Borgese are living relatives and appear here as names only. This Thomas Borgese is not the father of Thomas Borgese (1929-2005). The link from this Hackensack family to the rest of our tree is still unproven."
+    },
+    {
+      "id": "src-1972-thomas-borgese-obit-star-ledger",
+      "title": "The Star-Ledger, Newark, October 12, 1972, page 56, death notice of Thomas Borgese",
+      "type": "obituary",
+      "date_covered": "1972-10",
+      "url": "https://www.newspapers.com/article/the-star-ledger-thomas-borgese-death-not/212600583/",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed death notice. The Star-Ledger (Newark, NJ), Thursday, October 12, 1972, page 56. The same notice also ran October 13, page 64.\n\nThe clipping names Thomas Borgese of 779 Summit, the late Rosalia, loving father of Joseph and Peter Borgese, devoted son of Mrs. Anna Borgese. Funeral from the J. Rocciola Funeral Home, 119 Essex St., Hackensack, on Saturday, Oct. 14, at 8:30 A.M. Burial Mass Holy Trinity R.C. Church, 9:30 A.M. Interment St. Joseph's Cemetery. Visiting hours Thursday 7-10 P.M., Friday 2-4 and 7-10 P.M.\n\nThis notice agrees with The Record of the same date. Joseph Borgese and Peter Borgese are living relatives and appear here as names only."
+    },
+    {
       "id": "src-2005-thomas-borgese-obit",
       "title": "Falmouth Enterprise, June 10, 2005, page 2, obituary of Thomas A. Borgese",
       "type": "obituary",
@@ -2155,7 +2315,7 @@
         "anthony-farinella"
       ],
       "confidence": "likely",
-      "summary": "Memorial 306500626. The listing gives Anthony Farinella, born 1910, died 6 August 1951 in Smithtown, Suffolk County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-16. A photo is posted.\n\nThis is a strong candidate that still needs verification. The 1910 birth year matches Josephine Farinella's brother Anthony, born about 1910 on Dad's Ancestry tree. The grave is next to Peter Farinella, 1907-1962, in the same section. The memorial has not been tied to our Anthony by a record we have opened."
+      "summary": "Memorial 306500626, opened, and the stone photograph read. The listing gives Anthony Farinella, born 1910, died 6 August 1951 in Smithtown, Suffolk County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-16. The shared stone reads FARINELLA / ANTHONY 1910–1951 | 49/16 | ANTONIO 1869–1956. Antonio Farinella is memorial 306500638.\n\nThis is a strong candidate that still needs verification. The 1910 birth year matches Josephine Farinella's brother Anthony, born about 1910 on Dad's Ancestry tree. The grave is next to Peter Farinella, 1907-1962, in the same section. The memorial has not been tied to our Anthony by a record we have opened. Antonio Farinella on the same stone is part of this candidate cluster and is not placed on our tree."
     },
     {
       "id": "src-findagrave-carlo-mirto-1959",
@@ -2167,7 +2327,7 @@
         "carlo-mirto"
       ],
       "confidence": "family-story",
-      "summary": "Memorial 109317715. The listing gives Carlo \"Charles\" Mirto, born 7 March 1889, died 14 November 1959, born in Misilmeri, Sicily, buried at Saint Peters Cemetery, Poughkeepsie, Dutchess County, New York. A photo is posted. The memorial lists spouse Francesca LeVitino Mirto and children Salvatore and Gertrude.\n\nThis is a candidate only and needs verification. The Misilmeri birthplace matches the cousin Carlo Mirto named on Paolo Borgese's 1921 Sofia manifest. We do not yet have birth or death dates for our Carlo Mirto, so this memorial is not confirmed as the same man."
+      "summary": "Memorial 109317715, opened, with the stone photograph and a 1959 newspaper clipping read. The listing gives Carlo \"Charles\" Mirto, born 7 March 1889, died 14 November 1959, born in Misilmeri, Sicily, buried at Saint Peters Cemetery, Poughkeepsie, Dutchess County, New York. The stone reads MIRTO / CARLO 1889–1959 / FRANCES 1885–1971. The stone spells her name FRANCES; the memorial lists Francesca LeVitino Mirto. The memorial lists children Salvatore and Gertrude.\n\nThis is a candidate only and needs verification. The Misilmeri birthplace matches the cousin Carlo Mirto named on Paolo Borgese's 1921 Sofia manifest. We do not yet have birth or death dates for our Carlo Mirto, so this memorial is not confirmed as the same man. The candidate clipping gives a birth date of March 7, 1888; the stone and memorial say 1889. Both readings stay."
     },
     {
       "id": "src-findagrave-delia-mariotti-1986",
@@ -2202,8 +2362,8 @@
       "people": [
         "giovanni-saracco-1903"
       ],
-      "confidence": "likely",
-      "summary": "Memorial 253760675, opened. Find a Grave shows John Saracco, 1903-1969, buried at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. A photo is posted, but the image was not viewed and the stone inscription has not been read. The memorial gives years only and does not name a spouse.\n\nThis is likely Giovanni Saracco, known as John: the years match his 1903 birth and 1969 death. It is not confirmed from the stone."
+      "confidence": "confirmed",
+      "summary": "Memorial 253760675, opened, and the stone photograph read. Find a Grave shows John Saracco, 1903-1969, buried at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. The stone reads a relief of Jesus' head with roses, then SARACCO / IN GOD'S CARE / 1903 JOHN 1969. No other name and no military emblem.\n\nThe Daily News notice of July 24, 1969, names John Saracco, husband of Elisa (Mariotti), father of Gloria Borgese, with interment at St. Charles Cemetery. Together the notice and the stone confirm this memorial as Giovanni Saracco, known as John."
     },
     {
       "id": "src-findagrave-peter-farinella-1962",
@@ -2216,7 +2376,7 @@
         "josephine-citta-farinella-1911"
       ],
       "confidence": "likely",
-      "summary": "Memorial 306500836. The listing gives Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-15. A photo is posted. The memorial lists spouse Josephine Citta Farinella, 1911-1943.\n\nThis is a candidate that still needs verification. Dad's Ancestry tree lists Josephine Farinella's brother Peter as born about 1908. The grave is next to Anthony Farinella, 1910-1951, in the same section. The memorial has not been tied to our Peter by a record we have opened. The spouse name on this memorial is recorded as written there."
+      "summary": "Memorial 306500836, opened, and the stone photograph read. The listing gives Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-15. The stone reads FARINELLA / JOSEPHINE 1911–1943 | 49/15 | PETER 1907–1962. The memorial lists spouse Josephine Citta Farinella, 1911-1943.\n\nThis is a candidate that still needs verification. Dad's Ancestry tree lists Josephine Farinella's brother Peter as born about 1908. The grave is next to Anthony Farinella, 1910-1951, in the same section. The memorial has not been tied to our Peter by a record we have opened. The spouse name on this memorial is recorded as written there."
     },
     {
       "id": "src-findagrave-thomas-borgese",
@@ -2231,6 +2391,19 @@
       "summary": "A search listing for Thomas A. Borgese, death year 2005. The memorial page was not opened."
     },
     {
+      "id": "src-findagrave-thomas-borgese-1972",
+      "title": "Find a Grave memorial for Thomas Borgese, Saint Joseph's Cemetery, Hackensack, a candidate only",
+      "type": "gravestone",
+      "date_covered": "1915-1972",
+      "url": "https://www.findagrave.com/memorial/273883746/thomas-borgese",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 273883746, opened. No grave photo. The listing gives Thomas Borgese, born 25 February 1915, Misilmeri, Sicily, died 6 October 1972, Palermo, Sicily, buried at Saint Joseph's Cemetery and Mausoleum, Hackensack, Bergen County, New Jersey. The memorial lists spouse Rosalia Lodico Borgese.\n\nThis is a possible match that still needs verification. The 1972 Hackensack death notices confirm burial at St. Joseph's Cemetery and a wife named Rosalia, but they do not give the October 6 day or a Palermo death place. Those memorial details stay unconfirmed. The maiden name Lodico is not in the newspaper notices we opened."
+    },
+    {
       "id": "src-findagrave-thomas-borgese-2005",
       "title": "Find a Grave memorial for Thomas A. Borgese, Woods Hole Village Cemetery",
       "type": "gravestone",
@@ -2240,7 +2413,7 @@
         "thomas-borgese-1929"
       ],
       "confidence": "likely",
-      "summary": "Memorial 179160187, opened and read. Find a Grave shows birth 21 January 1929, death 8 June 2005, and burial at Woods Hole Village Cemetery, Woods Hole, Barnstable County, Massachusetts. A photo is posted; it has not yet been viewed, so it is not confirmed that the photo shows the stone.\n\nBirth-day conflict: Find a Grave and Dad's Ancestry tree say 21 January 1929. BIRLS and the Social Security records say 11 January 1929. Both stay.\n\nCemetery-name note: the 2005 Falmouth Enterprise obituary says burial at Churchyard Cemetery, Church of the Messiah, Woods Hole. Find a Grave says Woods Hole Village Cemetery. The church cemetery page, https://www.churchofthemessiahwoodshole.org/cemetery, treats the Churchyard and Woods Hole Village Cemetery as named parts of the same church-run burial ground. Which part holds Thomas is not shown. This memorial is likely ours because the dates and place fit; it is not treated as a fully confirmed stone reading."
+      "summary": "Memorial 179160187, opened, and the stone photograph read. The stone reads BORGESE / THOMAS A. / JAN. 21. 1929 / JUNE 8. 2005. The right panel is empty. Find a Grave places burial at Woods Hole Village Cemetery, Woods Hole, Barnstable County, Massachusetts.\n\nBirth-day conflict: the stone, Find a Grave, and Dad's Ancestry tree say 21 January 1929. BIRLS and the Social Security records say 11 January 1929. Both stay.\n\nCemetery-name note: the 2005 Falmouth Enterprise obituary says burial at Churchyard Cemetery, Church of the Messiah, Woods Hole. Find a Grave says Woods Hole Village Cemetery. The church cemetery page, https://www.churchofthemessiahwoodshole.org/cemetery, treats the Churchyard and Woods Hole Village Cemetery as named parts of the same church-run burial ground. Which part holds Thomas is not shown. This memorial is likely ours because the dates and place fit."
     },
     {
       "id": "src-general-history-context",
@@ -2289,10 +2462,13 @@
         "carlo-mirto",
         "anthony-farinella",
         "peter-farinella-1907",
-        "elisa-mariotti-1907"
+        "elisa-mariotti-1907",
+        "giovanni-saracco-1903",
+        "thomas-borgese-1929",
+        "thomas-borgese-1915"
       ],
       "confidence": "likely",
-      "summary": "Search log so the same sweeps are not repeated. On 20 December 2026, Find a Grave sweep 2 covered Farinella, Leone, Della Costanza, Portanova, Mirto, and Cherry, plus the saved Mariotti and Saracco dumps. No confirmed matches turned up outside the two Farinella candidates, Anthony Farinella and Peter Farinella. The Carlo Mirto memorial remains a candidate only.\n\nThe same day, a BillionGraves browser sweep covered Borgese, Saracco, Mariotti, Farinella, Della Costanza, Soave, Portanova, and Mirto, and Saint Charles Resurrection Cemetery in Farmingdale, New York. That cemetery index is only about 1 percent indexed, with 2,724 records. The sweep found zero clear matches."
+      "summary": "Search log so the same sweeps are not repeated. On 20 December 2026, Find a Grave sweep 2 covered Farinella, Leone, Della Costanza, Portanova, Mirto, and Cherry, plus the saved Mariotti and Saracco dumps. No confirmed matches turned up outside the two Farinella candidates, Anthony Farinella and Peter Farinella. The Carlo Mirto memorial remains a candidate only.\n\nThe same day, a BillionGraves browser sweep covered Borgese, Saracco, Mariotti, Farinella, Della Costanza, Soave, Portanova, and Mirto, and Saint Charles Resurrection Cemetery in Farmingdale, New York. That cemetery index is only about 1 percent indexed, with 2,724 records. The sweep found zero clear matches.\n\nOn 21 December 2026 the candidate memorials with photos were opened again and the stone photographs were read. John Saracco's stone and the 1969 Daily News notice confirm memorial 253760675. Thomas A. Borgese's stone was read; the January 11 versus January 21 birth-day conflict stays. Carlo Mirto, Anthony Farinella, Peter Farinella, and the shared Farinella stones remain candidates that still need verification. Thomas Borgese (1915-1972), Guido Mariotti, and Delia Mariotti still have no grave photo."
     },
     {
       "id": "src-joan-facebook-cousin-lead",
@@ -2791,6 +2967,21 @@
       "confidence": "confirmed"
     },
     {
+      "id": "img-engagement-dicamillo-borgese-1972",
+      "file": "assets/records/obits/the-record-1972-08-11-dicamillo-borgese-engagement.jpg",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "peter-anthony-borgese"
+      ],
+      "sources": [
+        "src-1972-dicamillo-borgese-engagement"
+      ],
+      "date_approx": "1972-08-11",
+      "caption": "The Record, August 11, 1972, page 15. Engagement notice naming Peter Anthony Borgese as the son of Thomas Borgese and the late Rosalia Borgese. Living people's addresses, schools, and employers are blacked out.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-grave-7225",
       "file": "assets/photos/graves/img_7225.restored.jpg",
       "people": [
@@ -2830,6 +3021,104 @@
       "confidence": "likely"
     },
     {
+      "id": "img-grave-anthony-antonio-farinella",
+      "file": "assets/photos/graves/306500626-anthony-antonio-farinella.jpg",
+      "people": [
+        "anthony-farinella"
+      ],
+      "sources": [
+        "src-findagrave-anthony-farinella-1951"
+      ],
+      "date_approx": "2026-09",
+      "caption": "Candidate stone only. Reads FARINELLA / ANTHONY 1910-1951 and ANTONIO 1869-1956. Not yet tied to our Anthony Farinella.",
+      "confidence": "likely"
+    },
+    {
+      "id": "img-grave-carlo-mirto",
+      "file": "assets/photos/graves/109317715-carlo-mirto.jpg",
+      "people": [
+        "carlo-mirto"
+      ],
+      "sources": [
+        "src-findagrave-carlo-mirto-1959"
+      ],
+      "date_approx": "2013-04",
+      "caption": "Candidate stone only. Reads MIRTO / CARLO 1889-1959 / FRANCES 1885-1971. Not confirmed as our Carlo Mirto.",
+      "confidence": "family-story"
+    },
+    {
+      "id": "img-grave-farinella-stones-angle",
+      "file": "assets/photos/graves/306500836-farinella-stones-angle.jpg",
+      "people": [
+        "anthony-farinella",
+        "peter-farinella-1907",
+        "josephine-citta-farinella-1911"
+      ],
+      "sources": [
+        "src-findagrave-anthony-farinella-1951",
+        "src-findagrave-peter-farinella-1962"
+      ],
+      "date_approx": "2026-09",
+      "caption": "Candidate cluster only. Angle view of the two Farinella stones at Saint John Cemetery, Middle Village. Still needs verification.",
+      "confidence": "likely"
+    },
+    {
+      "id": "img-grave-farinella-stones-wide",
+      "file": "assets/photos/graves/306500836-farinella-stones-wide.jpg",
+      "people": [
+        "anthony-farinella",
+        "peter-farinella-1907",
+        "josephine-citta-farinella-1911"
+      ],
+      "sources": [
+        "src-findagrave-anthony-farinella-1951",
+        "src-findagrave-peter-farinella-1962"
+      ],
+      "date_approx": "2026-09",
+      "caption": "Candidate cluster only. Wide view of the two Farinella stones side by side at Saint John Cemetery, Middle Village. Still needs verification.",
+      "confidence": "likely"
+    },
+    {
+      "id": "img-grave-john-saracco",
+      "file": "assets/photos/graves/253760675-john-saracco.jpg",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-findagrave-john-saracco-1969"
+      ],
+      "date_approx": "2023-05",
+      "caption": "Stone of John Saracco, 1903-1969, Saint Charles Cemetery. Reads SARACCO / IN GOD'S CARE / 1903 JOHN 1969.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-grave-peter-josephine-farinella",
+      "file": "assets/photos/graves/306500836-peter-josephine-farinella.jpg",
+      "people": [
+        "peter-farinella-1907",
+        "josephine-citta-farinella-1911"
+      ],
+      "sources": [
+        "src-findagrave-peter-farinella-1962"
+      ],
+      "date_approx": "2026-09",
+      "caption": "Candidate stone only. Reads FARINELLA / JOSEPHINE 1911-1943 and PETER 1907-1962. Not yet tied to our Farinella family.",
+      "confidence": "likely"
+    },
+    {
+      "id": "img-grave-thomas-a-borgese-2005",
+      "file": "assets/photos/graves/179160187-thomas-a-borgese.jpg",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "sources": [
+        "src-findagrave-thomas-borgese-2005"
+      ],
+      "date_approx": "2017-05",
+      "caption": "Stone of Thomas A. Borgese, Woods Hole Village Cemetery. Reads BORGESE / THOMAS A. / JAN. 21. 1929 / JUNE 8. 2005.",
+      "confidence": "likely"
+    },
+    {
       "id": "img-misilmeri-1884",
       "file": "assets/records/misilmeri-1884-births-index-borgese.jpg",
       "people": [
@@ -2854,6 +3143,19 @@
       "date_approx": 1892,
       "caption": "Misilmeri birth index, 1892. Tommaso is not among the fathers listed.",
       "confidence": "confirmed"
+    },
+    {
+      "id": "img-obit-carlo-mirto-1959",
+      "file": "assets/records/obits/poughkeepsie-new-yorker-1959-11-14-carlo-mirto.jpg",
+      "people": [
+        "carlo-mirto"
+      ],
+      "sources": [
+        "src-1959-carlo-mirto-obit"
+      ],
+      "date_approx": "1959-11-14",
+      "caption": "Candidate clipping only. Poughkeepsie New Yorker, November 14, 1959, Carlo Mirto, Retired Barber. Not confirmed as our Carlo Mirto.",
+      "confidence": "likely"
     },
     {
       "id": "img-obit-elisa-1",
@@ -2905,6 +3207,53 @@
       ],
       "date_approx": "2010-08-31",
       "caption": "Elisa Saracco obituary, part 4.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-obit-john-saracco-1969",
+      "file": "assets/records/obits/daily-news-1969-07-24-john-saracco.jpg",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-1969-john-saracco-obit"
+      ],
+      "date_approx": "1969-07-24",
+      "caption": "Daily News, July 24, 1969, page 69. Death notice of John Saracco, husband of Elisa (Mariotti) and father of Gloria Borgese.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-obit-thomas-borgese-record-1972",
+      "file": "assets/records/obits/the-record-1972-10-12-thomas-borgese.jpg",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "The Record, October 12, 1972, page 40. Death notice of Thomas Borgese of Hackensack.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-obit-thomas-borgese-star-ledger-1972",
+      "file": "assets/records/obits/star-ledger-1972-10-12-thomas-borgese.jpg",
+      "people": [
+        "thomas-borgese-1915",
+        "rosalia-borgese-hackensack",
+        "joseph-borgese",
+        "peter-anthony-borgese"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-star-ledger"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "The Star-Ledger, October 12, 1972, page 56. Death notice of Thomas Borgese of Hackensack.",
       "confidence": "confirmed"
     },
     {

@@ -1,4 +1,4 @@
-import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl } from "./common.js";
+import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl, appendMarkdown } from "./common.js";
 
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
@@ -70,7 +70,7 @@ function renderPerson(person, data, mapData) {
   if (person.summary) {
     const p = document.createElement("p");
     p.className = "lede";
-    p.textContent = person.summary;
+    appendMarkdown(p, person.summary);
     wrap.appendChild(p);
   }
 
@@ -220,7 +220,7 @@ function storyBlock(person) {
       link.textContent = story.quote;
       p.appendChild(link);
     } else {
-      p.append(story.quote);
+      appendMarkdown(p, story.quote);
     }
     p.append("”");
     if (quotedUrl && story.speakerVerified === false) {
