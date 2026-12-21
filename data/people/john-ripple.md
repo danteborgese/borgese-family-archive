@@ -1,6 +1,10 @@
 ---
 id: john-ripple
 name: John Ripple
+birth_name: John Ripple
+married_names: []
+also_known_as:
+  - John W Ripple
 living: true
 parents: []
 spouses:

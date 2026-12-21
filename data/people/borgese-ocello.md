@@ -1,6 +1,9 @@
 ---
 id: borgese-ocello
 name: Borgese Ocello
+birth_name: Borgese
+married_names: []
+also_known_as: []
 living: true
 parents:
   - paul-sibling-unknown
@@ -15,4 +18,4 @@ sources:
 confidence: family-story
 ---
 
-Nana said Rosalía's mother was Paul Borgese's niece. Maiden name Borgese, married name Ocello. First name not remembered. Treated as living: name and family links only.
+Gloria Borgese said Rosalía's mother was Paul Borgese's niece. Maiden name Borgese, married name Ocello. First name not remembered. Treated as living: name and family links only.

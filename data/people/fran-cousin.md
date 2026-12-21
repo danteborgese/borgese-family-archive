@@ -1,6 +1,9 @@
 ---
 id: fran-cousin
 name: Fran
+birth_name: Fran
+married_names: []
+also_known_as: []
 living: true
 parents: []
 spouses: []
@@ -11,4 +14,4 @@ sources:
 confidence: family-story
 ---
 
-Nana called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only.
+Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only.

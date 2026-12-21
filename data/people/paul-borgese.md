@@ -1,6 +1,10 @@
 ---
 id: paul-borgese
 name: Paul Borgese
+birth_name: Paul Borgese
+married_names: []
+also_known_as:
+  - Paul John Borgese
 living: true
 parents:
   - thomas-borgese-1929

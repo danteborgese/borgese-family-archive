@@ -1,6 +1,9 @@
 ---
 id: francis-farinella
 name: Francis Farinella (years unknown)
+birth_name: Francis Farinella
+married_names: []
+also_known_as: []
 living: false
 parents:
   - francesco-farinella
@@ -13,4 +16,4 @@ sources:
 confidence: family-story
 ---
 
-Named by Nana as one of Josephine's sisters. She warned she might need to fill in blanks.
+Named by Gloria Borgese as one of Josephine's sisters. She warned she might need to fill in blanks.

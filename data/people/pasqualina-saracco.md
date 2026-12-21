@@ -1,6 +1,9 @@
 ---
 id: pasqualina-saracco
 name: Pasqualina Saracco (years unknown)
+birth_name: Pasqualina Saracco
+married_names: []
+also_known_as: []
 living: false
 parents:
   - angelo-saracco
@@ -14,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Named by Nana as a Saracco sister. Married name not remembered. A DNA-match lead asks about a Pasqualina Saracco; that lead is not proved to be this person.
+Named by Gloria Borgese as a Saracco sister. Married name not remembered. A DNA-match lead asks about a Pasqualina Saracco; that lead is not proved to be this person.

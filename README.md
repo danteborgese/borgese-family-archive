@@ -93,7 +93,7 @@ Structured Markdown files for people, sources, stories, and photos live under `d
 python3 scripts/validate-and-build.py
 ```
 
-That check writes `data/public-index.json`. The HTML pages still read the older JSON files in `data/`.
+That check writes `data/public-index.json`. The preview pages read people, relationships, sources, stories, and photos from that index.
 
 ## Check
 

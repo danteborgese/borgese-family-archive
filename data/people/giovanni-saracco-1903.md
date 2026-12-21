@@ -1,6 +1,12 @@
 ---
 id: giovanni-saracco-1903
 name: Giovanni Saracco (1903-1969)
+birth_name: Giovanni Saracco
+married_names: []
+also_known_as:
+  - John Saracco
+  - John
+  - Johnny
 living: false
 parents:
   - angelo-saracco
@@ -25,4 +31,4 @@ death_date: 1969
 death_place: United States
 ---
 
-Nana's father, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Nana also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.
+Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Gloria Borgese also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.

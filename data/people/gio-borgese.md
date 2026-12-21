@@ -1,6 +1,11 @@
 ---
 id: gio-borgese
 name: Gio Borgese
+birth_name: Gio Borgese
+married_names: []
+also_known_as:
+  - Giovanni Borgese
+  - Giovanni
 living: true
 parents:
   - andrew-borgese

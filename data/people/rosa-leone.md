@@ -1,6 +1,12 @@
 ---
 id: rosa-leone
-name: Rosa Leone (b. about 1880)
+name: Rose Farrinella (b. about 1880)
+birth_name: Rosa Leone
+married_names:
+  - Rose Farrinella
+also_known_as:
+  - Rose Farrinella
+  - Rose
 living: false
 parents: []
 spouses:
@@ -24,5 +30,4 @@ confidence: likely
 birth_date: about 1880
 birth_place: Italy
 ---
-
-The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link. The other children are Nana's list; it is not proved that Rose was the mother of each of them.
+Birth name Rosa Leone. The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link and the married form Farrinella. The other children are Gloria Borgese's list; it is not proved that Rose was the mother of each of them.

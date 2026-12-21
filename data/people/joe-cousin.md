@@ -1,6 +1,9 @@
 ---
 id: joe-cousin
 name: Joe
+birth_name: Joe
+married_names: []
+also_known_as: []
 living: true
 parents: []
 spouses: []

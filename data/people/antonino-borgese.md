@@ -1,6 +1,9 @@
 ---
 id: antonino-borgese
 name: "Antonino Borgese (Misilmeri, years unknown)"
+birth_name: Antonino Borgese
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []

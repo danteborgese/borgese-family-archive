@@ -1,6 +1,9 @@
 ---
 id: jeanne-collins
 name: Jeanne Marie Collins
+birth_name: Jeanne Marie Collins
+married_names: []
+also_known_as: []
 living: true
 parents: []
 spouses:

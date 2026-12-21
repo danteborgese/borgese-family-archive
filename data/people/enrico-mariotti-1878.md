@@ -1,6 +1,11 @@
 ---
 id: enrico-mariotti-1878
 name: Enrico Mariotti (1878-1939)
+birth_name: Enrico Mariotti
+married_names: []
+also_known_as:
+  - Henry Mariotti
+  - Henry
 living: false
 parents:
   - fortunato-mariotti
@@ -31,4 +36,4 @@ death_date: 1939-05-12
 death_place: "Queens, New York"
 ---
 
-Nana's maternal grandfather, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Nana said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.
+Maternal grandfather of Gloria Borgese, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Gloria Borgese said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.

@@ -1,6 +1,10 @@
 ---
 id: andrew-borgese
 name: Andrew Borgese
+birth_name: Andrew Borgese
+married_names: []
+also_known_as:
+  - Andrew P. Borgese
 living: true
 parents:
   - thomas-borgese-1929

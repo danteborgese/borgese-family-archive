@@ -1,6 +1,10 @@
 ---
 id: maria-della-costanza
 name: Maria Della Costanza (d. 1959)
+birth_name: Maria Della Costanza
+married_names: []
+also_known_as:
+  - Maria Mariotti
 living: false
 parents:
   - lucia-cherry
@@ -27,5 +31,4 @@ confidence: confirmed
 death_date: 1959
 death_place: New York
 ---
-
-Nana's grandmother. Maiden name Della Costanza, married name Mariotti. The 1922 passenger list and the 1925 marriage index confirm the name. Nana said she died in 1959. Dad's Ancestry tree gives April 10, 1959, Flushing, New York; that tree date is likely, not a record we opened. Birthplace Cattolica is a family story. The passenger list gives Pesaro as last residence.
+Grandmother of Gloria Borgese. Birth name Maria Della Costanza. The 1922 passenger list and the 1925 marriage index use Della Costanza. A married surname Mariotti is a family story and a tree note; no record we have opened proves she used that married surname, so the display name stays Della Costanza. Gloria Borgese said she died in 1959. Dad's Ancestry tree gives April 10, 1959, Flushing, New York; that tree date is likely, not a record we opened. Birthplace Cattolica is a family story. The passenger list gives Pesaro as last residence.

@@ -33,7 +33,18 @@ function renderPerson(person, data, mapData) {
   eye.className = "eyebrow";
   eye.textContent = person.living ? "Living person" : "A person in the family";
   const h = document.createElement("h1");
-  h.textContent = person.displayName;
+  h.textContent = person.name || person.displayName;
+  const married = (person.marriedNames || [])[0];
+  const birth = person.birthName || "";
+  if (married && birth && married !== birth) {
+    const maiden = birth.trim().split(/\s+/).pop();
+    if (maiden) {
+      const nee = document.createElement("span");
+      nee.className = "nee";
+      nee.textContent = ` (née ${maiden})`;
+      h.appendChild(nee);
+    }
+  }
   intro.append(eye, h);
   if (person.alsoKnownAs && person.alsoKnownAs.length) {
     const aka = document.createElement("p");

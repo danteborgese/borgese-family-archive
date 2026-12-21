@@ -1,6 +1,10 @@
 ---
 id: tommaso-borgese-misilmeri
 name: Tommaso Borgese (Misilmeri)
+birth_name: Tommaso Borgese
+married_names: []
+also_known_as:
+  - Tomaso Borgese
 living: false
 parents: []
 spouses:

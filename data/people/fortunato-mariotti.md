@@ -1,6 +1,9 @@
 ---
 id: fortunato-mariotti
 name: Fortunato Mariotti (years unknown)
+birth_name: Fortunato Mariotti
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses:

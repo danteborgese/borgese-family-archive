@@ -1,6 +1,11 @@
 ---
 id: rosalia-ocello
 name: Rosalia Ocello
+birth_name: Rosalia Ocello
+married_names: []
+also_known_as:
+  - Rosalía
+  - Rosalie
 living: true
 parents:
   - borgese-ocello

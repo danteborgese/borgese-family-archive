@@ -3,7 +3,7 @@
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
     "people": 60,
-    "sources": 43,
+    "sources": 48,
     "stories": 16,
     "photos": 26
   },
@@ -11,6 +11,11 @@
     {
       "id": "andrew-borgese",
       "name": "Andrew Borgese",
+      "birth_name": "Andrew Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Andrew P. Borgese"
+      ],
       "living": true,
       "parents": [
         "thomas-borgese-1929",
@@ -34,6 +39,9 @@
     {
       "id": "angela-portanova",
       "name": "Angela Portanova (Misilmeri)",
+      "birth_name": "Angela Portanova",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [
@@ -58,6 +66,9 @@
     {
       "id": "angelo-saracco",
       "name": "Angelo Saracco (b. about 1870)",
+      "birth_name": "Angelo Saracco",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-saracco"
@@ -82,7 +93,7 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "confirmed",
-      "summary": "Father of Giovanni Saracco. On the 1903 birth act he is 33, a blacksmith, son of the late Francesco, living in Castelnuovo Belbo. Nana said he was an outsider to the town and that he died during a family stay there. The calendar year of death was not given.",
+      "summary": "Father of Giovanni Saracco. On the 1903 birth act he is 33, a blacksmith, son of the late Francesco, living in Castelnuovo Belbo. Gloria Borgese said he was an outsider to the town and that he died during a family stay there. The calendar year of death was not given.",
       "birth_date": "about 1869 or 1870",
       "birth_place": "not named on the 1903 act",
       "death_place": "Castelnuovo Belbo, Italy"
@@ -90,6 +101,9 @@
     {
       "id": "anna-borgese-early-1900s",
       "name": "Anna Borgese (early 1900s, not ours)",
+      "birth_name": "Anna Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -107,6 +121,9 @@
     {
       "id": "anna-borgese-misilmeri",
       "name": "Anna Borgese",
+      "birth_name": "Anna Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [],
@@ -123,6 +140,9 @@
     {
       "id": "anthony-farinella",
       "name": "Anthony Farinella (years unknown)",
+      "birth_name": "Anthony Farinella",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -136,11 +156,14 @@
         "src-1938-paul-borgese-naturalization"
       ],
       "confidence": "likely",
-      "summary": "Nana named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved."
+      "summary": "Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved."
     },
     {
       "id": "antonino-borgese",
       "name": "Antonino Borgese (Misilmeri, years unknown)",
+      "birth_name": "Antonino Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -157,6 +180,9 @@
     {
       "id": "auntie-madeline",
       "name": "Auntie Madeline (d. before 2024)",
+      "birth_name": "Auntie Madeline",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -166,12 +192,15 @@
         "src-bwn-ep2-nana"
       ],
       "confidence": "family-story",
-      "summary": "Named on Breakfast with Nana episode 2. Dante called her his mother's aunt. The podcast does not say which side of the family. She had died before that episode.",
+      "summary": "Named on Breakfast with Nana episode 2. The podcast calls her the aunt of Gloria Borgese. The podcast does not say which side of the family. She had died before that episode.",
       "death_date": "before 2024"
     },
     {
       "id": "borgese-ocello",
       "name": "Borgese Ocello",
+      "birth_name": "Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [
         "paul-sibling-unknown"
@@ -188,11 +217,14 @@
         "src-nana-chat-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Nana said Rosalía's mother was Paul Borgese's niece. Maiden name Borgese, married name Ocello. First name not remembered. Treated as living: name and family links only."
+      "summary": "Gloria Borgese said Rosalía's mother was Paul Borgese's niece. Maiden name Borgese, married name Ocello. First name not remembered. Treated as living: name and family links only."
     },
     {
       "id": "carlo-mirto",
       "name": "Carlo Mirto (years unknown)",
+      "birth_name": "Carlo Mirto",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -207,6 +239,9 @@
     {
       "id": "dante-borgese",
       "name": "Dante Borgese",
+      "birth_name": "Dante Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [
         "andrew-borgese",
@@ -225,6 +260,9 @@
     {
       "id": "della-costanza-husband",
       "name": "Della Costanza (years unknown)",
+      "birth_name": "Della Costanza",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [
@@ -239,11 +277,16 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Lucia Cherry's husband. First name not remembered. In the 2024 video Nana said his last name was Della Costanza. On the December 5, 2026 call she said she knew nothing about him."
+      "summary": "Lucia Cherry's husband. First name not remembered. In the 2024 video Gloria Borgese said his last name was Della Costanza. On the December 5, 2026 call she said she knew nothing about him."
     },
     {
       "id": "dina-saracco",
       "name": "Dina Saracco (years unknown)",
+      "birth_name": "Dina Saracco",
+      "married_names": [],
+      "also_known_as": [
+        "Dina Ronga"
+      ],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -256,11 +299,20 @@
         "src-nana-call-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Youngest Saracco sister, married name Ronga. Nana first spelled the married name R-O-M-G-A, later R-O-N-G-A."
+      "summary": "Youngest Saracco sister, married name Ronga. Gloria Borgese first spelled the married name R-O-M-G-A, later R-O-N-G-A."
     },
     {
       "id": "elisa-mariotti-1907",
-      "name": "Elisa Mariotti (1907-2010)",
+      "name": "Elisa Saracco (1907-2010)",
+      "birth_name": "Elisa Mariotti",
+      "married_names": [
+        "Elisa Saracco"
+      ],
+      "also_known_as": [
+        "Lisa",
+        "Noni",
+        "Elise Saracco"
+      ],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -286,7 +338,7 @@
         "src-dante-noni-name"
       ],
       "confidence": "confirmed",
-      "summary": "Nana's mother, called Lisa and Noni. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010.",
+      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010.",
       "birth_date": "1907-05-31",
       "birth_place": "Pesaro, Italy",
       "death_date": "2010-08-28",
@@ -295,6 +347,12 @@
     {
       "id": "enrico-mariotti-1878",
       "name": "Enrico Mariotti (1878-1939)",
+      "birth_name": "Enrico Mariotti",
+      "married_names": [],
+      "also_known_as": [
+        "Henry Mariotti",
+        "Henry"
+      ],
       "living": false,
       "parents": [
         "fortunato-mariotti",
@@ -324,7 +382,7 @@
         "src-bwn-ep4-nana"
       ],
       "confidence": "confirmed",
-      "summary": "Nana's maternal grandfather, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Nana said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.",
+      "summary": "Maternal grandfather of Gloria Borgese, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Gloria Borgese said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.",
       "birth_date": "1878-03-21",
       "birth_place": "Pesaro, Italy",
       "death_date": "1939-05-12",
@@ -333,6 +391,9 @@
     {
       "id": "farinella-brother-1",
       "name": "Farinella brother (unnamed, years unknown)",
+      "birth_name": "Farinella brother",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -345,11 +406,14 @@
         "src-nana-call-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Nana said Josephine had three brothers. She named Anthony and could not bring the other two names back."
+      "summary": "Gloria Borgese said Josephine had three brothers. She named Anthony and could not bring the other two names back."
     },
     {
       "id": "farinella-brother-2",
       "name": "Farinella brother (unnamed second, years unknown)",
+      "birth_name": "Farinella brother",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -362,11 +426,14 @@
         "src-nana-call-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "The second unnamed Farinella brother from Nana's December 5, 2026 list."
+      "summary": "The second unnamed Farinella brother from Gloria Borgese's December 5, 2026 list."
     },
     {
       "id": "filomena-mariotti",
-      "name": "Filomena Mariotti (years unknown)",
+      "name": "Filomena (years unknown)",
+      "birth_name": "Filomena",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [
@@ -380,11 +447,16 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "likely",
-      "summary": "Named as Enrico Mariotti's mother on the New York City death index cited by Dad's Ancestry tree. Her surname at birth is not in the notes."
+      "summary": "Named as Enrico Mariotti's mother on the New York City death index cited by Dad's Ancestry tree. Her surname at birth is not in the notes, and no record we have opened shows a married surname."
     },
     {
       "id": "florence-farinella",
       "name": "Florence Farinella (years unknown)",
+      "birth_name": "Florence Farinella",
+      "married_names": [],
+      "also_known_as": [
+        "Provedencia"
+      ],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -398,11 +470,14 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "Named by Nana as one of Josephine's sisters. Dad's Ancestry tree lists Florence / Provedencia."
+      "summary": "Named by Gloria Borgese as one of Josephine's sisters. Dad's Ancestry tree lists Florence / Provedencia."
     },
     {
       "id": "fortunato-mariotti",
       "name": "Fortunato Mariotti (years unknown)",
+      "birth_name": "Fortunato Mariotti",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [
@@ -421,6 +496,9 @@
     {
       "id": "fran-cousin",
       "name": "Fran",
+      "birth_name": "Fran",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [],
@@ -430,11 +508,16 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Nana called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only."
+      "summary": "Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only."
     },
     {
       "id": "francesco-farinella",
       "name": "Francesco Farinella (b. about 1871)",
+      "birth_name": "Francesco Farinella",
+      "married_names": [],
+      "also_known_as": [
+        "Frank Farinella"
+      ],
       "living": false,
       "parents": [],
       "spouses": [
@@ -458,13 +541,16 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "likely",
-      "summary": "Named as Josephine's father on the New York City birth index cited by Dad's Ancestry tree. Census citations on that tree give about 1871 or about 1875. The town in Italy is not named. The other children are Nana's list or tree names; it is not proved that he was the father of each of them.",
+      "summary": "Named as Josephine's father on the New York City birth index cited by Dad's Ancestry tree. Census citations on that tree give about 1871 or about 1875. The town in Italy is not named. The other children are Gloria Borgese's list or tree names; it is not proved that he was the father of each of them.",
       "birth_date": "about 1871",
       "birth_place": "Italy"
     },
     {
       "id": "francesco-saracco",
       "name": "Francesco Saracco (d. before 1903)",
+      "birth_name": "Francesco Saracco",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -482,6 +568,9 @@
     {
       "id": "francis-farinella",
       "name": "Francis Farinella (years unknown)",
+      "birth_name": "Francis Farinella",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -494,11 +583,17 @@
         "src-nana-call-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Named by Nana as one of Josephine's sisters. She warned she might need to fill in blanks."
+      "summary": "Named by Gloria Borgese as one of Josephine's sisters. She warned she might need to fill in blanks."
     },
     {
       "id": "gio-borgese",
       "name": "Gio Borgese",
+      "birth_name": "Gio Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Giovanni Borgese",
+        "Giovanni"
+      ],
       "living": true,
       "parents": [
         "andrew-borgese",
@@ -518,6 +613,9 @@
     {
       "id": "giovanni-borgese-1886",
       "name": "Giovanni Borgese (b. 1886)",
+      "birth_name": "Giovanni Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "tommaso-borgese-misilmeri",
@@ -541,6 +639,13 @@
     {
       "id": "giovanni-saracco-1903",
       "name": "Giovanni Saracco (1903-1969)",
+      "birth_name": "Giovanni Saracco",
+      "married_names": [],
+      "also_known_as": [
+        "John Saracco",
+        "John",
+        "Johnny"
+      ],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -564,7 +669,7 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "confirmed",
-      "summary": "Nana's father, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Nana also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.",
+      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Gloria Borgese also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.",
       "birth_date": "1903-06-04",
       "birth_place": "Castelnuovo Belbo, Italy",
       "death_date": 1969,
@@ -573,6 +678,9 @@
     {
       "id": "giuseppe-ocello",
       "name": "Giuseppe Ocello",
+      "birth_name": "Giuseppe Ocello",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [
@@ -591,6 +699,14 @@
     {
       "id": "gloria-borgese",
       "name": "Gloria Borgese",
+      "birth_name": "Gloria Saracco",
+      "married_names": [
+        "Gloria Borgese"
+      ],
+      "also_known_as": [
+        "Nana",
+        "Gloria Saracco"
+      ],
       "living": true,
       "parents": [
         "giovanni-saracco-1903",
@@ -617,6 +733,9 @@
     {
       "id": "guido-mariotti-1904",
       "name": "Guido Mariotti (1904-1990)",
+      "birth_name": "Guido Mariotti",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -634,7 +753,7 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "One of the four Mariotti children named by Nana. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best.",
+      "summary": "One of the four Mariotti children named by Gloria Borgese. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best.",
       "birth_date": "1904-09-28",
       "birth_place": "Pesaro, Italy",
       "death_date": "1990-06-25",
@@ -643,6 +762,9 @@
     {
       "id": "jeanne-collins",
       "name": "Jeanne Marie Collins",
+      "birth_name": "Jeanne Marie Collins",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [
@@ -662,6 +784,9 @@
     {
       "id": "jesse",
       "name": "Jesse",
+      "birth_name": "Jesse",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [],
@@ -677,6 +802,13 @@
     {
       "id": "joan-ripple",
       "name": "Joan Ripple",
+      "birth_name": "Joan Borgese",
+      "married_names": [
+        "Joan Ripple"
+      ],
+      "also_known_as": [
+        "Joan Borgese Ripple"
+      ],
       "living": true,
       "parents": [
         "thomas-borgese-1929",
@@ -698,6 +830,9 @@
     {
       "id": "joanne-farinella-side",
       "name": "Joanne (Farinella side, years unknown)",
+      "birth_name": "Joanne",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -712,6 +847,9 @@
     {
       "id": "joe-cousin",
       "name": "Joe",
+      "birth_name": "Joe",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [],
@@ -726,6 +864,11 @@
     {
       "id": "john-ripple",
       "name": "John Ripple",
+      "birth_name": "John Ripple",
+      "married_names": [],
+      "also_known_as": [
+        "John W Ripple"
+      ],
       "living": true,
       "parents": [],
       "spouses": [
@@ -741,7 +884,15 @@
     },
     {
       "id": "josephine-farinella-1904",
-      "name": "Josephine Farinella (1904-1993)",
+      "name": "Josephine Borgese (1904-1993)",
+      "birth_name": "Josephine Farinella",
+      "married_names": [
+        "Josephine Borgese"
+      ],
+      "also_known_as": [
+        "Giuseppina Farinella",
+        "Josie Borgese"
+      ],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -766,7 +917,7 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Thomas Borgese. The 1938 petition says she was born in New York on January 18, 1904. The 1927 marriage index gives age 33, born about 1894. Both stay. Dad's Ancestry tree gives death February 20, 1993, Hackensack; that tree date is likely.",
+      "summary": "Mother of Thomas Borgese. Birth name Josephine Farinella. The 2005 obituary of Thomas Borgese names his mother Josephine Borgese. The 1938 petition says she was born in New York on January 18, 1904. The 1927 marriage index gives age 33, born about 1894. Both stay. Dad's Ancestry tree gives death February 20, 1993, Hackensack; that tree date is likely.",
       "birth_date": "1904-01-18",
       "birth_place": "New York",
       "death_date": "1993-02-20",
@@ -775,6 +926,11 @@
     {
       "id": "lucci",
       "name": "Lucci",
+      "birth_name": "Lucci",
+      "married_names": [],
+      "also_known_as": [
+        "Luchi"
+      ],
       "living": true,
       "parents": [],
       "spouses": [],
@@ -790,6 +946,12 @@
     {
       "id": "lucia-cherry",
       "name": "Lucia Cherry (years unknown)",
+      "birth_name": "Lucia Cherry",
+      "married_names": [],
+      "also_known_as": [
+        "Luccia",
+        "Lucia Della Costanza"
+      ],
       "living": false,
       "parents": [],
       "spouses": [
@@ -807,11 +969,16 @@
         "src-1922-verdi-mariotti"
       ],
       "confidence": "family-story",
-      "summary": "Nana's great-grandmother on her mother's side. Nana spelled the first name L-U-C-I-A. She started the last name as C-E and was cut off, so Cherry may not be the full spelling. The 1922 passenger list names a grandmother Lucia Della Costanza of Pesaro. That married-name form is confirmed on the list. Birth and death dates are not in a record we have."
+      "summary": "Great-grandmother of Gloria Borgese, on her mother's side. Gloria Borgese spelled the first name L-U-C-I-A. She started the last name as C-E and was cut off, so Cherry may not be the full spelling. The 1922 passenger list names a grandmother Lucia Della Costanza of Pesaro. Whether Della Costanza is a married surname or the form the clerk wrote is not settled, so the display name stays Lucia Cherry. Birth and death dates are not in a record we have."
     },
     {
       "id": "maria-della-costanza",
       "name": "Maria Della Costanza (d. 1959)",
+      "birth_name": "Maria Della Costanza",
+      "married_names": [],
+      "also_known_as": [
+        "Maria Mariotti"
+      ],
       "living": false,
       "parents": [
         "lucia-cherry",
@@ -840,13 +1007,16 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "confirmed",
-      "summary": "Nana's grandmother. Maiden name Della Costanza, married name Mariotti. The 1922 passenger list and the 1925 marriage index confirm the name. Nana said she died in 1959. Dad's Ancestry tree gives April 10, 1959, Flushing, New York; that tree date is likely, not a record we opened. Birthplace Cattolica is a family story. The passenger list gives Pesaro as last residence.",
+      "summary": "Grandmother of Gloria Borgese. Birth name Maria Della Costanza. The 1922 passenger list and the 1925 marriage index use Della Costanza. A married surname Mariotti is a family story and a tree note; no record we have opened proves she used that married surname, so the display name stays Della Costanza. Gloria Borgese said she died in 1959. Dad's Ancestry tree gives April 10, 1959, Flushing, New York; that tree date is likely, not a record we opened. Birthplace Cattolica is a family story. The passenger list gives Pesaro as last residence.",
       "death_date": 1959,
       "death_place": "New York"
     },
     {
       "id": "mary-farinella",
       "name": "Mary Farinella (years unknown)",
+      "birth_name": "Mary Farinella",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -860,11 +1030,14 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "Named by Nana as one of Josephine's sisters. Census citations on Dad's Ancestry tree also list a Mary."
+      "summary": "Named by Gloria Borgese as one of Josephine's sisters. Census citations on Dad's Ancestry tree also list a Mary."
     },
     {
       "id": "mimmo-tubiolo",
       "name": "Mimmo Tubiolo",
+      "birth_name": "Mimmo Tubiolo",
+      "married_names": [],
+      "also_known_as": [],
       "living": true,
       "parents": [],
       "spouses": [
@@ -876,11 +1049,14 @@
         "src-nana-chat-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Named as Rosalia Ocello's husband. Nana thinks Mimmo is a nickname. Living: name and family links only."
+      "summary": "Named as Rosalia Ocello's husband. Gloria Borgese thinks Mimmo is a nickname. Living: name and family links only."
     },
     {
       "id": "nympha-farinella",
       "name": "Nympha Farinella (years unknown)",
+      "birth_name": "Nympha Farinella",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "francesco-farinella",
@@ -894,11 +1070,16 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "Named by Nana as one of Josephine's sisters. Dad's Ancestry tree also lists a Nympha with a question mark."
+      "summary": "Named by Gloria Borgese as one of Josephine's sisters. Dad's Ancestry tree also lists a Nympha with a question mark."
     },
     {
       "id": "palmerina-soave",
       "name": "Palmerina Soave (years unknown)",
+      "birth_name": "Palmerina Soave",
+      "married_names": [],
+      "also_known_as": [
+        "Palmarina Soave"
+      ],
       "living": false,
       "parents": [],
       "spouses": [
@@ -920,11 +1101,14 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Giovanni Saracco. The 1903 birth act spells the name Soave Palmerina. The 1925 marriage index spells Palmarina Soave. Nana spelled Soave on camera. Birth and death dates are not in a record we have. Her father is not named on Giovanni's birth act."
+      "summary": "Mother of Giovanni Saracco. The 1903 birth act spells the name Soave Palmerina. The 1925 marriage index spells Palmarina Soave. Gloria Borgese spelled Soave on camera. Birth and death dates are not in a record we have. Her father is not named on Giovanni's birth act."
     },
     {
       "id": "pasqualina-saracco",
       "name": "Pasqualina Saracco (years unknown)",
+      "birth_name": "Pasqualina Saracco",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -938,11 +1122,16 @@
         "src-dna-match-leads"
       ],
       "confidence": "family-story",
-      "summary": "Named by Nana as a Saracco sister. Married name not remembered. A DNA-match lead asks about a Pasqualina Saracco; that lead is not proved to be this person."
+      "summary": "Named by Gloria Borgese as a Saracco sister. Married name not remembered. A DNA-match lead asks about a Pasqualina Saracco; that lead is not proved to be this person."
     },
     {
       "id": "paul-borgese",
       "name": "Paul Borgese",
+      "birth_name": "Paul Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Paul John Borgese"
+      ],
       "living": true,
       "parents": [
         "thomas-borgese-1929",
@@ -962,6 +1151,14 @@
     {
       "id": "paul-borgese-1895",
       "name": "Paul Borgese (1895-1979)",
+      "birth_name": "Paul Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Paolo Borgese",
+        "Paulo Borgese",
+        "Paolo",
+        "Paulo"
+      ],
       "living": false,
       "parents": [
         "tommaso-borgese-misilmeri",
@@ -997,6 +1194,9 @@
     {
       "id": "paul-sibling-unknown",
       "name": "Paul Borgese sibling (unnamed, years unknown)",
+      "birth_name": "Paul Borgese sibling",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "tommaso-borgese-misilmeri",
@@ -1011,11 +1211,17 @@
         "src-nana-call-2026-12-05"
       ],
       "confidence": "family-story",
-      "summary": "Nana said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which."
+      "summary": "Gloria Borgese said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which."
     },
     {
       "id": "pierino-saracco",
       "name": "Pierino Saracco (years unknown)",
+      "birth_name": "Pierino Saracco",
+      "married_names": [],
+      "also_known_as": [
+        "Peter",
+        "Pino"
+      ],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -1032,11 +1238,14 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Older brother of Giovanni, called Peter and Pino. Nana said he emigrated to Argentina and had a cardboard-box factory. She did not say in one sentence that Pierino is the Argentina brother; that identification is likely."
+      "summary": "Older brother of Giovanni, called Peter and Pino. Gloria Borgese said he emigrated to Argentina and had a cardboard-box factory. She did not say in one sentence that Pierino is the Argentina brother; that identification is likely."
     },
     {
       "id": "ralph-1930",
       "name": "Ralph (1930 census index)",
+      "birth_name": "Ralph",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -1056,6 +1265,11 @@
     {
       "id": "raphael-mariotti-1911",
       "name": "Raphael Mariotti (1911-1962)",
+      "birth_name": "Raphael Mariotti",
+      "married_names": [],
+      "also_known_as": [
+        "Pino"
+      ],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -1072,14 +1286,22 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "Nana's uncle. Always called Pino. Dad's Ancestry tree gives birth November 10, 1911, and death November 14, 1962, Las Vegas. A 1930 census index name Ralph is not treated as proved to be Raphael.",
+      "summary": "Uncle of Gloria Borgese. Always called Pino. Dad's Ancestry tree gives birth November 10, 1911, and death November 14, 1962, Las Vegas. A 1930 census index name Ralph is not treated as proved to be Raphael.",
       "birth_date": "1911-11-10",
       "death_date": "1962-11-14",
       "death_place": "Las Vegas"
     },
     {
       "id": "rosa-leone",
-      "name": "Rosa Leone (b. about 1880)",
+      "name": "Rose Farrinella (b. about 1880)",
+      "birth_name": "Rosa Leone",
+      "married_names": [
+        "Rose Farrinella"
+      ],
+      "also_known_as": [
+        "Rose Farrinella",
+        "Rose"
+      ],
       "living": false,
       "parents": [],
       "spouses": [
@@ -1104,13 +1326,16 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "likely",
-      "summary": "The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link. The other children are Nana's list; it is not proved that Rose was the mother of each of them.",
+      "summary": "Birth name Rosa Leone. The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link and the married form Farrinella. The other children are Gloria Borgese's list; it is not proved that Rose was the mother of each of them.",
       "birth_date": "about 1880",
       "birth_place": "Italy"
     },
     {
       "id": "rosalia-farinella-1877",
       "name": "Rosalia Farinella (1877-1955)",
+      "birth_name": "Rosalia Farinella",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -1127,6 +1352,12 @@
     {
       "id": "rosalia-ocello",
       "name": "Rosalia Ocello",
+      "birth_name": "Rosalia Ocello",
+      "married_names": [],
+      "also_known_as": [
+        "Rosalía",
+        "Rosalie"
+      ],
       "living": true,
       "parents": [
         "borgese-ocello",
@@ -1148,6 +1379,9 @@
     {
       "id": "saracco-sister-oldest",
       "name": "Saracco sister (oldest, years unknown)",
+      "birth_name": "Saracco sister",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -1164,11 +1398,16 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Oldest Saracco sister. Given name not remembered. Nana said she came to the United States before Giovanni, married, and later returned and built a house in the home town."
+      "summary": "Oldest Saracco sister. Given name not remembered. Gloria Borgese said she came to the United States before Giovanni, married, and later returned and built a house in the home town."
     },
     {
       "id": "tersilla-mariotti",
       "name": "Tersilla Mariotti (d. 1987)",
+      "birth_name": "Tersilla Mariotti",
+      "married_names": [],
+      "also_known_as": [
+        "Pina"
+      ],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -1183,12 +1422,15 @@
         "src-dad-ancestry-tree"
       ],
       "confidence": "family-story",
-      "summary": "Nana's aunt. Always called Pina. Married name not remembered. Dad's Ancestry tree gives about 1909 and death April 1987. A 1930 census index name Tessie is not treated as proved to be Tersilla.",
+      "summary": "Aunt of Gloria Borgese. Always called Pina. Married name not remembered. Dad's Ancestry tree gives about 1909 and death April 1987. A 1930 census index name Tessie is not treated as proved to be Tersilla.",
       "death_date": "1987-04"
     },
     {
       "id": "tessie-1930",
       "name": "Tessie (1930 census index)",
+      "birth_name": "Tessie",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [
         "enrico-mariotti-1878",
@@ -1208,6 +1450,9 @@
     {
       "id": "thomas-borgese-1915",
       "name": "Thomas Borgese (1915-1972)",
+      "birth_name": "Thomas Borgese",
+      "married_names": [],
+      "also_known_as": [],
       "living": false,
       "parents": [],
       "spouses": [],
@@ -1229,6 +1474,13 @@
     {
       "id": "thomas-borgese-1929",
       "name": "Thomas Borgese (1929-2005)",
+      "birth_name": "Thomas Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Tom",
+        "Thomas Anthony Borgese",
+        "Thomas A. Borgese"
+      ],
       "living": false,
       "parents": [
         "paul-borgese-1895",
@@ -1263,6 +1515,11 @@
     {
       "id": "tommaso-borgese-misilmeri",
       "name": "Tommaso Borgese (Misilmeri)",
+      "birth_name": "Tommaso Borgese",
+      "married_names": [],
+      "also_known_as": [
+        "Tomaso Borgese"
+      ],
       "living": false,
       "parents": [],
       "spouses": [
@@ -1599,6 +1856,18 @@
       "summary": "Died August 28, 2010, at Heritage at Falmouth. Widow of John Saracco, who died 1969. Born Pesaro, Italy; apprenticed to a tailor; came to the United States at 15. Dressmaker in the New York garment district; retired at 78. Stranded five hours in a subway during the November 1965 blackout. Daughter Gloria Borgese is named. August 31 is the publication date."
     },
     {
+      "id": "src-aps-thomas-borgese-obit",
+      "title": "American Physiological Society obituary list",
+      "type": "obituary",
+      "date_covered": "2005-06-08",
+      "url": "https://www.dcprinciples.org/membership/obituaries.htm",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "confidence": "likely",
+      "summary": "Lists Thomas A. Borgese, June 8, 2005. The notes record this listing; the page itself was not fully opened in the later reading."
+    },
+    {
       "id": "src-bwn-ep1-nana",
       "title": "Breakfast with Nana, episode 1, family heritage",
       "type": "podcast",
@@ -1724,6 +1993,18 @@
       "summary": "No Mariotti on the M page of the 1906 index (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ2-W9T1-2) or the 1907 index. This supports a Pesaro birth more than a Cattolica birth. Late 1908 registrations were not checked."
     },
     {
+      "id": "src-chapman-thomas-borgese",
+      "title": "Chapman Funeral Home page title for Thomas A. Borgese",
+      "type": "obituary",
+      "date_covered": "2005-06-06",
+      "url": "https://www.chapmanfuneral.com/obituaries/Thomas-A-Borgese?obId=20706789",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "confidence": "likely",
+      "summary": "The page title says June 6, 2005. The obituary text itself was not opened. The Falmouth Enterprise says he died June 8, 2005. Both stay."
+    },
+    {
       "id": "src-dad-ancestry-tree",
       "title": "Ancestry Borgese Family Tree, read December 9, 2026",
       "type": "family-tree",
@@ -1770,6 +2051,28 @@
       "summary": "Match names and research questions only. Kit numbers and centimorgan counts stay out of this public layer. No one was contacted."
     },
     {
+      "id": "src-findagrave-thomas-borgese",
+      "title": "Find a Grave search listing for Thomas Borgese, death year 2005",
+      "type": "civil-record",
+      "date_covered": 2005,
+      "url": "https://www.findagrave.com/memorial/search?firstname=Thomas&lastname=Borgese&deathyear=2005&deathyearfilter=1",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "confidence": "likely",
+      "summary": "A search listing for Thomas A. Borgese, death year 2005. The memorial page was not opened."
+    },
+    {
+      "id": "src-general-history-context",
+      "title": "Well-known public history",
+      "type": "newspaper",
+      "date_covered": "context",
+      "url": "",
+      "people": [],
+      "confidence": "confirmed",
+      "summary": "Events such as the world wars, Ellis Island, and other public history used only as timeline context. These are not family facts."
+    },
+    {
       "id": "src-gio-castelnuovo-graves",
       "title": "Castelnuovo Belbo cemetery photographs shared by Gio Borgese, December 2026",
       "type": "gravestone",
@@ -1783,6 +2086,18 @@
       ],
       "confidence": "likely",
       "summary": "Thirty-five photographs from the cemetery in Castelnuovo Belbo. No stone in this set names Saracco, Palmarina, Ronga, Pasqualina, Dina, or Pierino. Soave stones are possible natal-family leads only. None is proven to be our family."
+    },
+    {
+      "id": "src-giuseppe-verdi-ship-history",
+      "title": "History of the steamship Giuseppe Verdi",
+      "type": "newspaper",
+      "date_covered": "1915-1928",
+      "url": "https://it.wikipedia.org/wiki/Giuseppe_Verdi_(piroscafo)",
+      "people": [
+        "elisa-mariotti-1907"
+      ],
+      "confidence": "confirmed",
+      "summary": "The ship of Transatlantica Italiana ran between Genoa, Naples, and New York from 1915 to 1928. This does not by itself put Elisa Mariotti on board."
     },
     {
       "id": "src-joan-facebook-cousin-lead",

@@ -1,6 +1,9 @@
 ---
 id: dante-borgese
 name: Dante Borgese
+birth_name: Dante Borgese
+married_names: []
+also_known_as: []
 living: true
 parents:
   - andrew-borgese

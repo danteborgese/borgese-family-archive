@@ -1,6 +1,10 @@
 ---
 id: lucci
 name: Lucci
+birth_name: Lucci
+married_names: []
+also_known_as:
+  - Luchi
 living: true
 parents: []
 spouses: []

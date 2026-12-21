@@ -1,6 +1,9 @@
 ---
 id: rosalia-farinella-1877
 name: Rosalia Farinella (1877-1955)
+birth_name: Rosalia Farinella
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []

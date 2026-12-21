@@ -1,6 +1,11 @@
 ---
 id: joan-ripple
 name: Joan Ripple
+birth_name: Joan Borgese
+married_names:
+  - Joan Ripple
+also_known_as:
+  - Joan Borgese Ripple
 living: true
 parents:
   - thomas-borgese-1929

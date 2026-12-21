@@ -1,6 +1,9 @@
 ---
 id: giovanni-borgese-1886
 name: Giovanni Borgese (b. 1886)
+birth_name: Giovanni Borgese
+married_names: []
+also_known_as: []
 living: false
 parents:
   - tommaso-borgese-misilmeri

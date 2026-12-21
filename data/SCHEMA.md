@@ -2,7 +2,7 @@
 
 This folder is the structured data layer for the Borgese Family Encyclopedia. The Markdown files are the source of truth. `data/public-index.json` is compiled from them.
 
-The older site files (`data/people.json`, `data/sources.json`, and the other JSON used by the HTML pages) stay in place so the current preview site keeps working. New encyclopedia work should use the Markdown files.
+The preview site reads people, relationships, sources, stories, and photos from `data/public-index.json`. Edit the Markdown cards, then run the validator to rebuild that index. The older JSON files stay in place for the existing site check.
 
 ## Confidence
 
@@ -24,7 +24,10 @@ Canonical slugs:
 YAML frontmatter:
 
 - `id`
-- `name` — `First Last (YYYY-YYYY)` for deceased people when both years are known; a place or `b.` / `d.` qualifier when a year is missing. Living people: `First Last` only
+- `name` — primary display name. Use a confirmed married name only when a record proves that married usage, for example `Elisa Saracco (1907-2010)`. Otherwise keep the birth name. Living people: `First Last` only
+- `birth_name` — birth or maiden name, for example `Elisa Mariotti`, `Gloria Saracco`, `Joan Borgese`
+- `married_names` — married names only when hard evidence proves that usage. Do not invent a married surname for an Italian ancestor whose records keep the birth name
+- `also_known_as` — nicknames and other supported names, for example `Lisa`, `Noni`, `Nana`
 - `living`: `true` or `false`
 - `parents`, `spouses`, `children`: lists of person ids
 - `places`: list of place names already in the notes

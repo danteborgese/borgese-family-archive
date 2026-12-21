@@ -1,6 +1,9 @@
 ---
 id: ralph-1930
 name: Ralph (1930 census index)
+birth_name: Ralph
+married_names: []
+also_known_as: []
 living: false
 parents:
   - enrico-mariotti-1878

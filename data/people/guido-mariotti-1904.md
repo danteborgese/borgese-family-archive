@@ -1,6 +1,9 @@
 ---
 id: guido-mariotti-1904
 name: Guido Mariotti (1904-1990)
+birth_name: Guido Mariotti
+married_names: []
+also_known_as: []
 living: false
 parents:
   - enrico-mariotti-1878
@@ -21,4 +24,4 @@ death_date: 1990-06-25
 death_place: "Astoria, New York"
 ---
 
-One of the four Mariotti children named by Nana. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best.
+One of the four Mariotti children named by Gloria Borgese. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best.

@@ -1,6 +1,9 @@
 ---
 id: saracco-sister-oldest
 name: "Saracco sister (oldest, years unknown)"
+birth_name: Saracco sister
+married_names: []
+also_known_as: []
 living: false
 parents:
   - angelo-saracco
@@ -16,4 +19,4 @@ sources:
 confidence: family-story
 ---
 
-Oldest Saracco sister. Given name not remembered. Nana said she came to the United States before Giovanni, married, and later returned and built a house in the home town.
+Oldest Saracco sister. Given name not remembered. Gloria Borgese said she came to the United States before Giovanni, married, and later returned and built a house in the home town.

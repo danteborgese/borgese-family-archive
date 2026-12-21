@@ -1,6 +1,9 @@
 ---
 id: giuseppe-ocello
 name: Giuseppe Ocello
+birth_name: Giuseppe Ocello
+married_names: []
+also_known_as: []
 living: true
 parents: []
 spouses:

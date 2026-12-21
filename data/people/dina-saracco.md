@@ -1,6 +1,10 @@
 ---
 id: dina-saracco
 name: Dina Saracco (years unknown)
+birth_name: Dina Saracco
+married_names: []
+also_known_as:
+  - Dina Ronga
 living: false
 parents:
   - angelo-saracco
@@ -13,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Youngest Saracco sister, married name Ronga. Nana first spelled the married name R-O-M-G-A, later R-O-N-G-A.
+Youngest Saracco sister, married name Ronga. Gloria Borgese first spelled the married name R-O-M-G-A, later R-O-N-G-A.

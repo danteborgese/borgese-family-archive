@@ -1,6 +1,9 @@
 ---
 id: anna-borgese-early-1900s
 name: "Anna Borgese (early 1900s, not ours)"
+birth_name: Anna Borgese
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []

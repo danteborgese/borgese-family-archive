@@ -1,6 +1,9 @@
 ---
 id: joanne-farinella-side
 name: "Joanne (Farinella side, years unknown)"
+birth_name: Joanne
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []

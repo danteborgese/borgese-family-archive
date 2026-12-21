@@ -1,6 +1,12 @@
 ---
 id: thomas-borgese-1929
 name: Thomas Borgese (1929-2005)
+birth_name: Thomas Borgese
+married_names: []
+also_known_as:
+  - Tom
+  - Thomas Anthony Borgese
+  - Thomas A. Borgese
 living: false
 parents:
   - paul-borgese-1895

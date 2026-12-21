@@ -47,6 +47,9 @@ LIVING_BANNED_FIELDS = {
 PERSON_REQUIRED = [
     "id",
     "name",
+    "birth_name",
+    "married_names",
+    "also_known_as",
     "living",
     "parents",
     "spouses",
@@ -228,10 +231,17 @@ def main() -> int:
         living = meta.get("living")
         if living not in {True, False}:
             errors.append(f"{path.relative_to(ROOT)} living must be true or false")
-        for field in ("parents", "spouses", "children", "places", "sources"):
+        for field in ("parents", "spouses", "children", "places", "sources", "married_names", "also_known_as"):
             if field in meta and not isinstance(meta[field], list):
                 errors.append(f"{path.relative_to(ROOT)} {field} must be a list")
+        if not meta.get("birth_name"):
+            errors.append(f"{path.relative_to(ROOT)} birth_name is required")
+        married_names = as_list(meta.get("married_names"))
         name = meta.get("name") or ""
+        if married_names and not any(married in name for married in married_names):
+            errors.append(
+                f"{path.relative_to(ROOT)} name {name!r} does not use a confirmed married name"
+            )
         if living is True:
             for banned in LIVING_BANNED_FIELDS:
                 if banned in meta:
@@ -391,6 +401,9 @@ def main() -> int:
         entry = {
             "id": meta["id"],
             "name": meta["name"],
+            "birth_name": meta.get("birth_name") or "",
+            "married_names": as_list(meta.get("married_names")),
+            "also_known_as": as_list(meta.get("also_known_as")),
             "living": meta["living"],
             "parents": as_list(meta.get("parents")),
             "spouses": as_list(meta.get("spouses")),

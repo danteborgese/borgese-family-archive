@@ -1,6 +1,9 @@
 ---
 id: nympha-farinella
 name: Nympha Farinella (years unknown)
+birth_name: Nympha Farinella
+married_names: []
+also_known_as: []
 living: false
 parents:
   - francesco-farinella
@@ -14,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Named by Nana as one of Josephine's sisters. Dad's Ancestry tree also lists a Nympha with a question mark.
+Named by Gloria Borgese as one of Josephine's sisters. Dad's Ancestry tree also lists a Nympha with a question mark.

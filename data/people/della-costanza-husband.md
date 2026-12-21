@@ -1,6 +1,9 @@
 ---
 id: della-costanza-husband
 name: Della Costanza (years unknown)
+birth_name: Della Costanza
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses:
@@ -14,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Lucia Cherry's husband. First name not remembered. In the 2024 video Nana said his last name was Della Costanza. On the December 5, 2026 call she said she knew nothing about him.
+Lucia Cherry's husband. First name not remembered. In the 2024 video Gloria Borgese said his last name was Della Costanza. On the December 5, 2026 call she said she knew nothing about him.

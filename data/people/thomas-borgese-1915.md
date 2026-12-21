@@ -1,6 +1,9 @@
 ---
 id: thomas-borgese-1915
 name: Thomas Borgese (1915-1972)
+birth_name: Thomas Borgese
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []

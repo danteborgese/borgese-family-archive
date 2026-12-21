@@ -1,6 +1,9 @@
 ---
 id: tessie-1930
 name: Tessie (1930 census index)
+birth_name: Tessie
+married_names: []
+also_known_as: []
 living: false
 parents:
   - enrico-mariotti-1878

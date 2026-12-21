@@ -1,6 +1,9 @@
 ---
 id: paul-sibling-unknown
 name: "Paul Borgese sibling (unnamed, years unknown)"
+birth_name: Paul Borgese sibling
+married_names: []
+also_known_as: []
 living: false
 parents:
   - tommaso-borgese-misilmeri
@@ -14,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Nana said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which.
+Gloria Borgese said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which.

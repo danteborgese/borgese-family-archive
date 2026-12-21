@@ -1,6 +1,10 @@
 ---
 id: palmerina-soave
 name: Palmerina Soave (years unknown)
+birth_name: Palmerina Soave
+married_names: []
+also_known_as:
+  - Palmarina Soave
 living: false
 parents: []
 spouses:
@@ -20,4 +24,4 @@ sources:
 confidence: confirmed
 ---
 
-Mother of Giovanni Saracco. The 1903 birth act spells the name Soave Palmerina. The 1925 marriage index spells Palmarina Soave. Nana spelled Soave on camera. Birth and death dates are not in a record we have. Her father is not named on Giovanni's birth act.
+Mother of Giovanni Saracco. The 1903 birth act spells the name Soave Palmerina. The 1925 marriage index spells Palmarina Soave. Gloria Borgese spelled Soave on camera. Birth and death dates are not in a record we have. Her father is not named on Giovanni's birth act.

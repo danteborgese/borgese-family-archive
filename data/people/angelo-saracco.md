@@ -1,6 +1,9 @@
 ---
 id: angelo-saracco
 name: Angelo Saracco (b. about 1870)
+birth_name: Angelo Saracco
+married_names: []
+also_known_as: []
 living: false
 parents:
   - francesco-saracco
@@ -25,4 +28,4 @@ birth_place: not named on the 1903 act
 death_place: "Castelnuovo Belbo, Italy"
 ---
 
-Father of Giovanni Saracco. On the 1903 birth act he is 33, a blacksmith, son of the late Francesco, living in Castelnuovo Belbo. Nana said he was an outsider to the town and that he died during a family stay there. The calendar year of death was not given.
+Father of Giovanni Saracco. On the 1903 birth act he is 33, a blacksmith, son of the late Francesco, living in Castelnuovo Belbo. Gloria Borgese said he was an outsider to the town and that he died during a family stay there. The calendar year of death was not given.

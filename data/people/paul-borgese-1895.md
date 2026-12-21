@@ -1,6 +1,13 @@
 ---
 id: paul-borgese-1895
 name: Paul Borgese (1895-1979)
+birth_name: Paul Borgese
+married_names: []
+also_known_as:
+  - Paolo Borgese
+  - Paulo Borgese
+  - Paolo
+  - Paulo
 living: false
 parents:
   - tommaso-borgese-misilmeri

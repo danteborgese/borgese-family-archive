@@ -1,6 +1,9 @@
 ---
 id: angela-portanova
 name: Angela Portanova (Misilmeri)
+birth_name: Angela Portanova
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses:

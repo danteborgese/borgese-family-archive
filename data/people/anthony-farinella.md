@@ -1,6 +1,9 @@
 ---
 id: anthony-farinella
 name: Anthony Farinella (years unknown)
+birth_name: Anthony Farinella
+married_names: []
+also_known_as: []
 living: false
 parents:
   - francesco-farinella
@@ -14,4 +17,4 @@ sources:
 confidence: likely
 ---
 
-Nana named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved.
+Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved.

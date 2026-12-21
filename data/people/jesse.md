@@ -1,6 +1,9 @@
 ---
 id: jesse
 name: Jesse
+birth_name: Jesse
+married_names: []
+also_known_as: []
 living: true
 parents: []
 spouses: []

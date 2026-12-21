@@ -1,6 +1,12 @@
 ---
 id: gloria-borgese
 name: Gloria Borgese
+birth_name: Gloria Saracco
+married_names:
+  - Gloria Borgese
+also_known_as:
+  - Nana
+  - Gloria Saracco
 living: true
 parents:
   - giovanni-saracco-1903

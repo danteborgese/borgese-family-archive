@@ -1,6 +1,9 @@
 ---
 id: mary-farinella
 name: Mary Farinella (years unknown)
+birth_name: Mary Farinella
+married_names: []
+also_known_as: []
 living: false
 parents:
   - francesco-farinella
@@ -14,4 +17,4 @@ sources:
 confidence: family-story
 ---
 
-Named by Nana as one of Josephine's sisters. Census citations on Dad's Ancestry tree also list a Mary.
+Named by Gloria Borgese as one of Josephine's sisters. Census citations on Dad's Ancestry tree also list a Mary.

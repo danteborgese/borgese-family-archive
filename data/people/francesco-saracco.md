@@ -1,6 +1,9 @@
 ---
 id: francesco-saracco
 name: Francesco Saracco (d. before 1903)
+birth_name: Francesco Saracco
+married_names: []
+also_known_as: []
 living: false
 parents: []
 spouses: []
