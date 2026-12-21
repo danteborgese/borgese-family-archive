@@ -1,0 +1,28 @@
+---
+id: giovanni-saracco-1903
+name: Giovanni Saracco (1903-1969)
+living: false
+parents:
+  - angelo-saracco
+  - palmerina-soave
+spouses:
+  - elisa-mariotti-1907
+children:
+  - gloria-borgese
+places:
+  - Castelnuovo Belbo
+  - New York
+sources:
+  - src-1903-giovanni-saracco-birth
+  - src-1925-saracco-mariotti-marriage
+  - src-2010-elisa-saracco-obit
+  - src-bwn-ep1-nana
+  - src-dad-ancestry-tree
+confidence: confirmed
+birth_date: 1903-06-04
+birth_place: "Castelnuovo Belbo, Italy"
+death_date: 1969
+death_place: United States
+---
+
+Nana's father, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. Elisa's 2010 obituary says John Saracco died in 1969. Nana also said he died in 1969. Dad's Ancestry tree gives July 22, 1969; that day is likely, not a record we opened.

@@ -1,0 +1,30 @@
+---
+id: thomas-borgese-1929
+name: Thomas Borgese (1929-2005)
+living: false
+parents:
+  - paul-borgese-1895
+  - josephine-farinella-1904
+spouses:
+  - gloria-borgese
+children:
+  - joan-ripple
+  - paul-borgese
+  - andrew-borgese
+places:
+  - New York
+  - Woods Hole, Massachusetts
+sources:
+  - src-numident-thomas-borgese
+  - src-1938-paul-borgese-naturalization
+  - src-2005-thomas-borgese-obit
+  - src-1940-census-borgese
+  - src-mbl-thomas-borgese
+confidence: confirmed
+birth_date: 1929-01
+birth_place: New York City
+death_date: 2005-06-08
+death_place: "New York City and Woods Hole, Massachusetts"
+---
+
+Only child of Paul and Josephine Borgese. Birth in January 1929, New York City. The petition and one Social Security line say January 21; another Social Security line says January 11. Both stay. Died June 8, 2005. A funeral-home page title says June 6; that conflict stays. Married Gloria Borgese.
