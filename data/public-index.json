@@ -2,8 +2,8 @@
   "generated_from": "data/people, data/sources, data/stories, data/photos",
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
-    "people": 61,
-    "sources": 52,
+    "people": 63,
+    "sources": 57,
     "stories": 16,
     "photos": 26
   },
@@ -153,10 +153,12 @@
       "places": [],
       "sources": [
         "src-nana-call-2026-12-05",
-        "src-1938-paul-borgese-naturalization"
+        "src-1938-paul-borgese-naturalization",
+        "src-findagrave-anthony-farinella-1951",
+        "src-gravestone-sweeps-2026"
       ],
       "confidence": "likely",
-      "summary": "Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved."
+      "summary": "Gloria Borgese named Anthony as one of Josephine's brothers. An Anthony Farinella witnessed Paul's 1938 petition. That the witness is the same brother is likely, not proved. Find a Grave memorial 306500626, Anthony Farinella, born 1910 and died 6 August 1951, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-16, is a strong candidate that still needs verification. The 1910 birth year matches the brother born about 1910 on Dad's Ancestry tree, and the grave is next to Peter Farinella. His canonical name and dates stay unchanged until the match is confirmed."
     },
     {
       "id": "antonino-borgese",
@@ -231,10 +233,12 @@
       "children": [],
       "places": [],
       "sources": [
-        "src-1921-sofia-paolo-borgese"
+        "src-1921-sofia-paolo-borgese",
+        "src-findagrave-carlo-mirto-1959",
+        "src-gravestone-sweeps-2026"
       ],
       "confidence": "confirmed",
-      "summary": "Named as a cousin on Paolo Borgese's 1921 passenger list. No other facts are in the notes."
+      "summary": "Named as a cousin on Paolo Borgese's 1921 passenger list. No birth or death dates for our Carlo are in the notes. Find a Grave memorial 109317715, Carlo \"Charles\" Mirto, born 7 March 1889 in Misilmeri and died 14 November 1959, is a candidate only and needs verification. The Misilmeri origin matches, but without dates for our Carlo it is not confirmed as the same man. His canonical name and dates stay unchanged."
     },
     {
       "id": "dante-borgese",
@@ -348,7 +352,8 @@
       "places": [
         "Pesaro",
         "New York",
-        "Falmouth, Massachusetts"
+        "Falmouth, Massachusetts",
+        "Woods Hole, Massachusetts"
       ],
       "sources": [
         "src-1942-elisa-naturalization",
@@ -356,10 +361,12 @@
         "src-1925-saracco-mariotti-marriage",
         "src-2010-elisa-saracco-obit",
         "src-ssdi-elisa-saracco",
-        "src-dante-noni-name"
+        "src-dante-noni-name",
+        "src-dante-elisa-cremation-2026",
+        "src-gravestone-sweeps-2026"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010.",
+      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010. A firsthand family account from Dante Borgese, labeled family-story, says she was not buried. She was cremated in Falmouth, Massachusetts, and her ashes were spread over Vineyard Sound in Woods Hole by Gloria Borgese, her grandchildren, and her great-grandchildren. Priestess Deborah Warner of the Church of the Messiah in Woods Hole was present and said a few words. That account explains why no burial or Find a Grave memorial for her has been found in Woods Hole Village Cemetery or Saint Charles Cemetery.",
       "birth_date": "1907-05-31",
       "birth_place": "Pesaro, Italy",
       "death_date": "2010-08-28",
@@ -908,6 +915,29 @@
       "summary": "Married to Joan Ripple. Dad's Ancestry tree lists John W Ripple. Living: name and family links only."
     },
     {
+      "id": "josephine-citta-farinella-1911",
+      "name": "Josephine Citta Farinella (1911-1943)",
+      "birth_name": "Josephine Citta",
+      "married_names": [
+        "Josephine Citta Farinella"
+      ],
+      "also_known_as": [],
+      "living": false,
+      "parents": [],
+      "spouses": [
+        "peter-farinella-1907"
+      ],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-findagrave-peter-farinella-1962"
+      ],
+      "confidence": "likely",
+      "summary": "Named on Find a Grave memorial 306500836 as the spouse of Peter Farinella, with the married name Josephine Citta Farinella and the years 1911-1943. That married name is taken from the memorial. Her link to our Farinella family depends on whether Peter Farinella is Josephine Farinella's brother, which is still unverified.",
+      "birth_date": 1911,
+      "death_date": 1943
+    },
+    {
       "id": "josephine-farinella-1904",
       "name": "Josephine Borgese (1904-1993)",
       "birth_name": "Josephine Farinella",
@@ -1237,6 +1267,31 @@
       ],
       "confidence": "family-story",
       "summary": "Gloria Borgese said Rosalía's mother was Paul Borgese's niece, so Paul had at least one brother or sister. She did not know which."
+    },
+    {
+      "id": "peter-farinella-1907",
+      "name": "Peter Farinella (1907-1962)",
+      "birth_name": "Peter Farinella",
+      "married_names": [],
+      "also_known_as": [],
+      "living": false,
+      "parents": [],
+      "spouses": [
+        "josephine-citta-farinella-1911"
+      ],
+      "children": [],
+      "places": [
+        "Hempstead, New York",
+        "Middle Village, Queens, New York"
+      ],
+      "sources": [
+        "src-findagrave-peter-farinella-1962"
+      ],
+      "confidence": "likely",
+      "summary": "Find a Grave memorial 306500836 lists Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, and buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-15. A photo is posted. The memorial lists spouse Josephine Citta Farinella. This Peter is a likely candidate, still needing verification, for Josephine Farinella's brother Peter, born about 1908 on Dad's Ancestry tree. His grave is next to Anthony Farinella, 1910-1951. He is not yet placed as a proved brother on this tree.",
+      "birth_date": 1907,
+      "death_date": "1962-10-27",
+      "death_place": "Hempstead, Nassau County, New York"
     },
     {
       "id": "pierino-saracco",
@@ -2049,6 +2104,20 @@
       "summary": "A user tree, not a record. Tree facts stay likely until attached sources are checked. Conflicts with records are kept. The tree gives Paul a December 18 birthday; records say December 15."
     },
     {
+      "id": "src-dante-elisa-cremation-2026",
+      "title": "Dante Borgese, firsthand family account of Elisa Saracco's cremation, 20 December 2026",
+      "type": "interview",
+      "date_covered": "2026-12-20",
+      "url": "",
+      "people": [
+        "elisa-mariotti-1907",
+        "gloria-borgese",
+        "dante-borgese"
+      ],
+      "confidence": "family-story",
+      "summary": "Firsthand family account from Dante Borgese, recorded 20 December 2026. This is oral history, not a burial record. Elisa Saracco, called Noni, was not buried. She was cremated in Falmouth, Massachusetts. Her ashes were spread over Vineyard Sound in Woods Hole, Massachusetts, by her daughter Gloria Borgese, her grandchildren, and her great-grandchildren. Priestess Deborah Warner of the Church of the Messiah in Woods Hole was present and said a few words."
+    },
+    {
       "id": "src-dante-noni-name",
       "title": "Dante Borgese, December 6, 2026, family name Noni for Elisa",
       "type": "interview",
@@ -2075,6 +2144,30 @@
       ],
       "confidence": "likely",
       "summary": "Match names and research questions only. Kit numbers and centimorgan counts stay out of this public layer. No one was contacted."
+    },
+    {
+      "id": "src-findagrave-anthony-farinella-1951",
+      "title": "Find a Grave memorial for Anthony Farinella, a candidate only",
+      "type": "gravestone",
+      "date_covered": "1910-1951",
+      "url": "https://www.findagrave.com/memorial/306500626/anthony-farinella",
+      "people": [
+        "anthony-farinella"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 306500626. The listing gives Anthony Farinella, born 1910, died 6 August 1951 in Smithtown, Suffolk County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-16. A photo is posted.\n\nThis is a strong candidate that still needs verification. The 1910 birth year matches Josephine Farinella's brother Anthony, born about 1910 on Dad's Ancestry tree. The grave is next to Peter Farinella, 1907-1962, in the same section. The memorial has not been tied to our Anthony by a record we have opened."
+    },
+    {
+      "id": "src-findagrave-carlo-mirto-1959",
+      "title": "Find a Grave memorial for Carlo Charles Mirto, a candidate only",
+      "type": "gravestone",
+      "date_covered": "1889-1959",
+      "url": "https://www.findagrave.com/memorial/109317715/carlo-mirto",
+      "people": [
+        "carlo-mirto"
+      ],
+      "confidence": "family-story",
+      "summary": "Memorial 109317715. The listing gives Carlo \"Charles\" Mirto, born 7 March 1889, died 14 November 1959, born in Misilmeri, Sicily, buried at Saint Peters Cemetery, Poughkeepsie, Dutchess County, New York. A photo is posted. The memorial lists spouse Francesca LeVitino Mirto and children Salvatore and Gertrude.\n\nThis is a candidate only and needs verification. The Misilmeri birthplace matches the cousin Carlo Mirto named on Paolo Borgese's 1921 Sofia manifest. We do not yet have birth or death dates for our Carlo Mirto, so this memorial is not confirmed as the same man."
     },
     {
       "id": "src-findagrave-delia-mariotti-1986",
@@ -2111,6 +2204,19 @@
       ],
       "confidence": "likely",
       "summary": "Memorial 253760675, opened. Find a Grave shows John Saracco, 1903-1969, buried at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. A photo is posted, but the image was not viewed and the stone inscription has not been read. The memorial gives years only and does not name a spouse.\n\nThis is likely Giovanni Saracco, known as John: the years match his 1903 birth and 1969 death. It is not confirmed from the stone."
+    },
+    {
+      "id": "src-findagrave-peter-farinella-1962",
+      "title": "Find a Grave memorial for Peter Farinella, a candidate only",
+      "type": "gravestone",
+      "date_covered": "1907-1962",
+      "url": "https://www.findagrave.com/memorial/306500836/peter-farinella",
+      "people": [
+        "peter-farinella-1907",
+        "josephine-citta-farinella-1911"
+      ],
+      "confidence": "likely",
+      "summary": "Memorial 306500836. The listing gives Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, New York, Section 43, Row A-49-15. A photo is posted. The memorial lists spouse Josephine Citta Farinella, 1911-1943.\n\nThis is a candidate that still needs verification. Dad's Ancestry tree lists Josephine Farinella's brother Peter as born about 1908. The grave is next to Anthony Farinella, 1910-1951, in the same section. The memorial has not been tied to our Peter by a record we have opened. The spouse name on this memorial is recorded as written there."
     },
     {
       "id": "src-findagrave-thomas-borgese",
@@ -2172,6 +2278,21 @@
       ],
       "confidence": "confirmed",
       "summary": "The ship of Transatlantica Italiana ran between Genoa, Naples, and New York from 1915 to 1928. This does not by itself put Elisa Mariotti on board."
+    },
+    {
+      "id": "src-gravestone-sweeps-2026",
+      "title": "Find a Grave sweep 2 and BillionGraves browser sweep, 20 December 2026",
+      "type": "gravestone",
+      "date_covered": "2026-12-20",
+      "url": "",
+      "people": [
+        "carlo-mirto",
+        "anthony-farinella",
+        "peter-farinella-1907",
+        "elisa-mariotti-1907"
+      ],
+      "confidence": "likely",
+      "summary": "Search log so the same sweeps are not repeated. On 20 December 2026, Find a Grave sweep 2 covered Farinella, Leone, Della Costanza, Portanova, Mirto, and Cherry, plus the saved Mariotti and Saracco dumps. No confirmed matches turned up outside the two Farinella candidates, Anthony Farinella and Peter Farinella. The Carlo Mirto memorial remains a candidate only.\n\nThe same day, a BillionGraves browser sweep covered Borgese, Saracco, Mariotti, Farinella, Della Costanza, Soave, Portanova, and Mirto, and Saint Charles Resurrection Cemetery in Farmingdale, New York. That cemetery index is only about 1 percent indexed, with 2,724 records. The sweep found zero clear matches."
     },
     {
       "id": "src-joan-facebook-cousin-lead",
