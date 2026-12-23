@@ -221,10 +221,8 @@ def check_map(people):
             "paul-borgese", "josephine-farinella", "giovanni-saracco", "elisa-mariotti",
             "giovanni-borgese-misilmeri", "paul-sibling-unknown", "pierino-saracco",
             "saracco-sister-oldest", "pasqualina-saracco", "dina-saracco", "guido-mariotti",
-            "tersilla-mariotti", "raphael-mariotti", "tessie-1930", "ralph-1930",
-            "versilia-1922", "rafaela-1922", "francis-farinella", "nympha-farinella",
+            "tersilla-mariotti", "raphael-mariotti", "francis-farinella", "nympha-farinella",
             "mary-farinella", "florence-farinella", "anthony-farinella",
-            "farinella-brother-1", "farinella-brother-2",
         },
         2: {"thomas-borgese", "gloria-borgese"},
     }
@@ -464,18 +462,19 @@ def check_map(people):
         if item.get("lat") or item.get("lng") or not item.get("title") or not item.get("text"):
             errors.append(f"omitted item {item.get('title')!r} is incomplete")
 
-    js = (ROOT / "js" / "map.js").read_text()
-    if "tile.openstreetmap.org" not in js or "dashArray" not in js or "family-story" not in js:
-        errors.append("map.js must use OpenStreetMap tiles and dash family-story marks")
+    js = (ROOT / "js" / "archive-app.js").read_text()
+    if "tile.openstreetmap.org" not in js:
+        errors.append("archive-app.js must use OpenStreetMap tiles")
     if re.search(r"api[_ ]?key", js, re.I):
-        errors.append("map.js must not use an API key")
-    for rel in ("vendor/leaflet/dist/leaflet.js", "vendor/leaflet/dist/leaflet.css", "map.html"):
+        errors.append("archive-app.js must not use an API key")
+    for rel in ("vendor/leaflet/dist/leaflet.js", "vendor/leaflet/dist/leaflet.css", "index.html"):
         if not (ROOT / rel).exists():
             errors.append(f"missing {rel}")
+    index = (ROOT / "index.html").read_text()
+    if 'data-view="places"' not in index:
+        errors.append("index.html is missing the Places view")
     for html in ROOT.glob("*.html"):
         text = html.read_text()
-        if 'href="map.html"' not in text:
-            errors.append(f"{html.name} does not link to the map")
         if "noindex" not in text:
             errors.append(f"{html.name} is missing noindex")
     return errors

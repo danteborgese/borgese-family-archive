@@ -10,10 +10,10 @@ parents:
 spouses:
   - palmerina-soave
 children:
-  - pierino-saracco
   - saracco-sister-oldest
-  - giovanni-saracco-1903
+  - pierino-saracco
   - pasqualina-saracco
+  - giovanni-saracco-1903
   - dina-saracco
 places:
   - Castelnuovo Belbo

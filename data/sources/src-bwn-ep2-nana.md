@@ -6,9 +6,8 @@ date_covered: 2024-09-05
 url: "https://youtu.be/CMMEK5L47no"
 people:
   - gloria-borgese
-  - auntie-madeline
   - jesse
 confidence: family-story
 ---
 
-YouTube episode 2. [Auntie Madeline](https://youtu.be/CMMEK5L47no?t=4025). Living relatives are names only.
+YouTube episode 2. [A conversation that once mentioned Auntie Madeline](https://youtu.be/CMMEK5L47no?t=4025). Nana later said Auntie Madeline is unrelated to this tree. Living relatives are names only.

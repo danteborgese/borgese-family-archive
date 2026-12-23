@@ -12,6 +12,7 @@ spouses:
 children:
   - giovanni-borgese-1886
   - paul-borgese-1895
+  - borgese-brother-of-paul
   - paul-sibling-unknown
 places:
   - Misilmeri

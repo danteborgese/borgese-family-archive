@@ -31,6 +31,7 @@ sources:
   - src-dna-match-leads
   - src-1927-paul-josephine-marriage
   - src-1938-paul-borgese-naturalization
+  - src-nana-interview-2026-12-22
 confidence: likely
 ---
 
@@ -40,22 +41,22 @@ Living people are named only. No living birth dates, ages, addresses, or contact
 
 ## For Nana
 
-1. Records say Paul Borgese was born on December 15, 1895. The Holiday Special and the family tree say December 18. Which day did the family celebrate?
+1. Records say Paul Borgese was born on December 15, 1895. On December 22, 2026, Nana said the family celebrated December 18. Both dates stay. Is there a record that explains the family day?
    - people: [paul-borgese-1895, gloria-borgese]
-   - sources: [src-bwn-holiday-nana, src-1942-draft-paul-borgese]
-   - who_can_answer: [Nana]
+   - sources: [src-bwn-holiday-nana, src-1942-draft-paul-borgese, src-nana-interview-2026-12-22]
+   - who_can_answer: [Records]
    - confidence: family-story
 
-2. On December 5 you said Giovanni had two older sisters and one younger. In the 2024 video you said one older and two younger. Can the three sisters be listed again, oldest to youngest?
+2. Nana's December 22, 2026 list of Giovanni Saracco's siblings is a family story: an unnamed older sister, perhaps Margaret, Peter, Pasqualina, Giovanni, and Dina. Can a record confirm the oldest sister's given name?
    - people: [giovanni-saracco-1903, saracco-sister-oldest, pasqualina-saracco, dina-saracco]
-   - sources: [src-nana-call-2026-12-05, src-bwn-ep1-nana]
-   - who_can_answer: [Nana]
+   - sources: [src-nana-interview-2026-12-22]
+   - who_can_answer: [Records]
    - confidence: family-story
 
-3. What was Tersilla Mariotti's married name, Pasqualina Saracco's married name, and the oldest Saracco sister's given name?
-   - people: [tersilla-mariotti, pasqualina-saracco, saracco-sister-oldest]
-   - sources: [src-nana-call-2026-12-05]
-   - who_can_answer: [Nana]
+3. Tersilla's 1938 declaration still uses Mariotti. Can a record confirm a married surname? What was the oldest Saracco sister's given name?
+   - people: [tersilla-mariotti, saracco-sister-oldest]
+   - sources: [src-nana-call-2026-12-05, src-1938-tersilla-naturalization]
+   - who_can_answer: [Records]
    - confidence: family-story
 
 4. Angelo Saracco died during the family stay in Castelnuovo Belbo. Do you remember the year, or even the season?

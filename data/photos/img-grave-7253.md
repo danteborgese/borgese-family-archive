@@ -6,8 +6,8 @@ people:
 sources:
   - src-gio-castelnuovo-graves
 date_approx: 2026-12
-caption: "Cemetery photo 7253, a later Giovanni Soave, not Nana's father."
+caption: "Castelnuovo Belbo cemetery stone for a later Giovanni Soave."
 confidence: likely
 ---
 
-Cemetery photo 7253, a later Giovanni Soave, not Nana's father.
+Castelnuovo Belbo cemetery stone for a later Giovanni Soave.
