@@ -214,6 +214,9 @@ def main() -> None:
         "rego park, new york": {"lat": 40.7256, "lng": -73.8526, "region": "Queens"},
         "italy": {"lat": 42.5, "lng": 12.5, "region": "Italy"},
         "palermo": {"lat": 38.1157, "lng": 13.3615, "region": "Sicily"},
+        "fano": {"lat": 43.8405, "lng": 13.0167, "region": "Marche, Italy"},
+        "fano, italy": {"lat": 43.8405, "lng": 13.0167, "region": "Marche, Italy"},
+        "pesaro, italy": {"lat": 43.9098, "lng": 12.9131, "region": "Marche, Italy"},
     }
     coords.update(extra_coords)
 
@@ -262,10 +265,36 @@ def main() -> None:
                 if key in places and artifact["id"] not in places[key]["artifacts"]:
                     places[key]["artifacts"].append(artifact["id"])
 
+    leads_path = DATA / "leads.json"
+    leads_doc = json.loads(leads_path.read_text(encoding="utf-8")) if leads_path.exists() else {"leads": []}
+    leads = leads_doc.get("leads") or []
+    people_ids = {person["id"] for person in people_out}
+    for lead in leads:
+        for pid in lead.get("person_ids") or []:
+            if pid not in people_ids:
+                raise SystemExit(f"lead {lead.get('id')} cites missing person {pid}")
+        for raw in lead.get("places") or []:
+            key = PLACE_ALIASES.get(raw.lower(), raw.split(",")[0].strip() if raw.lower().endswith(", italy") else raw)
+            if raw.lower() in {"pesaro, italy"}:
+                key = "Pesaro"
+            if raw.lower() in {"fano, italy", "fano"}:
+                key = "Fano"
+            places.setdefault(
+                key,
+                {
+                    "id": re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-"),
+                    "name": key,
+                    "people": [],
+                    "events": [],
+                    "artifacts": [],
+                },
+            )
+
     required = [
         "Misilmeri",
         "Castelnuovo Belbo",
         "Pesaro",
+        "Fano",
         "New York City",
         "Manhattan, New York",
         "Queens, New York",
@@ -390,11 +419,12 @@ def main() -> None:
         "places": place_list,
         "timeline": timeline,
         "researchNotes": research_notes,
+        "leads": leads,
         "openQuestions": index.get("open_questions") or "",
         "defaultRoot": "dante-borgese",
     }
     (DATA / "archive.json").write_text(json.dumps(archive, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"archive people={len(people_out)} artifacts={len(artifacts)} places={len(place_list)} timeline={len(timeline)}")
+    print(f"archive people={len(people_out)} artifacts={len(artifacts)} places={len(place_list)} timeline={len(timeline)} leads={len(leads)}")
 
 
 if __name__ == "__main__":

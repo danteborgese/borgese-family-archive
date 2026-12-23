@@ -242,6 +242,29 @@ a { color: inherit; }
 .pill.likely { background: #f8edd8; color: var(--likely); }
 .pill.family-story, .pill.story { background: #f3e8f2; color: var(--story); }
 .pill.unverified { background: #eee; color: #444; }
+.pill.lead-open, .pill.lead-testing { background: #f8edd8; color: var(--likely); }
+.pill.lead-confirmed { background: #e5f2ea; color: var(--confirmed); }
+.pill.lead-ruled_out { background: #eee; color: #444; }
+.lead-card {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 0.9rem 1rem 1rem;
+  margin: 0.8rem 0;
+}
+.lead-card h3, .lead-card h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  margin: 0.45rem 0 0.3rem;
+}
+.lead-card h3 { font-size: 1.15rem; }
+.lead-card h4 { font-size: 0.95rem; }
+.lead-card ul { margin: 0.2rem 0 0.5rem 1.1rem; padding: 0; }
+.family-question {
+  background: var(--white);
+  border-left: 3px solid var(--terra);
+  padding: 0.5rem 0.7rem;
+}
 .person-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
 .person-pills button {
   border: 1px solid var(--line);

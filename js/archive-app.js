@@ -66,6 +66,49 @@ function confidencePill(value) {
   return `<span class="pill ${key}">${label}</span>`;
 }
 
+function leads() {
+  return state.archive.leads || [];
+}
+
+function leadsForPerson(personId) {
+  return leads().filter((lead) => (lead.person_ids || []).includes(personId));
+}
+
+function placeKey(name) {
+  return String(name || "").toLowerCase().replace(/,?\s*italy$/, "").trim();
+}
+
+function leadsForPlace(placeName) {
+  const key = placeKey(placeName);
+  return leads().filter((lead) => (lead.places || []).some((place) => placeKey(place) === key || placeKey(place).includes(key) || key.includes(placeKey(place))));
+}
+
+function statusPill(status) {
+  const label = String(status || "open").replace("_", " ");
+  return `<span class="pill lead-${status || "open"}">${label}</span>`;
+}
+
+function renderLeadCard(lead, { compact = false } = {}) {
+  const people = (lead.person_ids || []).map((id) => peopleById()[id]).filter(Boolean);
+  return `
+    <article class="lead-card" id="${lead.id}">
+      <p class="quiet">${statusPill(lead.status)} ${confidencePill(lead.confidence)}</p>
+      <h3>${lead.title}</h3>
+      <p class="quiet">Research lead, not a confirmed tree fact.</p>
+      ${people.length ? `<div class="person-pills">${people.map((person) => `<button type="button" data-person="${person.id}">${shortName(person)}</button>`).join("")}</div>` : ""}
+      ${compact ? `<p>${lead.decisive_next_test}</p>` : `
+        ${lead.supporting_evidence?.length ? `<h4>Supporting evidence</h4><ul>${lead.supporting_evidence.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}
+        ${lead.conflicts_or_caveats?.length ? `<h4>Conflicts or caveats</h4><ul>${lead.conflicts_or_caveats.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}
+        ${lead.dna_matches?.length ? `<h4>DNA matches</h4><ul>${lead.dna_matches.map((match) => `<li>${match.name_or_handle}${match.cm ? ` · ${match.cm} cM` : ""}${match.relationship_estimate ? ` · ${match.relationship_estimate}` : ""}${match.notes ? ` — ${match.notes}` : ""}</li>`).join("")}</ul>` : ""}
+        <h4>Decisive next test</h4>
+        <p>${lead.decisive_next_test}</p>
+        ${lead.negative_search_log?.length ? `<h4>Negative search log</h4><ul>${lead.negative_search_log.map((item) => `<li>${item.date}: ${item.source_checked} — ${item.outcome}</li>`).join("")}</ul>` : ""}
+        ${lead.needs_family_input && lead.family_question ? `<p class="family-question"><strong>Family question.</strong> ${lead.family_question}</p>` : ""}
+        ${lead.updates?.length ? `<h4>Updates</h4><ul>${lead.updates.map((item) => `<li>${item.date}: ${item.note}</li>`).join("")}</ul>` : ""}
+      `}
+    </article>`;
+}
+
 function branchColor(branch) {
   return state.archive.branches[branch]?.color || "#7D8F69";
 }
@@ -393,13 +436,15 @@ function renderSummary(stage) {
       ${chapter("Farinella", ["francesco-farinella", "rosa-leone", "josephine-farinella-1904", "peter-farinella-1907", "anthony-farinella", "charlie-farinella"])}
       ${chapter("Saracco", ["angelo-saracco", "palmerina-soave", "saracco-sister-oldest", "pierino-saracco", "pasqualina-saracco", "giovanni-saracco-1903", "dina-saracco"])}
       ${chapter("Mariotti", ["lucia-cherry", "maria-della-costanza", "enrico-mariotti-1878", "guido-mariotti-1904", "elisa-mariotti-1907", "tersilla-mariotti", "raphael-mariotti-1911"])}
-      <h2>Research notes and open leads</h2>
-      ${state.archive.researchNotes.map((noteItem) => `<p>${confidencePill("unverified")} <strong>${noteItem.title}.</strong> ${noteItem.text}</p>`).join("")}
+      <h2>Open Research Leads</h2>
+      <p>These leads are kept separate from confirmed tree facts. A lead is not a biography.</p>
+      ${leads().map((lead) => renderLeadCard(lead)).join("")}
       <ol class="footnotes">${footnotes.map((source, i) => `<li id="fn-${i + 1}">${source.title}${source.url ? ` · <a href="${source.url}" target="_blank" rel="noreferrer">source</a>` : ""}</li>`).join("")}</ol>
     </article>`;
   stage.querySelectorAll("[data-fn]").forEach((btn) => btn.addEventListener("click", () => {
     document.getElementById(`fn-${btn.dataset.fn}`)?.scrollIntoView({ behavior: "smooth" });
   }));
+  stage.querySelectorAll("[data-person]").forEach((btn) => btn.addEventListener("click", () => openPerson(btn.dataset.person)));
 }
 
 function openPerson(id) {
@@ -429,11 +474,12 @@ function openPerson(id) {
       const source = sourcesById()[sid];
       return source ? `<li>${source.title}${source.url ? ` · <a href="${source.url}" target="_blank" rel="noreferrer">link</a>` : ""}</li>` : "";
     }).join("")}</ul>`,
-    notes: person.living
+    notes: `${person.living
       ? `<p>No private notes are published for living relatives.</p>`
       : `<p>Birth name: ${person.birth_name || "—"}</p>
          <p>Married names: ${(person.married_names || []).join(", ") || "—"}</p>
-         <p>Also known as: ${(person.also_known_as || []).join(", ") || "—"}</p>`,
+         <p>Also known as: ${(person.also_known_as || []).join(", ") || "—"}</p>`}
+      ${leadsForPerson(id).length ? `<h3>Research leads</h3>${leadsForPerson(id).map((lead) => renderLeadCard(lead)).join("")}` : `<p class="quiet">No research leads are linked to this person.</p>`}`,
   };
   drawer.innerHTML = `
     <button class="drawer-close" type="button" aria-label="Close">×</button>
@@ -475,7 +521,8 @@ function openPlace(id) {
     <div class="thumbs">${place.artifacts.map((aid) => {
       const item = artifactsById()[aid];
       return item ? `<button type="button" data-artifact="${aid}"><img src="${asset(item.file)}" alt="${item.caption}"></button>` : "";
-    }).join("")}</div>`;
+    }).join("")}</div>
+    ${leadsForPlace(place.name).length ? `<h3>Research leads</h3>${leadsForPlace(place.name).map((lead) => renderLeadCard(lead, { compact: true })).join("")}` : ""}`;
   drawer.querySelector(".drawer-close").onclick = () => { drawer.hidden = true; };
   drawer.querySelectorAll("[data-person]").forEach((btn) => btn.onclick = () => openPerson(btn.dataset.person));
   drawer.querySelectorAll("[data-artifact]").forEach((btn) => btn.onclick = () => openViewer(btn.dataset.artifact));
@@ -550,6 +597,19 @@ function runSearch(query) {
   });
   state.archive.artifacts.forEach((item) => {
     if (`${item.caption} ${item.kind}`.toLowerCase().includes(q)) hits.push({ type: "Artifact", title: item.caption, action: () => { setView("artifacts"); openViewer(item.id); } });
+  });
+  leads().forEach((lead) => {
+    const blob = `${lead.title} ${lead.status} ${lead.confidence} ${(lead.places || []).join(" ")} ${(lead.supporting_evidence || []).join(" ")} ${lead.decisive_next_test}`.toLowerCase();
+    if (blob.includes(q)) {
+      hits.push({
+        type: "Research lead",
+        title: lead.title,
+        action: () => {
+          setView("summary");
+          setTimeout(() => document.getElementById(lead.id)?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+        },
+      });
+    }
   });
   $("#search-results").innerHTML = hits.slice(0, 20).map((hit, i) => `<button class="search-hit" data-hit="${i}"><small>${hit.type}</small>${hit.title}</button>`).join("") || `<div class="search-hit">No matches</div>`;
   $("#search-results").querySelectorAll("[data-hit]").forEach((btn) => {

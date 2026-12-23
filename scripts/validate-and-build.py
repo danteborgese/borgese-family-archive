@@ -384,9 +384,60 @@ def main() -> int:
             DATA / "open-questions.md",
             DATA / "SCHEMA.md",
             DATA / "public-index.json",
+            DATA / "leads.json",
         ]
     )
     scan_private_leaks(leak_paths, errors)
+    leads_path = DATA / "leads.json"
+    if not leads_path.exists():
+        errors.append("missing data/leads.json")
+    else:
+        try:
+            leads_doc = json.loads(leads_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"data/leads.json is not valid JSON: {exc}")
+            leads_doc = {"leads": []}
+        allowed_status = {"open", "testing", "confirmed", "ruled_out"}
+        allowed_confidence = {"high", "medium", "low"}
+        seen_lead_ids = set()
+        for lead in leads_doc.get("leads") or []:
+            lid = lead.get("id")
+            if not lid:
+                errors.append("lead missing id")
+                continue
+            if lid in seen_lead_ids:
+                errors.append(f"duplicate lead id {lid}")
+            seen_lead_ids.add(lid)
+            for field in (
+                "title",
+                "status",
+                "confidence",
+                "person_ids",
+                "places",
+                "supporting_evidence",
+                "conflicts_or_caveats",
+                "decisive_next_test",
+                "negative_search_log",
+                "needs_family_input",
+                "updates",
+            ):
+                if field not in lead:
+                    errors.append(f"lead {lid} missing {field}")
+            if lead.get("status") not in allowed_status:
+                errors.append(f"lead {lid} has invalid status {lead.get('status')!r}")
+            if lead.get("confidence") not in allowed_confidence:
+                errors.append(f"lead {lid} has invalid confidence {lead.get('confidence')!r}")
+            if not isinstance(lead.get("needs_family_input"), bool):
+                errors.append(f"lead {lid} needs_family_input must be boolean")
+            for pid in lead.get("person_ids") or []:
+                if pid not in people:
+                    errors.append(f"lead {lid} cites missing person {pid}")
+            blob = json.dumps(lead).lower()
+            for banned in ("@", "phone", "email", "street address"):
+                if banned in blob and banned != "@":
+                    errors.append(f"lead {lid} contains private contact wording")
+            if re.search(r"\b\d{3}[-.]?\d{3}[-.]?\d{4}\b", blob):
+                errors.append(f"lead {lid} contains a phone-like number")
 
     if errors:
         print("VALIDATION FAILED")

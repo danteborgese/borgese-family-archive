@@ -39,6 +39,8 @@ python3 scripts/build-archive.py
 
 The first command writes `data/public-index.json`. The second writes `data/archive.json` for the five-view app.
 
+Research leads live in `data/leads.json`. They are not confirmed tree facts. The site shows them on a linked person's Notes tab, in a tagged Places drawer, in Cmd+K search, and in the Summary appendix.
+
 Harvested Ancestry scans live in `assets/records/ancestry/`. Newspapers.com clippings live in `assets/records/newspapers/`.
 
 ## Check

@@ -5403,6 +5403,16 @@
       "region": "Cape Cod"
     },
     {
+      "id": "fano",
+      "name": "Fano",
+      "people": [],
+      "events": [],
+      "artifacts": [],
+      "lat": 43.8405,
+      "lng": 13.0167,
+      "region": "Marche, Italy"
+    },
+    {
       "id": "hackensack-new-jersey",
       "name": "Hackensack, New Jersey",
       "people": [
@@ -7301,6 +7311,248 @@
       "text": "A New York City marriage index lists an Enrico Mariotti marrying Ada Bellochio on 25 September 1930. Likely a different man, because Maria Della Costanza died in 1959 as Marie Mariotti. Not treated as confirmed.",
       "url": "https://www.ancestry.com/search/collections/9105/records/3693614",
       "confidence": "unverified"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-maria-mariotti-tontini-sister",
+      "title": "Maria Mariotti (1857-1929) and Stefano Tontini as Enrico Mariotti's sister outside Pesaro",
+      "status": "testing",
+      "confidence": "high",
+      "person_ids": [
+        "enrico-mariotti-1878",
+        "enrico-mariotti-sister"
+      ],
+      "places": [
+        "Pesaro, Italy",
+        "Fano, Italy"
+      ],
+      "dna_matches": [
+        {
+          "name_or_handle": "Lisa Kessler",
+          "cm": 26,
+          "relationship_estimate": "distant cousin",
+          "notes": "Shares DNA with Andrew Borgese and with Tersilla Mariotti descendants C. A. (514 cM) and M. A. (139 cM)."
+        }
+      ],
+      "supporting_evidence": [
+        "Lisa Kessler's great-grandfather Giuseppe (Joseph) Tontini was born 4 July 1890 in Pesaro/Fano, Marche.",
+        "The public Ballerini-Carboni Family Tree lists Maria Mariotti, born 14 March 1857 in Pesaro, died 14 March 1929, married to Stefano Tontini, mother of Giuseppe Tontini born 4 July 1890 in Fano, with a sibling listed as Eugenio Mariotti (1879-1939).",
+        "The Eugenio Mariotti dates closely match Enrico Mariotti (1878-1939).",
+        "Nana's 22 December 2026 family story says Enrico had a sister who married locally outside Pesaro."
+      ],
+      "conflicts_or_caveats": [
+        "There is a 21-year age gap between Maria Mariotti (about 1857) and Enrico Mariotti (about 1878).",
+        "The 1923 Giulio Cesare passenger manifest attached in that tree is for a Maria Tontini born about 1878, which is the wrong age for this candidate."
+      ],
+      "decisive_next_test": "Pull Giuseppe Tontini's 4 July 1890 birth act in Fano, or Maria Mariotti's 14 March 1857 birth act or marriage act in Pesaro, on Antenati. Those acts should also show parents' names and the exact village or street.",
+      "negative_search_log": [
+        {
+          "date": "2026-12-22",
+          "source_checked": "Lisa Kessler public 7-person tree",
+          "outcome": "Tree stops at Giuseppe Tontini with unknown parents."
+        },
+        {
+          "date": "2026-12-22",
+          "source_checked": "1923 Giulio Cesare Maria Tontini passenger manifest",
+          "outcome": "Ruled out. The passenger is age 45, born about 1878."
+        }
+      ],
+      "needs_family_input": true,
+      "family_question": "Does anyone remember the name of Enrico Mariotti's sister, or the family she married into outside Pesaro?",
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Lead opened from the Lisa Kessler DNA match, the Ballerini-Carboni tree, and Nana's sister story."
+        }
+      ]
+    },
+    {
+      "id": "lead-fortunato-filomena-parents",
+      "title": "Fortunato Mariotti and Filomena as candidate parents of Enrico Mariotti (1878-1939)",
+      "status": "open",
+      "confidence": "medium",
+      "person_ids": [
+        "enrico-mariotti-1878",
+        "fortunato-mariotti",
+        "filomena-mariotti"
+      ],
+      "places": [
+        "Pesaro, Italy"
+      ],
+      "dna_matches": [
+        {
+          "name_or_handle": "Lisa Kessler",
+          "cm": 26,
+          "relationship_estimate": "distant cousin",
+          "notes": "Independent 26 cM match noted via Filomena on the ThruLines path."
+        },
+        {
+          "name_or_handle": "jdallerot",
+          "cm": null,
+          "relationship_estimate": "cousin tree holder",
+          "notes": "Private Ancestry tree 9015872 surfaced the ThruLines suggestion."
+        }
+      ],
+      "supporting_evidence": [
+        "AncestryDNA ThruLines surfaced Fortunato Mariotti and Filomena from jdallerot's private tree 9015872.",
+        "The independent 26 cM Lisa Kessler match is noted via Filomena."
+      ],
+      "conflicts_or_caveats": [
+        "The source tree is private, and no attached primary records are visible on Ancestry.",
+        "Fortunato's ThruLines detail page returned 404."
+      ],
+      "decisive_next_test": "Wait for jdallerot to reply or share sources, or pull Enrico Mariotti's about-1878 birth act in Pesaro on Antenati.",
+      "negative_search_log": [
+        {
+          "date": "2026-12-22",
+          "source_checked": "Fortunato Mariotti Ancestry ThruLines detail page",
+          "outcome": "Returned 404."
+        }
+      ],
+      "needs_family_input": false,
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Lead logged from ThruLines. Parent names remain unproved by an opened birth act."
+        }
+      ]
+    },
+    {
+      "id": "lead-annuziata-scalesse-costanzo",
+      "title": "Annuziata Scalesse Costanzo as candidate mother of Lucia Ceri",
+      "status": "open",
+      "confidence": "low",
+      "person_ids": [
+        "lucia-cherry",
+        "maria-della-costanza"
+      ],
+      "places": [],
+      "dna_matches": [
+        {
+          "name_or_handle": "jdallerot",
+          "cm": null,
+          "relationship_estimate": "cousin tree holder",
+          "notes": "ThruLines By ancestor suggestion from private tree 9015872."
+        }
+      ],
+      "supporting_evidence": [
+        "Surfaced in AncestryDNA ThruLines, By ancestor, from jdallerot's private tree 9015872, listed with 1,501 people and 1 unviewable source."
+      ],
+      "conflicts_or_caveats": [
+        "No records are attached.",
+        "All 4 DNA matches under Maria Della Costanza are already descendants of Paul Borgese and Tersilla Mariotti, so they do not independently prove this branch.",
+        "The surname Costanzo on Lucia Ceri's mother conflicts with Nana's 22 December 2026 account that Ceri was Lucia's maiden name and Della Costanza was her married name. This may be a mother or mother-in-law mix-up in the cousin's tree."
+      ],
+      "decisive_next_test": "Hear back from jdallerot on the source, or find Lucia Ceri's marriage or birth record in Italy.",
+      "negative_search_log": [],
+      "needs_family_input": true,
+      "family_question": "Did Nana ever hear a given name or maiden name for Lucia Ceri's mother?",
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Lead logged as low confidence because the ThruLines suggestion conflicts with Nana's naming account."
+        }
+      ]
+    },
+    {
+      "id": "lead-guido-1937-marriage-index",
+      "title": "Guido Mariotti 1937 marriage index to Delia Tamburini",
+      "status": "testing",
+      "confidence": "low",
+      "person_ids": [
+        "guido-mariotti-1904"
+      ],
+      "places": [
+        "New York"
+      ],
+      "dna_matches": [],
+      "supporting_evidence": [
+        "New York State Marriage Index lists Guido Mariotti married Delia Tamburini on 21 January 1937, New York, certificate 1392. https://www.ancestry.com/search/collections/61632/records/4061077"
+      ],
+      "conflicts_or_caveats": [
+        "Index only. No parents are listed, so the certificate is needed to confirm this is Elisa's brother Guido.",
+        "A 1940 census hint photo inspected earlier was an unrelated household and was excluded."
+      ],
+      "decisive_next_test": "Open the 1937 marriage certificate 1392 and check whether the groom's parents match Enrico Mariotti and Maria Della Costanza.",
+      "negative_search_log": [
+        {
+          "date": "2026-12-22",
+          "source_checked": "rayflynn3 1940 census hint photo",
+          "outcome": "Unrelated household. Excluded from the gallery."
+        }
+      ],
+      "needs_family_input": false,
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Unverified Ancestry hint logged separately from Guido's confirmed biography."
+        }
+      ]
+    },
+    {
+      "id": "lead-giovanni-1930-bronx-census",
+      "title": "1930 Bronx census hint for Giovanni Sarracco, boarder",
+      "status": "testing",
+      "confidence": "low",
+      "person_ids": [
+        "giovanni-saracco-1903"
+      ],
+      "places": [
+        "New York"
+      ],
+      "dna_matches": [],
+      "supporting_evidence": [
+        "1930 U.S. census hint, 809 Courtlandt Ave, Bronx, lists Giovanni Sarracco as a boarder with Salvatore and Christina Palla, age 30, arrived 1922, married at 24, bricklayer. https://www.ancestry.com/search/collections/6224/records/30534468"
+      ],
+      "conflicts_or_caveats": [
+        "Dates differ from Giovanni Saracco (1903-1969), who was born about 1903 and married in 1925.",
+        "Treat as an unverified lead only."
+      ],
+      "decisive_next_test": "Compare the 1930 Bronx household image with Giovanni Saracco's known 1930 residence and household, and rule the hint in or out.",
+      "negative_search_log": [],
+      "needs_family_input": false,
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Unverified census hint logged separately from Giovanni Saracco's confirmed biography."
+        }
+      ]
+    },
+    {
+      "id": "lead-enrico-1930-marriage-index",
+      "title": "1930 Manhattan marriage index for an Enrico Mariotti and Ada Bellochio",
+      "status": "ruled_out",
+      "confidence": "low",
+      "person_ids": [
+        "enrico-mariotti-1878"
+      ],
+      "places": [
+        "Manhattan, New York"
+      ],
+      "dna_matches": [],
+      "supporting_evidence": [
+        "NYC Extracted Marriage Index lists an Enrico Mariotti marrying Ada Bellochio on 25 September 1930, Manhattan, certificate 22268. https://www.ancestry.com/search/collections/9105/records/3693614"
+      ],
+      "conflicts_or_caveats": [
+        "Likely a different Enrico Mariotti, because Maria Della Costanza died in 1959 as Marie Mariotti.",
+        "Not treated as a confirmed fact in Enrico's biography."
+      ],
+      "decisive_next_test": "If the certificate is ever opened, confirm the groom's age and parents. Until then the hint stays ruled out as a different man.",
+      "negative_search_log": [
+        {
+          "date": "2026-12-22",
+          "source_checked": "NYC Extracted Marriage Index, Enrico Mariotti and Ada Bellochio, 1930",
+          "outcome": "Kept unconfirmed and treated as likely a different person."
+        }
+      ],
+      "needs_family_input": false,
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "note": "Hint checked and logged as likely ruled out."
+        }
+      ]
     }
   ],
   "openQuestions": "# Open questions\n\nLiving people are named only. No living birth dates, ages, addresses, or contact details belong on this page.\n\n## For Nana\n\n1. Records say Paul Borgese was born on December 15, 1895. On December 22, 2026, Nana said the family celebrated December 18. Both dates stay. Is there a record that explains the family day?\n   - people: [paul-borgese-1895, gloria-borgese]\n   - sources: [src-bwn-holiday-nana, src-1942-draft-paul-borgese, src-nana-interview-2026-12-22]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n2. Nana's December 22, 2026 list of Giovanni Saracco's siblings is a family story: an unnamed older sister, perhaps Margaret, Peter, Pasqualina, Giovanni, and Dina. Can a record confirm the oldest sister's given name?\n   - people: [giovanni-saracco-1903, saracco-sister-oldest, pasqualina-saracco, dina-saracco]\n   - sources: [src-nana-interview-2026-12-22]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n3. Tersilla's 1938 declaration still uses Mariotti. Can a record confirm a married surname? What was the oldest Saracco sister's given name?\n   - people: [tersilla-mariotti, saracco-sister-oldest]\n   - sources: [src-nana-call-2026-12-05, src-1938-tersilla-naturalization]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n4. Angelo Saracco died during the family stay in Castelnuovo Belbo. Do you remember the year, or even the season?\n   - people: [angelo-saracco, gloria-borgese]\n   - sources: [src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n5. Who is Lucci in the family?\n   - people: [lucci]\n   - sources: [src-nana-call-2026-12-05, src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n## For Joan\n\n1. Is Anna Borgese of Misilmeri herself a first cousin of Thomas Borgese, or the daughter of a first cousin? Who were her parents?\n   - people: [anna-borgese-misilmeri, joan-ripple, thomas-borgese-1929]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n2. How are the Tubiolo and Ocello names on that Facebook lead related to Anna, and is the Rosalia Ocello there the same Rosalia whose godparents were Thomas and Gloria?\n   - people: [anna-borgese-misilmeri, rosalia-ocello, joan-ripple]\n   - sources: [src-joan-facebook-cousin-lead, src-nana-chat-2026-12-05]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n## For Dad\n\n1. May record-proven ancestors, such as Angelo Saracco and Palmerina Soave, be added to the Ancestry tree?\n   - people: [andrew-borgese, angelo-saracco, palmerina-soave]\n   - sources: [src-1903-giovanni-saracco-birth, src-dad-ancestry-tree]\n   - who_can_answer: [Dad]\n   - confidence: confirmed\n\n2. Which DNA matches, if any, should the family contact? The bot does not send those messages.\n   - people: [andrew-borgese, palmerina-soave, pasqualina-saracco]\n   - sources: [src-dna-match-leads]\n   - who_can_answer: [Dad]\n   - confidence: likely\n\n## For Paul\n\n1. Do you know how Anna Borgese of Misilmeri is related, or who the couple are in the cover photograph on that profile?\n   - people: [paul-borgese, anna-borgese-misilmeri]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Paul]\n   - confidence: family-story\n\n## For Records\n\n1. Josephine Farinella's birth: the 1938 petition says January 18, 1904; the 1927 marriage index gives age 33, about 1894. Which record image settles the day?\n   - people: [josephine-farinella-1904]\n   - sources: [src-1938-paul-borgese-naturalization, src-1927-paul-josephine-marriage]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n2. Thomas Borgese's birth day: January 11 or January 21, 1929?\n   - people: [thomas-borgese-1929]\n   - sources: [src-numident-thomas-borgese, src-1938-paul-borgese-naturalization]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n3. Enrico Mariotti's birth day: March 21 or May 21, 1878? And can the 1939 death image be opened?\n   - people: [enrico-mariotti-1878]\n   - sources: [src-1921-enrico-declaration, src-dad-ancestry-tree]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n4. Palmerina Soave's father is not on Giovanni's 1903 birth act. The marriage act of Angelo Saracco and Palmerina Soave should name both sets of parents.\n   - people: [palmerina-soave, angelo-saracco, giovanni-saracco-1903]\n   - sources: [src-1903-giovanni-saracco-birth]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n5. Elisa Mariotti's birth act: Pesaro city registers are not online. Cattolica 1906 and 1907 indexes have no Mariotti.\n   - people: [elisa-mariotti-1907]\n   - sources: [src-cattolica-birth-indexes-1906-1907, src-1942-elisa-naturalization]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n6. Can any Castelnuovo Belbo Soave stone be tied to Palmerina by a civil record? None is confirmed from the photographs alone.\n   - people: [palmerina-soave]\n   - sources: [src-gio-castelnuovo-graves]\n   - who_can_answer: [Records]\n   - confidence: likely",
