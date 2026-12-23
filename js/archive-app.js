@@ -6,6 +6,7 @@ const state = {
   view: "tree",
   rootId: "dante-borgese",
   fan: { x: 0, y: 0, k: 1 },
+  treeMode: "tree",
   artifactsMode: "gallery",
   timelineMode: "stories",
   filters: { branch: "all", person: "all", kind: "all" },
@@ -88,6 +89,26 @@ function statusPill(status) {
   return `<span class="pill lead-${status || "open"}">${label}</span>`;
 }
 
+function piecePill(status) {
+  const key = status || "needed";
+  return `<span class="pill piece-${key}">${key}</span>`;
+}
+
+function renderPuzzlePieces(lead) {
+  const pieces = lead.puzzle_pieces || [];
+  if (!pieces.length) return "";
+  return `
+    <h4>Puzzle Pieces to Confirm</h4>
+    <ol class="puzzle-list">
+      ${pieces.map((piece) => `
+        <li>
+          <div class="puzzle-head">${piecePill(piece.status)} <strong>${piece.what_to_look_for}</strong></div>
+          <p class="quiet">${piece.where_to_look}</p>
+          <p>${piece.what_it_proves}</p>
+        </li>`).join("")}
+    </ol>`;
+}
+
 function renderLeadCard(lead, { compact = false } = {}) {
   const people = (lead.person_ids || []).map((id) => peopleById()[id]).filter(Boolean);
   return `
@@ -96,12 +117,11 @@ function renderLeadCard(lead, { compact = false } = {}) {
       <h3>${lead.title}</h3>
       <p class="quiet">Research lead, not a confirmed tree fact.</p>
       ${people.length ? `<div class="person-pills">${people.map((person) => `<button type="button" data-person="${person.id}">${shortName(person)}</button>`).join("")}</div>` : ""}
-      ${compact ? `<p>${lead.decisive_next_test}</p>` : `
+      ${renderPuzzlePieces(lead)}
+      ${compact ? "" : `
         ${lead.supporting_evidence?.length ? `<h4>Supporting evidence</h4><ul>${lead.supporting_evidence.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}
         ${lead.conflicts_or_caveats?.length ? `<h4>Conflicts or caveats</h4><ul>${lead.conflicts_or_caveats.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}
         ${lead.dna_matches?.length ? `<h4>DNA matches</h4><ul>${lead.dna_matches.map((match) => `<li>${match.name_or_handle}${match.cm ? ` · ${match.cm} cM` : ""}${match.relationship_estimate ? ` · ${match.relationship_estimate}` : ""}${match.notes ? ` — ${match.notes}` : ""}</li>`).join("")}</ul>` : ""}
-        <h4>Decisive next test</h4>
-        <p>${lead.decisive_next_test}</p>
         ${lead.negative_search_log?.length ? `<h4>Negative search log</h4><ul>${lead.negative_search_log.map((item) => `<li>${item.date}: ${item.source_checked} — ${item.outcome}</li>`).join("")}</ul>` : ""}
         ${lead.needs_family_input && lead.family_question ? `<p class="family-question"><strong>Family question.</strong> ${lead.family_question}</p>` : ""}
         ${lead.updates?.length ? `<h4>Updates</h4><ul>${lead.updates.map((item) => `<li>${item.date}: ${item.note}</li>`).join("")}</ul>` : ""}
@@ -138,7 +158,10 @@ function setView(view) {
 
 function render() {
   const stage = $("#stage");
-  if (state.view === "tree") renderTree(stage);
+  if (state.view === "tree") {
+    if (state.treeMode === "fan") renderFan(stage);
+    else renderTree(stage);
+  }
   if (state.view === "artifacts") renderArtifacts(stage);
   if (state.view === "timeline") renderTimeline(stage);
   if (state.view === "places") renderPlaces(stage);
@@ -150,6 +173,8 @@ function renderContext() {
   const bar = $("#context-bar");
   if (state.view === "tree") {
     bar.innerHTML = `
+      <button type="button" data-act="mode-tree" aria-pressed="${state.treeMode === "tree"}">Tree</button>
+      <button type="button" data-act="mode-fan" aria-pressed="${state.treeMode === "fan"}">Fan</button>
       <button type="button" data-act="zoom-in">+</button>
       <button type="button" data-act="zoom-out">−</button>
       <button type="button" data-act="zoom-reset">Reset</button>`;
@@ -185,7 +210,118 @@ function ancestorsOf(rootId, depth = 4) {
   return rings;
 }
 
+function bindPanZoom(wrap, pan) {
+  let dragging = false;
+  let moved = false;
+  let last = null;
+  wrap.addEventListener("pointerdown", (ev) => {
+    dragging = true;
+    moved = false;
+    last = { x: ev.clientX, y: ev.clientY };
+  });
+  wrap.addEventListener("pointermove", (ev) => {
+    if (!dragging) return;
+    const dx = ev.clientX - last.x;
+    const dy = ev.clientY - last.y;
+    if (Math.hypot(dx, dy) > 3) moved = true;
+    if (!moved) return;
+    state.fan.x += dx;
+    state.fan.y += dy;
+    last = { x: ev.clientX, y: ev.clientY };
+    pan.style.transform = `translate(${state.fan.x}px, ${state.fan.y}px) scale(${state.fan.k})`;
+  });
+  wrap.addEventListener("pointerup", () => { dragging = false; });
+  wrap.addEventListener("wheel", (ev) => {
+    ev.preventDefault();
+    state.fan.k = Math.min(2.8, Math.max(0.45, state.fan.k + (ev.deltaY < 0 ? 0.08 : -0.08)));
+    pan.style.transform = `translate(${state.fan.x}px, ${state.fan.y}px) scale(${state.fan.k})`;
+  }, { passive: false });
+  wrap.querySelectorAll("[data-person]").forEach((node) => {
+    node.addEventListener("click", (ev) => {
+      if (moved) {
+        ev.preventDefault();
+        return;
+      }
+      openPerson(node.dataset.person);
+    });
+    node.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        openPerson(node.dataset.person);
+      }
+    });
+  });
+  return () => moved;
+}
+
+function generationMap() {
+  const byId = peopleById();
+  const gen = {};
+  function depth(id, seen = new Set()) {
+    if (gen[id] != null) return gen[id];
+    if (seen.has(id)) return 0;
+    seen.add(id);
+    const parents = (byId[id]?.parents || []).filter((pid) => byId[pid]);
+    gen[id] = parents.length ? Math.max(...parents.map((pid) => depth(pid, seen))) + 1 : 0;
+    return gen[id];
+  }
+  Object.keys(byId).forEach((id) => depth(id));
+  return gen;
+}
+
+function treeNode(person) {
+  const years = person.living ? "" : yearsLabel(person);
+  return `<button type="button" class="tree-node ${person.branch || ""}" data-person="${person.id}" tabindex="0">
+    <strong>${person.name.replace(/\s*\([^)]*\)\s*$/, "")}</strong>
+    ${years ? `<span>${years}</span>` : ""}
+  </button>`;
+}
+
 function renderTree(stage) {
+  const byId = peopleById();
+  const gen = generationMap();
+  const maxGen = Math.max(...Object.values(gen), 0);
+  const rows = [];
+  for (let g = 0; g <= maxGen; g += 1) {
+    const people = state.archive.people.filter((person) => gen[person.id] === g);
+    const groups = [];
+    const used = new Set();
+    people.forEach((person) => {
+      if (used.has(person.id)) return;
+      const parentKey = (person.parents || []).slice().sort().join("|") || `solo-${person.id}`;
+      const siblings = people.filter((other) => ((other.parents || []).slice().sort().join("|") || `solo-${other.id}`) === parentKey);
+      const order = (byId[person.parents?.[0]]?.children || []);
+      siblings.sort((a, b) => {
+        const ai = order.indexOf(a.id);
+        const bi = order.indexOf(b.id);
+        return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+      });
+      siblings.forEach((sib) => used.add(sib.id));
+      const parents = (person.parents || []).map((pid) => byId[pid]).filter(Boolean);
+      groups.push({ parents, siblings });
+    });
+    rows.push(`
+      <section class="gen-row">
+        <p class="gen-label">Generation ${g + 1}</p>
+        <div class="gen-groups">
+          ${groups.map((group) => `
+            <div class="family-group">
+              ${group.parents.length ? `<p class="quiet">${group.parents.map((parent) => parent.name.replace(/\s*\([^)]*\)\s*$/, "")).join(" + ")}</p>` : `<p class="quiet">No parents named yet</p>`}
+              <div class="sib-row">${group.siblings.map(treeNode).join("")}</div>
+            </div>`).join("")}
+        </div>
+      </section>`);
+  }
+  stage.innerHTML = `
+    <section class="view fan-wrap" id="tree-wrap">
+      <div class="tree-pan" id="tree-pan" style="transform:translate(${state.fan.x}px, ${state.fan.y}px) scale(${state.fan.k})">
+        ${rows.join("")}
+      </div>
+    </section>`;
+  bindPanZoom($("#tree-wrap"), $("#tree-pan"));
+}
+
+function renderFan(stage) {
   const byId = peopleById();
   const rings = ancestorsOf(state.rootId, 4);
   const size = 1100;
@@ -234,6 +370,7 @@ function renderTree(stage) {
   let dragging = false;
   let moved = false;
   let last = null;
+  const apply = () => pan.setAttribute("transform", `translate(${state.fan.x} ${state.fan.y}) scale(${state.fan.k})`);
   wrap.addEventListener("pointerdown", (ev) => {
     dragging = true;
     moved = false;
@@ -248,13 +385,13 @@ function renderTree(stage) {
     state.fan.x += dx;
     state.fan.y += dy;
     last = { x: ev.clientX, y: ev.clientY };
-    pan.setAttribute("transform", `translate(${state.fan.x} ${state.fan.y}) scale(${state.fan.k})`);
+    apply();
   });
   wrap.addEventListener("pointerup", () => { dragging = false; });
   wrap.addEventListener("wheel", (ev) => {
     ev.preventDefault();
     state.fan.k = Math.min(2.8, Math.max(0.55, state.fan.k + (ev.deltaY < 0 ? 0.08 : -0.08)));
-    pan.setAttribute("transform", `translate(${state.fan.x} ${state.fan.y}) scale(${state.fan.k})`);
+    apply();
   }, { passive: false });
   wrap.querySelectorAll("[data-person]").forEach((node) => {
     node.addEventListener("click", (ev) => {
@@ -599,7 +736,8 @@ function runSearch(query) {
     if (`${item.caption} ${item.kind}`.toLowerCase().includes(q)) hits.push({ type: "Artifact", title: item.caption, action: () => { setView("artifacts"); openViewer(item.id); } });
   });
   leads().forEach((lead) => {
-    const blob = `${lead.title} ${lead.status} ${lead.confidence} ${(lead.places || []).join(" ")} ${(lead.supporting_evidence || []).join(" ")} ${lead.decisive_next_test}`.toLowerCase();
+    const pieceText = (lead.puzzle_pieces || []).map((piece) => `${piece.what_to_look_for} ${piece.where_to_look} ${piece.what_it_proves}`).join(" ");
+    const blob = `${lead.title} ${lead.status} ${lead.confidence} ${(lead.places || []).join(" ")} ${(lead.supporting_evidence || []).join(" ")} ${pieceText}`.toLowerCase();
     if (blob.includes(q)) {
       hits.push({
         type: "Research lead",
@@ -627,8 +765,12 @@ function bindChrome() {
   $("#context-bar").addEventListener("click", (ev) => {
     const act = ev.target.dataset.act;
     if (!act) return;
+    if (act === "mode-tree" || act === "mode-fan") {
+      state.treeMode = act === "mode-fan" ? "fan" : "tree";
+      state.fan = { x: 0, y: 0, k: 1 };
+    }
     if (act === "zoom-in") state.fan.k = Math.min(2.8, state.fan.k + 0.15);
-    if (act === "zoom-out") state.fan.k = Math.max(0.55, state.fan.k - 0.15);
+    if (act === "zoom-out") state.fan.k = Math.max(0.45, state.fan.k - 0.15);
     if (act === "zoom-reset") state.fan = { x: 0, y: 0, k: 1 };
     if (act === "gallery" || act === "index") state.artifactsMode = act;
     if (act === "stories" || act === "all") state.timelineMode = act;

@@ -71,7 +71,7 @@ Each question is tagged with `people`, `sources`, and `who_can_answer` (`Dad`, `
 
 ## Research leads: `data/leads.json`
 
-Research leads stay separate from confirmed tree facts. Each lead has `id`, `title`, `status` (`open`, `testing`, `confirmed`, `ruled_out`), `confidence` (`high`, `medium`, `low`), `person_ids`, `places`, optional `dna_matches`, `supporting_evidence`, `conflicts_or_caveats`, `decisive_next_test`, `negative_search_log`, `needs_family_input`, optional `family_question`, and date-stamped `updates`.
+Research leads stay separate from confirmed tree facts. Each lead has `id`, `title`, `status` (`open`, `testing`, `confirmed`, `ruled_out`), `confidence` (`high`, `medium`, `low`), `person_ids`, `places`, optional `dna_matches`, `supporting_evidence`, `conflicts_or_caveats`, `puzzle_pieces`, `negative_search_log`, `needs_family_input`, optional `family_question`, and date-stamped `updates`. Each puzzle piece has `what_to_look_for`, `where_to_look`, `what_it_proves`, and `status` (`needed`, `found`, `unavailable`).
 
 Do not copy a lead into a confirmed biography. Living people stay names only: no living birth dates, addresses, phone numbers, or emails.
 

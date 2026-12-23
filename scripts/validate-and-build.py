@@ -416,7 +416,7 @@ def main() -> int:
                 "places",
                 "supporting_evidence",
                 "conflicts_or_caveats",
-                "decisive_next_test",
+                "puzzle_pieces",
                 "negative_search_log",
                 "needs_family_input",
                 "updates",
@@ -429,6 +429,17 @@ def main() -> int:
                 errors.append(f"lead {lid} has invalid confidence {lead.get('confidence')!r}")
             if not isinstance(lead.get("needs_family_input"), bool):
                 errors.append(f"lead {lid} needs_family_input must be boolean")
+            pieces = lead.get("puzzle_pieces")
+            if not isinstance(pieces, list) or not pieces:
+                errors.append(f"lead {lid} needs a non-empty puzzle_pieces list")
+            else:
+                allowed_piece = {"needed", "found", "unavailable"}
+                for index, piece in enumerate(pieces):
+                    for field in ("what_to_look_for", "where_to_look", "what_it_proves", "status"):
+                        if not piece.get(field):
+                            errors.append(f"lead {lid} puzzle piece {index} missing {field}")
+                    if piece.get("status") not in allowed_piece:
+                        errors.append(f"lead {lid} puzzle piece {index} has invalid status {piece.get('status')!r}")
             for pid in lead.get("person_ids") or []:
                 if pid not in people:
                     errors.append(f"lead {lid} cites missing person {pid}")

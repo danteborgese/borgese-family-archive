@@ -7345,7 +7345,6 @@
         "There is a 21-year age gap between Maria Mariotti (about 1857) and Enrico Mariotti (about 1878).",
         "The 1923 Giulio Cesare passenger manifest attached in that tree is for a Maria Tontini born about 1878, which is the wrong age for this candidate."
       ],
-      "decisive_next_test": "Pull Giuseppe Tontini's 4 July 1890 birth act in Fano, or Maria Mariotti's 14 March 1857 birth act or marriage act in Pesaro, on Antenati. Those acts should also show parents' names and the exact village or street.",
       "negative_search_log": [
         {
           "date": "2026-12-22",
@@ -7364,6 +7363,32 @@
         {
           "date": "2026-12-22",
           "note": "Lead opened from the Lisa Kessler DNA match, the Ballerini-Carboni tree, and Nana's sister story."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "Giuseppe (Joseph) Tontini's birth act, 4 July 1890",
+          "where_to_look": "Antenati civil records for Fano, Marche",
+          "what_it_proves": "Whether Maria Mariotti and Stefano Tontini are named as his parents, and the village or street of the family.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Maria Mariotti's birth act, about 14 March 1857, or her marriage act to Stefano Tontini",
+          "where_to_look": "Antenati civil records for Pesaro",
+          "what_it_proves": "Her parents' exact names, and whether those parents match Fortunato Mariotti and Filomena.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Enrico Mariotti's birth act, about 1878",
+          "where_to_look": "Antenati civil records for Pesaro",
+          "what_it_proves": "Whether Enrico shares the same parents as Maria Mariotti, and whether the tree name Eugenio 1879 was a misreading of Enrico.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "1923 Giulio Cesare passenger manifest for Maria Tontini, age 45",
+          "where_to_look": "Ancestry / Ellis Island passenger lists",
+          "what_it_proves": "This manifest is the wrong age for Maria Mariotti born 1857, so it does not support the lead.",
+          "status": "found"
         }
       ]
     },
@@ -7402,7 +7427,6 @@
         "The source tree is private, and no attached primary records are visible on Ancestry.",
         "Fortunato's ThruLines detail page returned 404."
       ],
-      "decisive_next_test": "Wait for jdallerot to reply or share sources, or pull Enrico Mariotti's about-1878 birth act in Pesaro on Antenati.",
       "negative_search_log": [
         {
           "date": "2026-12-22",
@@ -7415,6 +7439,32 @@
         {
           "date": "2026-12-22",
           "note": "Lead logged from ThruLines. Parent names remain unproved by an opened birth act."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "Enrico Mariotti's birth act, about 1878",
+          "where_to_look": "Antenati civil records for Pesaro",
+          "what_it_proves": "The act should name Enrico's father and mother, testing Fortunato Mariotti and Filomena.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "New York City death-index image that names Enrico's parents",
+          "where_to_look": "Ancestry New York City death index, Enrico Mariotti, 1939",
+          "what_it_proves": "Whether the opened image actually names Fortunato and Filomena, rather than only a tree citation.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Sources attached to Fortunato and Filomena on jdallerot's tree 9015872",
+          "where_to_look": "Reply or shared records from jdallerot",
+          "what_it_proves": "Whether the private ThruLines suggestion rests on a primary record.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Fortunato Mariotti Ancestry ThruLines detail page",
+          "where_to_look": "AncestryDNA ThruLines",
+          "what_it_proves": "The detail page returned 404, so that page cannot currently be used.",
+          "status": "unavailable"
         }
       ]
     },
@@ -7444,7 +7494,6 @@
         "All 4 DNA matches under Maria Della Costanza are already descendants of Paul Borgese and Tersilla Mariotti, so they do not independently prove this branch.",
         "The surname Costanzo on Lucia Ceri's mother conflicts with Nana's 22 December 2026 account that Ceri was Lucia's maiden name and Della Costanza was her married name. This may be a mother or mother-in-law mix-up in the cousin's tree."
       ],
-      "decisive_next_test": "Hear back from jdallerot on the source, or find Lucia Ceri's marriage or birth record in Italy.",
       "negative_search_log": [],
       "needs_family_input": true,
       "family_question": "Did Nana ever hear a given name or maiden name for Lucia Ceri's mother?",
@@ -7452,6 +7501,26 @@
         {
           "date": "2026-12-22",
           "note": "Lead logged as low confidence because the ThruLines suggestion conflicts with Nana's naming account."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "Lucia Ceri's birth act",
+          "where_to_look": "Antenati civil records for Pesaro or Cattolica",
+          "what_it_proves": "The act should name Lucia's mother and test whether that mother was Annuziata Scalesse Costanzo.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Lucia Ceri's marriage act to the man surnamed Della Costanza",
+          "where_to_look": "Antenati civil records in the Marche",
+          "what_it_proves": "Whether Ceri is Lucia's maiden name and Della Costanza is her married name, as Nana said.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "The unviewable source on jdallerot's tree 9015872 for Annuziata Scalesse Costanzo",
+          "where_to_look": "Reply or shared source from jdallerot",
+          "what_it_proves": "Whether the ThruLines mother suggestion comes from a record or from a cousin-tree mix-up.",
+          "status": "needed"
         }
       ]
     },
@@ -7474,7 +7543,6 @@
         "Index only. No parents are listed, so the certificate is needed to confirm this is Elisa's brother Guido.",
         "A 1940 census hint photo inspected earlier was an unrelated household and was excluded."
       ],
-      "decisive_next_test": "Open the 1937 marriage certificate 1392 and check whether the groom's parents match Enrico Mariotti and Maria Della Costanza.",
       "negative_search_log": [
         {
           "date": "2026-12-22",
@@ -7487,6 +7555,26 @@
         {
           "date": "2026-12-22",
           "note": "Unverified Ancestry hint logged separately from Guido's confirmed biography."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "New York marriage certificate 1392, Guido Mariotti and Delia Tamburini, 21 January 1937",
+          "where_to_look": "New York State or NYC marriage records",
+          "what_it_proves": "Whether the groom is Elisa's brother Guido, by the parents named on the certificate.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Parents named on that 1937 marriage certificate",
+          "where_to_look": "The same certificate 1392",
+          "what_it_proves": "A match to Enrico Mariotti and Maria Della Costanza would confirm the marriage; different parents would rule it out.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Find a Grave or cemetery record linking Delia Tamburini to Delia Mariotti, buried with Guido",
+          "where_to_look": "Saint Charles Cemetery records and Find a Grave memorial 177758544",
+          "what_it_proves": "Whether the Delia buried with Guido is the same woman as Delia Tamburini.",
+          "status": "needed"
         }
       ]
     },
@@ -7509,13 +7597,32 @@
         "Dates differ from Giovanni Saracco (1903-1969), who was born about 1903 and married in 1925.",
         "Treat as an unverified lead only."
       ],
-      "decisive_next_test": "Compare the 1930 Bronx household image with Giovanni Saracco's known 1930 residence and household, and rule the hint in or out.",
       "negative_search_log": [],
       "needs_family_input": false,
       "updates": [
         {
           "date": "2026-12-22",
           "note": "Unverified census hint logged separately from Giovanni Saracco's confirmed biography."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "1930 census image for Giovanni Sarracco, boarder at 809 Courtlandt Ave, Bronx",
+          "where_to_look": "Ancestry 1930 U.S. census, collection 6224, record 30534468",
+          "what_it_proves": "The opened image can confirm age, arrival year, marital status, and occupation.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Giovanni Saracco's known 1930 residence and household",
+          "where_to_look": "Family records and later Queens census entries for John and Elisa Saracco",
+          "what_it_proves": "If Giovanni was already living with Elisa in 1930, the Bronx boarder is a different man.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Arrival year and marriage age on the Bronx hint",
+          "where_to_look": "The same 1930 census line, compared with Giovanni's 1925 marriage and known arrivals",
+          "what_it_proves": "The hint says arrived 1922 and married at 24; Giovanni was born 1903 and married in 1925, so a mismatch would rule the hint out.",
+          "status": "needed"
         }
       ]
     },
@@ -7538,7 +7645,6 @@
         "Likely a different Enrico Mariotti, because Maria Della Costanza died in 1959 as Marie Mariotti.",
         "Not treated as a confirmed fact in Enrico's biography."
       ],
-      "decisive_next_test": "If the certificate is ever opened, confirm the groom's age and parents. Until then the hint stays ruled out as a different man.",
       "negative_search_log": [
         {
           "date": "2026-12-22",
@@ -7551,6 +7657,26 @@
         {
           "date": "2026-12-22",
           "note": "Hint checked and logged as likely ruled out."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "1930 census household of Enrico Mariotti and Maria in Manhattan",
+          "where_to_look": "Harvested 1930 U.S. census scan already in the archive",
+          "what_it_proves": "Enrico was living with Maria in 1930, which makes a September 1930 marriage to Ada Bellochio unlikely for this man.",
+          "status": "found"
+        },
+        {
+          "what_to_look_for": "NYC marriage certificate 22268, Enrico Mariotti and Ada Bellochio, 25 September 1930",
+          "where_to_look": "New York City marriage records",
+          "what_it_proves": "The groom's age and parents would confirm whether this is a different Enrico Mariotti.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Maria Della Costanza's later records as Marie Mariotti",
+          "where_to_look": "1959 NYC death index, certificate 4399, already in the archive",
+          "what_it_proves": "Maria died in 1959 as Marie Mariotti, so Enrico was not a widower free to remarry in 1930.",
+          "status": "found"
         }
       ]
     }
