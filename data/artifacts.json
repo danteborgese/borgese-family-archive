@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "img-elisa-1922-verdi",
+    "file": "assets/records/ancestry/elisa-mariotti-1922-verdi-manifest.jpg",
+    "people": [
+      "elisa-mariotti-1907",
+      "maria-della-costanza"
+    ],
+    "sources": [
+      "src-1922-verdi-mariotti"
+    ],
+    "date": "1922",
+    "caption": "Elisa Mariotti Giuseppe Verdi passenger manifest, 1922.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-marriage-1925-p1",
+    "file": "assets/records/ancestry/elisa-mariotti-giovanni-saracco-1925-marriage-license-p1.jpg",
+    "people": [
+      "elisa-mariotti-1907",
+      "giovanni-saracco-1903"
+    ],
+    "sources": [
+      "src-1925-saracco-mariotti-marriage-license"
+    ],
+    "date": "1925",
+    "caption": "1925 marriage license, Elisa Mariotti and Giovanni Saracco, page 1.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-marriage-1925-p2",
+    "file": "assets/records/ancestry/giovanni-saracco-elisa-mariotti-1925-marriage-license-p2.jpg",
+    "people": [
+      "elisa-mariotti-1907",
+      "giovanni-saracco-1903"
+    ],
+    "sources": [
+      "src-1925-saracco-mariotti-marriage-license"
+    ],
+    "date": "1925",
+    "caption": "1925 marriage license, Elisa Mariotti and Giovanni Saracco, page 2.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-elisa-1934-savoia",
+    "file": "assets/records/ancestry/elisa-saracco-1934-conte-di-savoia-manifest.jpg",
+    "people": [
+      "elisa-mariotti-1907"
+    ],
+    "sources": [
+      "src-1934-elisa-return-trips"
+    ],
+    "date": "1934",
+    "caption": "Elisa Saracco Conte di Savoia manifest, 1934.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-elisa-1944-nat-index",
+    "file": "assets/records/ancestry/elisa-saracco-1944-naturalization-index.jpg",
+    "people": [
+      "elisa-mariotti-1907"
+    ],
+    "sources": [
+      "src-1942-elisa-naturalization"
+    ],
+    "date": "1944",
+    "caption": "Elisa Saracco naturalization index.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1910-florida",
+    "file": "assets/records/ancestry/enrico-mariotti-1910-florida-manifest.jpg",
+    "people": [
+      "enrico-mariotti-1878"
+    ],
+    "sources": [
+      "src-harvest-ancestry-scans-2026-12-22"
+    ],
+    "date": "1910",
+    "caption": "Enrico Mariotti Florida manifest, 1910.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1915-canada",
+    "file": "assets/records/ancestry/enrico-mariotti-1915-canada-border-crossing.jpg",
+    "people": [
+      "enrico-mariotti-1878"
+    ],
+    "sources": [
+      "src-1915-enrico-canada-border"
+    ],
+    "date": "1915",
+    "caption": "Enrico Mariotti Canada border crossing, 1915.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1918-draft",
+    "file": "assets/records/ancestry/enrico-mariotti-1918-wwi-draft.jpg",
+    "people": [
+      "enrico-mariotti-1878"
+    ],
+    "sources": [
+      "src-harvest-ancestry-scans-2026-12-22"
+    ],
+    "date": "1918",
+    "caption": "Enrico Mariotti World War I draft card.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1925-census",
+    "file": "assets/records/ancestry/enrico-mariotti-1925-ny-state-census.jpg",
+    "people": [
+      "enrico-mariotti-1878",
+      "maria-della-costanza"
+    ],
+    "sources": [
+      "src-1925-census-enrico-mariotti"
+    ],
+    "date": "1925",
+    "caption": "1925 New York State census, Enrico Mariotti household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1929-declaration",
+    "file": "assets/records/ancestry/enrico-mariotti-1929-naturalization-declaration.jpg",
+    "people": [
+      "enrico-mariotti-1878"
+    ],
+    "sources": [
+      "src-harvest-ancestry-scans-2026-12-22"
+    ],
+    "date": "1929",
+    "caption": "Enrico Mariotti naturalization declaration, 1929.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-enrico-1930-census",
+    "file": "assets/records/ancestry/enrico-mariotti-1930-census-manhattan.jpg",
+    "people": [
+      "enrico-mariotti-1878",
+      "maria-della-costanza",
+      "guido-mariotti-1904",
+      "elisa-mariotti-1907",
+      "tersilla-mariotti",
+      "raphael-mariotti-1911"
+    ],
+    "sources": [
+      "src-1930-census-enrico-mariotti-image"
+    ],
+    "date": "1930",
+    "caption": "1930 U.S. census, Manhattan, Enrico Mariotti household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-alerot-nat-p2",
+    "file": "assets/records/ancestry/giovanni-alerot-naturalization-p2.jpg",
+    "people": [
+      "giovanni-alerot"
+    ],
+    "sources": [
+      "src-giovanni-alerot-naturalization"
+    ],
+    "date": "1930s",
+    "caption": "Giovanni Alerot naturalization papers, page 2.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-giovanni-borgese-1905",
+    "file": "assets/records/ancestry/giovanni-borgese-1905-ellis-island-manifest-misilmeri.jpg",
+    "people": [
+      "giovanni-borgese-1886"
+    ],
+    "sources": [
+      "src-1905-giovanni-borgese-manifest"
+    ],
+    "date": "1905",
+    "caption": "Giovanni Borgese Ellis Island manifest, 1905, residence Misilmeri.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-giovanni-borgese-1912",
+    "file": "assets/records/ancestry/giovanni-borgese-1912-ellis-island-manifest.jpg",
+    "people": [
+      "giovanni-borgese-1886"
+    ],
+    "sources": [
+      "src-1912-giovanni-borgese-manifest"
+    ],
+    "date": "1912",
+    "caption": "Giovanni Borgese Ellis Island manifest, 1912.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-saracco-1921-pesaro",
+    "file": "assets/records/ancestry/giovanni-saracco-1921-pesaro-manifest.jpg",
+    "people": [
+      "giovanni-saracco-1903"
+    ],
+    "sources": [
+      "src-harvest-ancestry-scans-2026-12-22"
+    ],
+    "date": "1921",
+    "caption": "Giovanni Saracco passenger manifest, 1921.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-saracco-1927-ellis",
+    "file": "assets/records/ancestry/giovanni-saracco-1927-ellis-island-manifest.jpg",
+    "people": [
+      "giovanni-saracco-1903"
+    ],
+    "sources": [
+      "src-1927-giovanni-saracco-manifest"
+    ],
+    "date": "1927",
+    "caption": "Giovanni Saracco Ellis Island manifest, 1927.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-saracco-wwii-draft",
+    "file": "assets/records/ancestry/giovanni-saracco-wwii-draft-card.jpg",
+    "people": [
+      "giovanni-saracco-1903",
+      "elisa-mariotti-1907"
+    ],
+    "sources": [
+      "src-wwii-draft-john-saracco"
+    ],
+    "date": "1942",
+    "caption": "World War II draft card for John Saracco, born June 4, 1903.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-farinella-1910-census",
+    "file": "assets/records/ancestry/josephine-farinella-1910-census-manhattan.jpg",
+    "people": [
+      "francesco-farinella",
+      "rosa-leone",
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-farinella-censuses-1910-1920"
+    ],
+    "date": "1910",
+    "caption": "1910 census, Manhattan, Frank Farinella household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-farinella-1915-census",
+    "file": "assets/records/ancestry/josephine-farinella-1915-ny-state-census.jpg",
+    "people": [
+      "francesco-farinella",
+      "rosa-leone",
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-farinella-censuses-1910-1920"
+    ],
+    "date": "1915",
+    "caption": "1915 New York State census, Frank Farinella household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-farinella-1920-census",
+    "file": "assets/records/ancestry/josephine-farinella-1920-census-manhattan.jpg",
+    "people": [
+      "francesco-farinella",
+      "rosa-leone",
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-farinella-censuses-1910-1920"
+    ],
+    "date": "1920",
+    "caption": "1920 census, Manhattan, Frank Farinella household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-josephine-1993-death",
+    "file": "assets/records/ancestry/josephine-farinella-1993-nj-death-index.jpg",
+    "people": [
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-1993-josephine-nj-death-index"
+    ],
+    "date": "1993",
+    "caption": "1993 New Jersey death index, Josephine Farinella Borgese.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-maria-1959-death",
+    "file": "assets/records/ancestry/maria-della-costanza-1959-nyc-death-index.jpg",
+    "people": [
+      "maria-della-costanza"
+    ],
+    "sources": [
+      "src-1959-maria-mariotti-death-index"
+    ],
+    "date": "1959",
+    "caption": "1959 New York City death index, Marie Mariotti, Queens, certificate 4399.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paolo-1921-manifest",
+    "file": "assets/records/ancestry/paolo-borgese-1921-ellis-island-manifest.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1921-sofia-paolo-borgese"
+    ],
+    "date": "1921",
+    "caption": "Paolo Borgese Ellis Island manifest, 1921.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-paolo-1961-list",
+    "file": "assets/records/ancestry/paolo-borgese-1961-ny-passenger-list.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1961-paolo-passenger-list"
+    ],
+    "date": "1961",
+    "caption": "Paolo Borgese New York passenger list, 1961.",
+    "kind": "manifest",
+    "recordType": "manifest",
+    "harvested": true
+  },
+  {
+    "id": "img-paolo-1979-death",
+    "file": "assets/records/ancestry/paolo-borgese-1979-nj-death-index.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1979-paolo-nj-death-index"
+    ],
+    "date": "1979",
+    "caption": "1979 New Jersey death index, Paul Borgese, died January 9, 1979.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-1942-draft-harvest",
+    "file": "assets/records/ancestry/paul-borgese-1942-wwii-draft-card.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1942-draft-paul-borgese"
+    ],
+    "date": "1942",
+    "caption": "World War II draft card, Paul Borgese, harvested Ancestry scan.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-1950-census",
+    "file": "assets/records/ancestry/paul-borgese-1950-census-queens.jpg",
+    "people": [
+      "paul-borgese-1895",
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-1950-census-borgese"
+    ],
+    "date": "1950",
+    "caption": "1950 census, Queens, Paul Borgese household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-nat-index",
+    "file": "assets/records/ancestry/paul-borgese-naturalization-index-card.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1938-paul-borgese-naturalization"
+    ],
+    "date": "1938",
+    "caption": "Paul Borgese naturalization index card.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-nat-p2",
+    "file": "assets/records/ancestry/paul-borgese-naturalization-p2.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1938-paul-borgese-naturalization"
+    ],
+    "date": "1938",
+    "caption": "Paul Borgese naturalization papers, page 2.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-nat-p1",
+    "file": "assets/records/ancestry/paul-borgese-naturalization-petition-p1.jpg",
+    "people": [
+      "paul-borgese-1895"
+    ],
+    "sources": [
+      "src-1938-paul-borgese-naturalization"
+    ],
+    "date": "1938",
+    "caption": "Paul Borgese naturalization petition, page 1.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-paul-1940-census",
+    "file": "assets/records/ancestry/paul-borgess-1940-census-manhattan.jpg",
+    "people": [
+      "paul-borgese-1895",
+      "josephine-farinella-1904"
+    ],
+    "sources": [
+      "src-1940-census-borgese"
+    ],
+    "date": "1940",
+    "caption": "1940 census, Manhattan, Paul Borgese household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-ralph-1929-nat",
+    "file": "assets/records/ancestry/ralph-mariotti-1929-naturalization.jpg",
+    "people": [
+      "raphael-mariotti-1911"
+    ],
+    "sources": [
+      "src-1929-ralph-mariotti-naturalization"
+    ],
+    "date": "1929",
+    "caption": "Ralph Mariotti naturalization papers, 1929.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-ralph-1962-death",
+    "file": "assets/records/ancestry/ralph-mariotti-1962-nevada-death-certificate.jpg",
+    "people": [
+      "raphael-mariotti-1911",
+      "enrico-mariotti-1878",
+      "maria-della-costanza"
+    ],
+    "sources": [
+      "src-1962-ralph-mariotti-death"
+    ],
+    "date": "1962",
+    "caption": "Nevada death certificate, Ralph Mariotti, November 14, 1962.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-ralph-nat-index",
+    "file": "assets/records/ancestry/ralph-mariotti-naturalization-index.jpg",
+    "people": [
+      "raphael-mariotti-1911"
+    ],
+    "sources": [
+      "src-1929-ralph-mariotti-naturalization"
+    ],
+    "date": "1929",
+    "caption": "Ralph Mariotti naturalization index card.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-rosa-1940-census",
+    "file": "assets/records/ancestry/rosa-leone-1940-census-manhattan.jpg",
+    "people": [
+      "rosa-leone"
+    ],
+    "sources": [
+      "src-1940-census-rosa-leone"
+    ],
+    "date": "1940",
+    "caption": "1940 census, Rosa Leone, Manhattan.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-rosa-nat-index",
+    "file": "assets/records/ancestry/rosa-leone-nyc-naturalization-index.jpg",
+    "people": [
+      "rosa-leone"
+    ],
+    "sources": [
+      "src-rosa-leone-naturalization-index"
+    ],
+    "date": "undated",
+    "caption": "Rosa Leone NYC naturalization petition index.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-saracco-1940-census",
+    "file": "assets/records/ancestry/saracco-family-1940-census-queens.jpg",
+    "people": [
+      "giovanni-saracco-1903",
+      "elisa-mariotti-1907"
+    ],
+    "sources": [
+      "src-1940-census-saracco"
+    ],
+    "date": "1940",
+    "caption": "1940 census, Queens, Saracco household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-saracco-1950-census",
+    "file": "assets/records/ancestry/saracco-family-1950-census-queens.jpg",
+    "people": [
+      "giovanni-saracco-1903",
+      "elisa-mariotti-1907"
+    ],
+    "sources": [
+      "src-1950-census-saracco"
+    ],
+    "date": "1950",
+    "caption": "1950 census, Queens, Saracco household.",
+    "kind": "census",
+    "recordType": "census",
+    "harvested": true
+  },
+  {
+    "id": "img-tersilla-1934-marriage",
+    "file": "assets/records/ancestry/tersilla-mariotti-giovanni-alerot-1934-marriage-license.jpg",
+    "people": [
+      "tersilla-mariotti",
+      "giovanni-alerot"
+    ],
+    "sources": [
+      "src-1934-tersilla-alerot-marriage"
+    ],
+    "date": "1934",
+    "caption": "1934 marriage-license index, Tersilla Mariotti.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-tersilla-nat-p1",
+    "file": "assets/records/ancestry/tersilla-mariotti-naturalization-p1.jpg",
+    "people": [
+      "tersilla-mariotti"
+    ],
+    "sources": [
+      "src-1938-tersilla-naturalization"
+    ],
+    "date": "1938",
+    "caption": "Tessie Mariotti declaration of intention, January 31, 1938, born Pesaro January 5, 1909.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-thomas-1929-draft",
+    "file": "assets/records/ancestry/thomas-borgese-wwii-draft-card.jpg",
+    "people": [
+      "thomas-borgese-1929"
+    ],
+    "sources": [
+      "src-wwii-draft-thomas-borgese-1929"
+    ],
+    "date": "1942",
+    "caption": "World War II draft card for Thomas A. Borgese, born January 21, 1929.",
+    "kind": "civil-record",
+    "recordType": "civil-record",
+    "harvested": true
+  },
+  {
+    "id": "img-news-daily-news-1969",
+    "file": "assets/records/newspapers/Daily_News_1969_07_24_69.jpg",
+    "people": [
+      "giovanni-saracco-1903"
+    ],
+    "sources": [
+      "src-1969-john-saracco-obit"
+    ],
+    "date": "1969-07-24",
+    "caption": "Daily News, July 24, 1969, John Saracco death notice.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-engagement-1972",
+    "file": "assets/records/newspapers/Di_Camillo_Borgese_engagement_Thomas_and_Rosalia_Borgese_son_Peter.jpg",
+    "people": [
+      "thomas-borgese-1915",
+      "peter-anthony-borgese",
+      "rosalia-borgese-hackensack"
+    ],
+    "sources": [
+      "src-1972-dicamillo-borgese-engagement"
+    ],
+    "date": "1972-08-11",
+    "caption": "1972 engagement notice naming Peter Borgese, son of Thomas and Rosalia.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-regents-paul-j",
+    "file": "assets/records/newspapers/Paul_J_Borgese_Queens_Regents_Scholarship_Awards_alternate_John_Adams_HS_Ozone_Park.jpg",
+    "people": [
+      "paul-borgese"
+    ],
+    "sources": [
+      "src-paul-j-regents-clipping"
+    ],
+    "date": "undated",
+    "caption": "Queens Regents Scholarship listing naming Paul J. Borgese as an alternate.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-record-1972-10-12-17",
+    "file": "assets/records/newspapers/The_Record_1972_10_12_17.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-record"
+    ],
+    "date": "1972-10-12",
+    "caption": "The Record, October 12, 1972, page with Thomas Borgese notice.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-record-1972-10-12-40",
+    "file": "assets/records/newspapers/The_Record_1972_10_12_40.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-record"
+    ],
+    "date": "1972-10-12",
+    "caption": "The Record, October 12, 1972, Thomas Borgese obituary page.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-record-1972-10-13-15",
+    "file": "assets/records/newspapers/The_Record_1972_10_13_15.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-record"
+    ],
+    "date": "1972-10-13",
+    "caption": "The Record, October 13, 1972, Thomas Borgese notice.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-record-1972-10-13-24",
+    "file": "assets/records/newspapers/The_Record_1972_10_13_24.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-record"
+    ],
+    "date": "1972-10-13",
+    "caption": "The Record, October 13, 1972, additional Thomas Borgese notice.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-star-ledger-1972",
+    "file": "assets/records/newspapers/Thomas_Borgese_death_notice_Star_Ledger_Oct_12_1972.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-star-ledger"
+    ],
+    "date": "1972-10-12",
+    "caption": "Star-Ledger, October 12, 1972, Thomas Borgese death notice.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-news-record-obit-1972",
+    "file": "assets/records/newspapers/Thomas_Borgese_obituary_The_Record_Oct_12_1972_p40.jpg",
+    "people": [
+      "thomas-borgese-1915"
+    ],
+    "sources": [
+      "src-1972-thomas-borgese-obit-record"
+    ],
+    "date": "1972-10-12",
+    "caption": "The Record, October 12, 1972, Thomas Borgese obituary.",
+    "kind": "newspaper",
+    "recordType": "newspaper",
+    "harvested": true
+  },
+  {
+    "id": "img-act-bottom",
+    "file": "assets/records/birth-act/act-bottom.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Bottom half of the 1903 birth act, with signatures.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-act-extract",
+    "file": "assets/records/birth-act/extract.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Multilingual birth extract for Giovanni Saracco.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-act-full",
+    "file": "assets/records/birth-act/full-act.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Certified photocopy of the full 1903 birth act.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-act-top",
+    "file": "assets/records/birth-act/act-top.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Top half of Giovanni Saracco's 1903 birth act.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-castelnuovo-hall",
+    "file": "assets/photos/places/castelnuovo-belbo-town-hall.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Castelnuovo Belbo town hall, where the 1903 birth was registered.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-cattolica",
+    "file": "assets/photos/places/cattolica-beach.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Cattolica beach. Nana thinks the Cherry family came from Cattolica. No record names Cattolica for Elisa's birth.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-draft",
+    "file": "assets/records/paul-borgese-1942-draft-card.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "World War II draft registration card for Paul Borgese, 1942.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-engagement-dicamillo-borgese-1972",
+    "file": "assets/records/obits/the-record-1972-08-11-dicamillo-borgese-engagement.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "The Record, August 11, 1972, page 15. Engagement notice naming Peter Anthony Borgese as the son of Thomas Borgese and the late Rosalia Borgese. Living people's addresses, schools, and employers are blacked out.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-7225",
+    "file": "assets/photos/graves/img_7225.restored.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Cemetery photo 7225. A Soave Palmina stone, not Palmarina.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-7239",
+    "file": "assets/photos/graves/img_7239.restored.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Cemetery photo 7239, Soave Carlo. Possible Soave-side lead only.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-7253",
+    "file": "assets/photos/graves/img_7253.restored.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Cemetery photo 7253, a later Giovanni Soave, not Nana's father.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-anthony-antonio-farinella",
+    "file": "assets/photos/graves/306500626-anthony-antonio-farinella.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate stone only. Reads FARINELLA / ANTHONY 1910-1951 and ANTONIO 1869-1956. Not yet tied to our Anthony Farinella.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-carlo-mirto",
+    "file": "assets/photos/graves/109317715-carlo-mirto.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate stone only. Reads MIRTO / CARLO 1889-1959 / FRANCES 1885-1971. Not confirmed as our Carlo Mirto.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-farinella-stones-angle",
+    "file": "assets/photos/graves/306500836-farinella-stones-angle.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate cluster only. Angle view of the two Farinella stones at Saint John Cemetery, Middle Village. Still needs verification.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-farinella-stones-wide",
+    "file": "assets/photos/graves/306500836-farinella-stones-wide.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate cluster only. Wide view of the two Farinella stones side by side at Saint John Cemetery, Middle Village. Still needs verification.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-john-saracco",
+    "file": "assets/photos/graves/253760675-john-saracco.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Stone of John Saracco, 1903-1969, Saint Charles Cemetery. Reads SARACCO / IN GOD'S CARE / 1903 JOHN 1969.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-peter-josephine-farinella",
+    "file": "assets/photos/graves/306500836-peter-josephine-farinella.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate stone only. Reads FARINELLA / JOSEPHINE 1911-1943 and PETER 1907-1962. Not yet tied to our Farinella family.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-grave-thomas-a-borgese-2005",
+    "file": "assets/photos/graves/179160187-thomas-a-borgese.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Stone of Thomas A. Borgese, Woods Hole Village Cemetery. Reads BORGESE / THOMAS A. / JAN. 21. 1929 / JUNE 8. 2005.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-misilmeri-1884",
+    "file": "assets/records/misilmeri-1884-births-index-borgese.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Misilmeri birth index, about 1884. A search page, not a family birth act.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-misilmeri-1892",
+    "file": "assets/records/misilmeri-1892-births-index-borgese.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Misilmeri birth index, 1892. Tommaso is not among the fathers listed.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-carlo-mirto-1959",
+    "file": "assets/records/obits/poughkeepsie-new-yorker-1959-11-14-carlo-mirto.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Candidate clipping only. Poughkeepsie New Yorker, November 14, 1959, Carlo Mirto, Retired Barber. Not confirmed as our Carlo Mirto.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-elisa-1",
+    "file": "assets/records/obits/saracco_20100831_p2_part1-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Elisa Saracco obituary, part 1. Towns after living relatives' names were blacked out.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-elisa-2",
+    "file": "assets/records/obits/saracco_20100831_p2_part2-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Elisa Saracco obituary, part 2.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-elisa-3",
+    "file": "assets/records/obits/saracco_20100831_p2_part3-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Elisa Saracco obituary, part 3.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-elisa-4",
+    "file": "assets/records/obits/saracco_20100831_p2_part4-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Elisa Saracco obituary, part 4.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-john-saracco-1969",
+    "file": "assets/records/obits/daily-news-1969-07-24-john-saracco.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Daily News, July 24, 1969, page 69. Death notice of John Saracco, husband of Elisa (Mariotti) and father of Gloria Borgese.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-thomas-borgese-record-1972",
+    "file": "assets/records/obits/the-record-1972-10-12-thomas-borgese.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "The Record, October 12, 1972, page 40. Death notice of Thomas Borgese of Hackensack.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-thomas-borgese-star-ledger-1972",
+    "file": "assets/records/obits/star-ledger-1972-10-12-thomas-borgese.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "The Star-Ledger, October 12, 1972, page 56. Death notice of Thomas Borgese of Hackensack.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-tom-1",
+    "file": "assets/records/obits/borgese_1005_p2_part1-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Thomas A. Borgese obituary, part 1. Towns after living relatives' names were blacked out.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-tom-2",
+    "file": "assets/records/obits/borgese_1005_p2_part2-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Thomas A. Borgese obituary, part 2.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-tom-3",
+    "file": "assets/records/obits/borgese_1005_p2_part3-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Thomas A. Borgese obituary, part 3.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-obit-tom-4",
+    "file": "assets/records/obits/borgese_1005_p2_part4-column.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Thomas A. Borgese obituary, part 4.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-pesaro",
+    "file": "assets/photos/places/pesaro-panorama.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Pesaro panorama. Place photograph, not a family portrait.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-petition",
+    "file": "assets/records/paul-borgese-1938-naturalization-petition.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "1938 naturalization petition of Paul Borgese.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-roma-ship",
+    "file": "assets/photos/ships/roma.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Steamship Roma. Dad's Ancestry tree cites a 1927 arrival on this ship; the citation is likely, not a record we opened.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-savoia-ship",
+    "file": "assets/photos/ships/conte-di-savoia.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Steamship Conte di Savoia, named on a 1934 return-trip index.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-transcript",
+    "file": "assets/records/paul-borgese-1938-petition-transcript.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Machine transcript of the 1938 petition. It misreads some words.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  },
+  {
+    "id": "img-verdi-ship",
+    "file": "assets/photos/ships/giuseppe-verdi.jpg",
+    "people": [],
+    "sources": [],
+    "date": "",
+    "caption": "Steamship Giuseppe Verdi, the ship named on the 1922 arrival.",
+    "kind": "photo",
+    "recordType": "photo",
+    "harvested": false
+  }
+]

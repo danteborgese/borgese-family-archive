@@ -63,34 +63,6 @@
           "src-nana-call",
           "src-nana-video"
         ]
-      },
-      {
-        "id": "tessie-1930",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-census-1930-enrico"
-        ]
-      },
-      {
-        "id": "ralph-1930",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-census-1930-enrico"
-        ]
-      },
-      {
-        "id": "versilia-1922",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-verdi-1922"
-        ]
-      },
-      {
-        "id": "rafaela-1922",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-verdi-1922"
-        ]
       }
     ],
     "confidence": "likely",
@@ -100,7 +72,7 @@
       "src-nana-call"
     ],
     "label": "Married. The 1921 declaration index names a spouse Maria. The image was not opened.",
-    "orderNote": "In the 2024 video Nana called Guido the oldest and her mother, Elisa, the next, then a younger sister and a youngest brother. She did not say the sister's and brother's names in that sentence. Tessie, Ralph, Versilia, and Rafaela are possible names from an index or an uncertain reading. They are not placed in a birth order, and they are not treated as second names for Tersilla or Raphael."
+    "orderNote": "Birth order from Nana: Guido, Elisa, Tersilla, Raffaello. Tessie and Ralph on later records are Tersilla and Raphael."
   },
   {
     "id": "union-angelo-palmarina",
@@ -327,20 +299,6 @@
         "sourceIds": [
           "src-nana-call",
           "src-petition-1938"
-        ]
-      },
-      {
-        "id": "farinella-brother-1",
-        "confidence": "family-story",
-        "sourceIds": [
-          "src-nana-call"
-        ]
-      },
-      {
-        "id": "farinella-brother-2",
-        "confidence": "family-story",
-        "sourceIds": [
-          "src-nana-call"
         ]
       }
     ],

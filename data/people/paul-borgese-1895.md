@@ -28,11 +28,14 @@ sources:
   - src-ssdi-paul-borgese
   - src-bwn-holiday-nana
   - src-dad-ancestry-tree
+  - src-1961-paolo-passenger-list
+  - src-1979-paolo-nj-death-index
+  - src-nana-interview-2026-12-22
 confidence: confirmed
 birth_date: 1895-12-15
-birth_place: "Misilmeri, Palermo, Italy"
-death_date: 1979-01
-death_place: "Hackensack, New Jersey"
+birth_place: Misilmeri, Palermo, Italy
+death_date: 1979-01-09
+death_place: New Jersey
 ---
 
-Father of Thomas Borgese. Records give birth December 15, 1895, Misilmeri. The family and Dad's Ancestry tree say December 18. Both stay. Arrived New York February 3, 1921, on the Sofia. Married Josephine Farinella April 24, 1927. Died January 1979. An Ancestry citation gives January 13, 1979; that day is likely, not a record we opened.
+Father of Thomas Borgese (1929-2005). Records give birth December 15, 1895, Misilmeri. Nana said the family celebrated December 18. Both stay. The 1979 New Jersey death index lists Paul Borgese, died January 9, 1979, age 83. A 1961 New York passenger list is in the harvest. Nana said Paolo had a brother Giovanni, called John, and at least one other brother, the father of Thomas Borgese (1915-1972).

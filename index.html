@@ -4,98 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#FAF8F4">
+  <meta name="theme-color" content="#F4EFE4">
   <title>Borgese Family Archive</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="vendor/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="css/archive-app.css">
 </head>
-<body data-page="home">
-  <a class="skip" href="#content">Skip to the archive</a>
-  <main id="content">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">Primary-source family encyclopedia · Private preview</p>
-        <h1>The Borgese &amp; Saracco-Mariotti Family History</h1>
-        <p class="lede">Two Italian-American branches, traced through obituaries, gravestones, civil records, and recorded family stories. Every fact cites a source already in this archive. Living relatives appear as names and family links only.</p>
-        <p class="citation" id="archive-count"></p>
-      </div>
-      <div class="branch-cards">
-        <article class="branch-card borgese">
-          <div class="kicker">Borgese branch</div>
-          <strong>Misilmeri → New York / New Jersey</strong>
-          <span>Paul Borgese’s petition and draft card name Misilmeri. A later Hackensack notice names St. Joseph’s Cemetery.</span>
-        </article>
-        <article class="branch-card saracco">
-          <div class="kicker">Saracco-Mariotti branch</div>
-          <strong>Castelnuovo Belbo &amp; Pesaro → Queens</strong>
-          <span>Giovanni Saracco’s 1903 birth act and Elisa Mariotti’s records. John’s 1969 notice names St. Charles Cemetery.</span>
-        </article>
-      </div>
-    </section>
-
-    <div class="toolbar-row">
-      <button type="button" class="chip" data-branch="all" aria-pressed="true">All branches</button>
-      <button type="button" class="chip borgese" data-branch="borgese" aria-pressed="false">Borgese</button>
-      <button type="button" class="chip saracco" data-branch="saracco" aria-pressed="false">Saracco-Mariotti</button>
-      <div class="view-toggle">
-        <button type="button" class="chip" data-view="generations" aria-pressed="true">Interactive tree</button>
-        <button type="button" class="chip" data-view="fan" aria-pressed="false">Fan chart</button>
-        <button type="button" class="chip" data-view="full" aria-pressed="false">Full tree</button>
-      </div>
+<body>
+  <a class="skip" href="#stage">Skip to the archive</a>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-kicker">Private family archive</span>
+      <strong>Borgese &amp; Saracco-Mariotti</strong>
     </div>
+    <button type="button" class="search-launch" id="search-launch" aria-haspopup="dialog">
+      <span>Search people, stories, places, artifacts</span>
+      <kbd>⌘K</kbd>
+    </button>
+  </header>
 
-    <section id="panel-generations" class="tree-layout">
-      <div class="tree-board" id="generation-tree" aria-label="Family generations"></div>
-      <aside class="drawer" id="person-drawer" aria-live="polite"></aside>
-    </section>
+  <main id="stage" class="stage" tabindex="-1"></main>
 
-    <section id="panel-fan" hidden>
-      <p class="quiet">Parents sit in the first ring. An empty slice is someone we do not know yet.</p>
-      <p>
-        <label>Start from <select id="fan-who"></select></label>
-        <button type="button" id="fan-zoom-in">+</button>
-        <button type="button" id="fan-zoom-out">−</button>
-        <button type="button" id="fan-zoom-fit">See the whole fan</button>
-      </p>
-      <div class="viewport" id="fan-view" tabindex="0"><div class="pan-content"></div></div>
-      <div id="fan-list"></div>
-    </section>
+  <nav class="pill-nav" aria-label="Archive views">
+    <button type="button" data-view="tree">Tree</button>
+    <button type="button" data-view="artifacts">Artifacts</button>
+    <button type="button" data-view="timeline">Timeline</button>
+    <button type="button" data-view="places">Places</button>
+    <button type="button" data-view="summary">Summary</button>
+  </nav>
 
-    <section id="panel-full" hidden>
-      <p class="quiet">The full ancestry chart. A dashed line is not fully proved. Living people are names only.</p>
-      <p>
-        <button type="button" id="zoom-in">+</button>
-        <button type="button" id="zoom-out">−</button>
-        <button type="button" id="zoom-fit">Fit</button>
-        <button type="button" id="zoom-sibs">Show brothers and sisters</button>
-      </p>
-      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
-        <div class="pan-content" id="chart"></div>
-      </div>
-    </section>
+  <div class="context-bar" id="context-bar"></div>
 
-    <div class="jump-bar">
-      <span>Quick-jump generations</span>
-      <button type="button" class="chip" data-jump="all" aria-pressed="true">All</button>
-      <button type="button" class="chip" data-jump="early" aria-pressed="false">Earliest records</button>
-      <button type="button" class="chip" data-jump="mid" aria-pressed="false">1903–1914</button>
-      <button type="button" class="chip" data-jump="later" aria-pressed="false">1915–1972 obituaries</button>
-      <button type="button" class="chip" data-jump="living" aria-pressed="false">Living family</button>
+  <aside class="person-drawer" id="person-drawer" hidden></aside>
+  <aside class="place-drawer" id="place-drawer" hidden></aside>
+  <div class="viewer" id="viewer" hidden></div>
+  <div class="search-modal" id="search-modal" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search the archive">
+      <input id="search-input" type="search" placeholder="Search people, stories, places, and artifacts" autocomplete="off">
+      <div id="search-results" class="search-results"></div>
     </div>
-  </main>
-  <footer class="site-footer">
-    <a href="map.html">Map</a>
-    <a href="voyages.html">Voyages</a>
-    <a href="how.html">How we know</a>
-    <a href="crest.html">Crest</a>
-    <span>Hidden from search engines. No tracking. Living people are names only.</span>
-  </footer>
-  <script type="module" src="js/shell.js"></script>
-  <script type="module" src="js/home.js"></script>
-  <script type="module" src="js/tree.js"></script>
-  <script type="module" src="js/fan.js"></script>
+  </div>
+
+  <script src="vendor/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="js/archive-app.js"></script>
 </body>
 </html>

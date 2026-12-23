@@ -754,28 +754,6 @@
             "src-enrico-declaration-1921"
           ],
           "blurb": "The 1930 census index lists an Enrico Marriotti household in Manhattan. He is 51. The index spells the surname Marriotti. The census image was not opened. Both the age 51 and the 1878 birthday are kept."
-        },
-        {
-          "personId": "tessie-1930",
-          "generation": 3,
-          "part": "fact",
-          "label": "1930 census index",
-          "confidence": "possible",
-          "sourceIds": [
-            "src-census-1930-enrico"
-          ],
-          "blurb": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Tessie is 21. The surname on the index is spelled Marriotti. The image was not opened. This is not proof she is Tersilla, called Pina."
-        },
-        {
-          "personId": "ralph-1930",
-          "generation": 3,
-          "part": "fact",
-          "label": "1930 census index",
-          "confidence": "possible",
-          "sourceIds": [
-            "src-census-1930-enrico"
-          ],
-          "blurb": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Ralph is 19. The surname on the index is spelled Marriotti. The image was not opened. This is not proof he is Raphael."
         }
       ]
     },
@@ -1192,7 +1170,7 @@
           "sourceIds": [
             "src-ancestry-enrico-1915"
           ],
-            "blurb": "An Ancestry index of a border crossing places him at Montreal in May 1915."
+          "blurb": "An Ancestry index of a border crossing places him at Montreal in May 1915."
         }
       ]
     },

@@ -2,10 +2,10 @@
   "generated_from": "data/people, data/sources, data/stories, data/photos",
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
-    "people": 66,
-    "sources": 63,
-    "stories": 16,
-    "photos": 38
+    "people": 81,
+    "sources": 93,
+    "stories": 28,
+    "photos": 88
   },
   "people": [
     {
@@ -50,6 +50,7 @@
       "children": [
         "giovanni-borgese-1886",
         "paul-borgese-1895",
+        "borgese-brother-of-paul",
         "paul-sibling-unknown"
       ],
       "places": [
@@ -77,10 +78,10 @@
         "palmerina-soave"
       ],
       "children": [
-        "pierino-saracco",
         "saracco-sister-oldest",
-        "giovanni-saracco-1903",
+        "pierino-saracco",
         "pasqualina-saracco",
+        "giovanni-saracco-1903",
         "dina-saracco"
       ],
       "places": [
@@ -138,6 +139,28 @@
       "summary": "Joan Ripple said this is her father's first cousins. The exact link to Thomas Borgese is not proved. Living: name and family links only."
     },
     {
+      "id": "anna-lovisolo",
+      "name": "Anna Lovisolo",
+      "birth_name": "Anna Lovisolo",
+      "married_names": [],
+      "also_known_as": [
+        "Anna"
+      ],
+      "living": true,
+      "parents": [
+        "mario-lovisolo",
+        "pasqualina-saracco"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Daughter of Pasqualina Saracco and Mario Lovisolo. Living: name and family links only."
+    },
+    {
       "id": "anthony-farinella",
       "name": "Anthony Farinella (years unknown)",
       "birth_name": "Anthony Farinella",
@@ -180,22 +203,26 @@
       "summary": "Named as a brother on Giovanni Borgese's 1905 arrival list. Possible brother of Paul. Not proved."
     },
     {
-      "id": "auntie-madeline",
-      "name": "Auntie Madeline (d. before 2024)",
-      "birth_name": "Auntie Madeline",
+      "id": "borgese-brother-of-paul",
+      "name": "Borgese brother of Paolo (years unknown)",
+      "birth_name": "Borgese brother of Paolo",
       "married_names": [],
       "also_known_as": [],
       "living": false,
-      "parents": [],
+      "parents": [
+        "tommaso-borgese-misilmeri",
+        "angela-portanova"
+      ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "thomas-borgese-1915"
+      ],
       "places": [],
       "sources": [
-        "src-bwn-ep2-nana"
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Named on Breakfast with Nana episode 2. The podcast calls her the aunt of Gloria Borgese. The podcast does not say which side of the family. She had died before that episode.",
-      "death_date": "before 2024"
+      "summary": "Nana said Thomas Borgese (1915-1972) was the son of a brother of Paolo Borgese who was not Giovanni. The brother's given name is not known."
     },
     {
       "id": "borgese-ocello",
@@ -240,6 +267,51 @@
       ],
       "confidence": "confirmed",
       "summary": "Named as a cousin on Paolo Borgese's 1921 passenger list. No birth or death dates for our Carlo are in the notes. Find a Grave memorial 109317715, Carlo \"Charles\" Mirto, born 7 March 1889 in Misilmeri and died 14 November 1959, is a candidate only and needs verification. The stone photograph reads MIRTO / CARLO 1889–1959 / FRANCES 1885–1971. A candidate clipping from the Poughkeepsie New Yorker of November 14, 1959, names Carlo (Charles) Mirto, retired barber. The Misilmeri origin matches, but without dates for our Carlo it is not confirmed as the same man. His canonical name and dates stay unchanged."
+    },
+    {
+      "id": "charlie-farinella",
+      "name": "Charlie Farinella (years unknown)",
+      "birth_name": "Charlie Farinella",
+      "married_names": [],
+      "also_known_as": [
+        "Charles Farinella"
+      ],
+      "living": false,
+      "parents": [
+        "francesco-farinella",
+        "rosa-leone"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-dad-ancestry-tree",
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Nana said one of Josephine's three brothers may have been named Charlie. Dad's Ancestry tree lists Charlie about 1912. The name is not confirmed by a record we opened."
+    },
+    {
+      "id": "danielle-ronga",
+      "name": "Danielle Ronga",
+      "birth_name": "Danielle Ronga",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [],
+      "spouses": [
+        "dina-saracco"
+      ],
+      "children": [
+        "theresa-ronga-clutz",
+        "palma-ronga"
+      ],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Husband of Claudina Saracco. Living status unknown: name and family links only."
     },
     {
       "id": "dante-borgese",
@@ -307,25 +379,35 @@
     },
     {
       "id": "dina-saracco",
-      "name": "Dina Saracco (years unknown)",
-      "birth_name": "Dina Saracco",
+      "name": "Claudina Saracco (1909-1993)",
+      "birth_name": "Claudina Saracco",
       "married_names": [],
       "also_known_as": [
-        "Dina Ronga"
+        "Dina Saracco",
+        "Dina Ronga",
+        "Claudina"
       ],
       "living": false,
       "parents": [
         "angelo-saracco",
         "palmerina-soave"
       ],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "danielle-ronga"
+      ],
+      "children": [
+        "theresa-ronga-clutz",
+        "palma-ronga"
+      ],
       "places": [],
       "sources": [
-        "src-nana-call-2026-12-05"
+        "src-nana-call-2026-12-05",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Youngest Saracco sister, married name Ronga. Gloria Borgese first spelled the married name R-O-M-G-A, later R-O-N-G-A."
+      "summary": "Youngest Saracco sibling, called Dina. Nana identified her as Claudina Saracco, 1909-1993, matching Theresa Clutz's tree entry. Nana said she married Danielle Ronga and that their daughters were Theresa Ronga Clutz and Palma.",
+      "birth_date": 1909,
+      "death_date": 1993
     },
     {
       "id": "elisa-mariotti-1907",
@@ -337,7 +419,8 @@
       "also_known_as": [
         "Lisa",
         "Noni",
-        "Elise Saracco"
+        "Elise Saracco",
+        "Elsie Saracco"
       ],
       "living": false,
       "parents": [
@@ -360,15 +443,18 @@
         "src-1942-elisa-naturalization",
         "src-1922-verdi-mariotti",
         "src-1925-saracco-mariotti-marriage",
+        "src-1925-saracco-mariotti-marriage-license",
         "src-1969-john-saracco-obit",
         "src-2010-elisa-saracco-obit",
         "src-ssdi-elisa-saracco",
         "src-dante-noni-name",
         "src-dante-elisa-cremation-2026",
-        "src-gravestone-sweeps-2026"
+        "src-gravestone-sweeps-2026",
+        "src-nana-interview-2026-12-22",
+        "src-wwii-draft-john-saracco"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Gloria Borgese, called Lisa and Noni. Birth name Elisa Mariotti. John's 1969 Daily News death notice names his wife as Elisa (Mariotti). The 2010 obituary and her naturalization papers use the married name Saracco. Born May 31, 1907, Pesaro, on her naturalization petition. Arrived New York September 8, 1922, on the Giuseppe Verdi. Married Giovanni Saracco August 30, 1925. Died August 28, 2010. The Falmouth Enterprise issue date is August 31, 2010. A firsthand family account from Dante Borgese, labeled family-story, says she was not buried. She was cremated in Falmouth, Massachusetts, and her ashes were spread over Vineyard Sound in Woods Hole by Gloria Borgese, her grandchildren, and her great-grandchildren. Priestess Deborah Warner of the Church of the Messiah in Woods Hole was present and said a few words. That account explains why no burial or Find a Grave memorial for her has been found in Woods Hole Village Cemetery or Saint Charles Cemetery.",
+      "summary": "Second of the four Mariotti children. Birth name Elisa Mariotti. Married Giovanni Saracco in 1925. John's draft card names Elsie Saracco. Nana said Elisa had two brothers and one sister: Guido, Elisa, Tersilla, and Raffaello. During World War II Elisa sent coffee and clothing to an aunt in northern Italy. She was cremated in Falmouth, and her ashes were spread over Vineyard Sound.",
       "birth_date": "1907-05-31",
       "birth_place": "Pesaro, Italy",
       "death_date": "2010-08-28",
@@ -395,68 +481,88 @@
         "guido-mariotti-1904",
         "elisa-mariotti-1907",
         "tersilla-mariotti",
-        "raphael-mariotti-1911",
-        "tessie-1930",
-        "ralph-1930"
+        "raphael-mariotti-1911"
       ],
       "places": [
         "Pesaro",
         "New York",
-        "Connecticut"
+        "Manhattan, New York",
+        "Pinelawn, New York"
       ],
       "sources": [
         "src-1921-enrico-declaration",
         "src-1922-verdi-mariotti",
         "src-1925-saracco-mariotti-marriage",
         "src-dad-ancestry-tree",
-        "src-bwn-ep4-nana"
+        "src-bwn-ep4-nana",
+        "src-1939-enrico-mariotti-burial",
+        "src-1915-enrico-canada-border",
+        "src-1925-census-enrico-mariotti",
+        "src-1930-census-enrico-mariotti-image",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Maternal grandfather of Gloria Borgese, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Gloria Borgese said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.",
-      "birth_date": "1878-03-21",
+      "summary": "Father of Guido, Elisa, Tersilla, and Raffaello. Also called Henry. A 1921 declaration index says March 21, 1878; Dad's Ancestry profile says May 21, 1878. Both days stay. Death May 12, 1939. Burial May 15, 1939, St. Charles Cemetery, Pinelawn. Harvested records include a 1915 Canada border crossing and the 1925 and 1930 censuses. Nana said Enrico had a sister who inherited the family land outside Pesaro, and that he later forgave his parents.",
+      "birth_date": 1878,
       "birth_place": "Pesaro, Italy",
       "death_date": "1939-05-12",
-      "death_place": "Queens, New York"
+      "death_place": "New York"
     },
     {
-      "id": "farinella-brother-1",
-      "name": "Farinella brother (unnamed, years unknown)",
-      "birth_name": "Farinella brother",
+      "id": "enrico-mariotti-sister",
+      "name": "Mariotti sister of Enrico (years unknown)",
+      "birth_name": "Mariotti sister of Enrico",
       "married_names": [],
       "also_known_as": [],
       "living": false,
       "parents": [
-        "francesco-farinella",
-        "rosa-leone"
+        "fortunato-mariotti",
+        "filomena-mariotti"
       ],
       "spouses": [],
       "children": [],
-      "places": [],
+      "places": [
+        "Pesaro"
+      ],
       "sources": [
-        "src-nana-call-2026-12-05"
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Gloria Borgese said Josephine had three brothers. She named Anthony and could not bring the other two names back."
+      "summary": "Nana said Enrico Mariotti had a sister who inherited the parents' land outside Pesaro after marrying the son of the next-door neighbor. Her given name is not known."
     },
     {
-      "id": "farinella-brother-2",
-      "name": "Farinella brother (unnamed second, years unknown)",
-      "birth_name": "Farinella brother",
-      "married_names": [],
-      "also_known_as": [],
+      "id": "eside-margaret-vagnini-1919",
+      "name": "Eside Margaret Tontini (1919-2004)",
+      "birth_name": "Eside Margaret Vagnini",
+      "married_names": [
+        "Eside Margaret Tontini",
+        "Eside Margaret Vagnini Tontini"
+      ],
+      "also_known_as": [
+        "Eside Vagnini"
+      ],
       "living": false,
-      "parents": [
-        "francesco-farinella",
-        "rosa-leone"
+      "parents": [],
+      "spouses": [
+        "ugo-stephen-tontini-1919"
       ],
-      "spouses": [],
-      "children": [],
-      "places": [],
+      "children": [
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "places": [
+        "Derby, Connecticut"
+      ],
       "sources": [
-        "src-nana-call-2026-12-05"
+        "src-findagrave-eside-tontini",
+        "src-derby-marriage-ugo-eside-1940"
       ],
-      "confidence": "family-story",
-      "summary": "The second unnamed Farinella brother from Gloria Borgese's December 5, 2026 list."
+      "confidence": "confirmed",
+      "summary": "Confirmed: Find a Grave memorial 233336716, accessed December 23, 2026, gives Eside Margaret Vagnini Tontini, born 3 October 1919, died 15 December 2004 in Derby, New Haven County, Connecticut, buried at Mount Saint Peter Cemetery, Derby, plot Sec J3. Source: https://www.findagrave.com/memorial/233336716/eside_margaret-tontini.\n\nConfirmed: the Connecticut marriage index lists bride Eside Vagnini and groom Ugo Tontina, married 10 June 1940 in Derby, Connecticut. Source: https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743.\n\nThe children linked here follow the same confidence as on Ugo Stephen Tontini's page: Joseph P. Tontini and Stephen Hugo Tontini are likely, and Francis is a family story.",
+      "birth_date": "1919-10-03",
+      "death_date": "2004-12-15",
+      "death_place": "Derby, Connecticut"
     },
     {
       "id": "filomena-mariotti",
@@ -470,7 +576,8 @@
         "fortunato-mariotti"
       ],
       "children": [
-        "enrico-mariotti-1878"
+        "enrico-mariotti-1878",
+        "enrico-mariotti-sister"
       ],
       "places": [],
       "sources": [
@@ -514,7 +621,8 @@
         "filomena-mariotti"
       ],
       "children": [
-        "enrico-mariotti-1878"
+        "enrico-mariotti-1878",
+        "enrico-mariotti-sister"
       ],
       "places": [],
       "sources": [
@@ -538,15 +646,16 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only."
+      "summary": "Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Francis among Ugo Tontini's children. These notes do not say that Fran and Francis are the same person."
     },
     {
       "id": "francesco-farinella",
-      "name": "Francesco Farinella (b. about 1871)",
+      "name": "Frank Farinella (b. about 1871)",
       "birth_name": "Francesco Farinella",
       "married_names": [],
       "also_known_as": [
-        "Frank Farinella"
+        "Frank Farinella",
+        "Francesco"
       ],
       "living": false,
       "parents": [],
@@ -554,24 +663,27 @@
         "rosa-leone"
       ],
       "children": [
-        "josephine-farinella-1904",
-        "francis-farinella",
-        "nympha-farinella",
-        "mary-farinella",
         "florence-farinella",
+        "josephine-farinella-1904",
+        "mary-farinella",
+        "peter-farinella-1907",
         "anthony-farinella",
-        "farinella-brother-1",
-        "farinella-brother-2"
+        "charlie-farinella",
+        "nympha-farinella",
+        "francis-farinella"
       ],
       "places": [
         "Italy",
-        "New York"
+        "New York",
+        "Manhattan, New York"
       ],
       "sources": [
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-farinella-censuses-1910-1920",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "likely",
-      "summary": "Named as Josephine's father on the New York City birth index cited by Dad's Ancestry tree. Census citations on that tree give about 1871 or about 1875. The town in Italy is not named. The other children are Gloria Borgese's list or tree names; it is not proved that he was the father of each of them.",
+      "summary": "Josephine Farinella's father, called Frank on the harvested censuses. Dad's Ancestry tree lists eight children. Nana said Josephine was one of eight siblings, five girls and three boys.",
       "birth_date": "about 1871",
       "birth_place": "Italy"
     },
@@ -616,6 +728,47 @@
       "summary": "Named by Gloria Borgese as one of Josephine's sisters. She warned she might need to fill in blanks."
     },
     {
+      "id": "francis-tontini",
+      "name": "Francis",
+      "birth_name": "Francis",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story, December 23, 2026: Nana named Francis as a child of Ugo and said Francis sends Christmas cards. No last name was independently confirmed on a record in these notes. Living: name and family links only."
+    },
+    {
+      "id": "frank-farinella-peter",
+      "name": "Frank Farinella",
+      "birth_name": "Frank Farinella",
+      "married_names": [],
+      "also_known_as": [
+        "Frank"
+      ],
+      "living": true,
+      "parents": [
+        "peter-farinella-1907"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Son of Peter Farinella. Living: name and family links only."
+    },
+    {
       "id": "gio-borgese",
       "name": "Gio Borgese",
       "birth_name": "Gio Borgese",
@@ -641,11 +794,40 @@
       "summary": "Son of Andrew Borgese. Also called Giovanni. Shared the Castelnuovo Belbo cemetery photographs. Living: name and family links only."
     },
     {
+      "id": "giovanni-alerot",
+      "name": "Giovanni Alerot (1911-1997)",
+      "birth_name": "Giovanni Alerot",
+      "married_names": [],
+      "also_known_as": [],
+      "living": false,
+      "parents": [],
+      "spouses": [
+        "tersilla-mariotti"
+      ],
+      "children": [],
+      "places": [
+        "Italy"
+      ],
+      "sources": [
+        "src-1934-tersilla-alerot-marriage",
+        "src-giovanni-alerot-naturalization",
+        "src-dad-ancestry-tree"
+      ],
+      "confidence": "likely",
+      "summary": "Named on Dad's Ancestry tree as Tersilla Mariotti's husband. Birth September 14, 1911, Italy, and death January 4, 1997, are tree dates. Harvested scans include the 1934 marriage-license index and his naturalization papers.",
+      "birth_date": "1911-09-14",
+      "birth_place": "Italy",
+      "death_date": "1997-01-04"
+    },
+    {
       "id": "giovanni-borgese-1886",
       "name": "Giovanni Borgese (b. 1886)",
       "birth_name": "Giovanni Borgese",
       "married_names": [],
-      "also_known_as": [],
+      "also_known_as": [
+        "John Borgese",
+        "John"
+      ],
       "living": false,
       "parents": [
         "tommaso-borgese-misilmeri",
@@ -659,10 +841,11 @@
       "sources": [
         "src-1886-giovanni-borgese-birth",
         "src-1905-giovanni-borgese-manifest",
-        "src-1912-giovanni-borgese-manifest"
+        "src-1912-giovanni-borgese-manifest",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Born February 18, 1886, Misilmeri, to Tommaso Borgese and Angela Portanova. Paul named the same parents, so Giovanni is likely Paul's brother. Death year is unknown.",
+      "summary": "Born February 18, 1886, Misilmeri, to Tommaso Borgese and Angela Portanova. Nana said Paolo's brother Giovanni was called John. Nana also said Thomas Borgese (1915-1972) was the son of a different brother, not this John.",
       "birth_date": "1886-02-18",
       "birth_place": "Misilmeri, Palermo, Italy"
     },
@@ -690,20 +873,25 @@
       "places": [
         "Castelnuovo Belbo",
         "New York",
+        "Astoria, New York",
         "Rego Park, New York",
         "East Farmingdale, New York"
       ],
       "sources": [
         "src-1903-giovanni-saracco-birth",
         "src-1925-saracco-mariotti-marriage",
+        "src-1925-saracco-mariotti-marriage-license",
+        "src-1927-giovanni-saracco-manifest",
+        "src-wwii-draft-john-saracco",
         "src-1969-john-saracco-obit",
         "src-2010-elisa-saracco-obit",
         "src-bwn-ep1-nana",
         "src-dad-ancestry-tree",
-        "src-findagrave-john-saracco-1969"
+        "src-findagrave-john-saracco-1969",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti August 30, 1925. The Daily News death notice of July 24, 1969, says John Saracco died on July 22, 1969, beloved husband of Elisa (Mariotti), devoted father of Gloria Borgese, and survived by 3 grandchildren. Funeral Saturday from Leo F. Kearns Funeral Home, Rego Park; Mass at Our Lady Queen of Martyrs Church; interment St. Charles Cemetery. Elisa's 2010 obituary also says John Saracco died in 1969. Find a Grave memorial 253760675 and the stone photograph show SARACCO / IN GOD'S CARE / 1903 JOHN 1969 at Saint Charles Cemetery, East Farmingdale, Suffolk County, New York, plot 10-RR-115. The stone does not name Elisa, which fits the family account that she was later cremated.",
+      "summary": "Father of Gloria Borgese, known as John. Born June 4, 1903, Castelnuovo Belbo. Married Elisa Mariotti in 1925. Harvested records include the 1925 marriage license, a 1927 Ellis Island manifest, and the World War II draft card naming Elsie Saracco. Nana listed five siblings: an unnamed older sister, Peter, Pasqualina, Giovanni, and Dina.",
       "birth_date": "1903-06-04",
       "birth_place": "Castelnuovo Belbo, Italy",
       "death_date": "1969-07-22",
@@ -729,6 +917,39 @@
       ],
       "confidence": "family-story",
       "summary": "Named as Rosalía's father. Treated as living: name and family links only."
+    },
+    {
+      "id": "giuseppe-tontini-1890",
+      "name": "Giuseppe Tontini (1890-1979)",
+      "birth_name": "Giuseppe Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Joseph Tontini"
+      ],
+      "living": false,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919"
+      ],
+      "places": [
+        "Derby, Connecticut",
+        "Pesaro",
+        "Fano"
+      ],
+      "sources": [
+        "src-ssdi-giuseppe-tontini",
+        "src-ssdi-walter-tontini",
+        "src-kessler-giuseppe-birth-date",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Social Security Death Master File extract, accessed December 23, 2026 via Sorted By Name, gives Giuseppe Tontini, also known as Joseph Tontini, born 4 July 1890 and died August 1979, last residence Derby, Connecticut. Source: https://sortedbyname.com/letter_t/tontini/index_1.html.\n\nLikely: Lisa Kessler's Ancestry tree gives the same birth date and places the birth in Pesaro/Fano, Marche. That place is a tree statement, not a civil birth act.\n\nConfirmed as a parent link for Walter only: Walter P. Tontini's Social Security application names his father as JOSEPH TONTINI. Source: https://sortedbyname.com/letter_t/tontini/index_2.html, accessed December 23, 2026.\n\nFamily story, December 23, 2026: Nana said Giuseppe had sons Ugo and Walter. Ugo is shown as a son on that family story. The records opened for Ugo do not name his father.\n\nThis page does not make Giuseppe a child of Enrico Mariotti, Maria Mariotti, or Stefano Tontini. That parentage is still a research lead.",
+      "birth_date": "1890-07-04",
+      "birth_place": "Pesaro/Fano, Italy",
+      "death_date": "1979-08",
+      "death_place": "Derby, Connecticut"
     },
     {
       "id": "gloria-borgese",
@@ -787,10 +1008,11 @@
         "src-nana-call-2026-12-05",
         "src-bwn-ep1-nana",
         "src-dad-ancestry-tree",
-        "src-findagrave-guido-mariotti-1990"
+        "src-findagrave-guido-mariotti-1990",
+        "src-nana-interview-2026-12-22"
       ],
-      "confidence": "family-story",
-      "summary": "One of the four Mariotti children named by Gloria Borgese. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Those tree dates are likely at best. Find a Grave memorial 177826029 lists Guido Mariotti buried on 29 June 1990 at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No photo. The memorial marks 29 June 1990 as the interment date, which lines up with the tree's 25 June 1990 death in Astoria. Delia Mariotti is buried in the same grave; her relationship to Guido is unknown.",
+      "confidence": "likely",
+      "summary": "Oldest of the four Mariotti children, confirmed by Nana on December 22, 2026. Dad's Ancestry tree gives birth September 28, 1904, Pesaro, and death June 25, 1990, Astoria. Find a Grave memorial 177826029 lists burial June 29, 1990, at Saint Charles Cemetery. A 1937 marriage-index hint for a Guido Mariotti remains unverified and is not treated as his marriage.",
       "birth_date": "1904-09-28",
       "birth_place": "Pesaro, Italy",
       "death_date": "1990-06-25",
@@ -896,7 +1118,7 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "A cousin on the Mariotti side. No last name was given. Living: name only."
+      "summary": "A cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Joseph Tontini among the Connecticut cousins. These notes do not say that Joe and Joseph P. Tontini are the same person."
     },
     {
       "id": "john-ripple",
@@ -939,6 +1161,28 @@
       ],
       "confidence": "confirmed",
       "summary": "Named as a son of Thomas Borgese and Rosalia. Living: name and family links only."
+    },
+    {
+      "id": "joseph-p-tontini",
+      "name": "Joseph P. Tontini",
+      "birth_name": "Joseph P. Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Joseph Tontini"
+      ],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "likely",
+      "summary": "Likely son of Ugo Stephen Tontini and Eside Margaret Vagnini Tontini, from the December 23, 2026 research notes. Nana's family story names Joseph as a son of Ugo and says Joseph sends Christmas cards. Living: name and family links only."
     },
     {
       "id": "josephine-citta-farinella-1911",
@@ -987,6 +1231,7 @@
       ],
       "places": [
         "New York",
+        "Manhattan, New York",
         "Hackensack, New Jersey"
       ],
       "sources": [
@@ -995,14 +1240,39 @@
         "src-1940-census-borgese",
         "src-1950-census-borgese",
         "src-2005-thomas-borgese-obit",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-farinella-censuses-1910-1920",
+        "src-1993-josephine-nj-death-index",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Mother of Thomas Borgese. Birth name Josephine Farinella. The 2005 obituary of Thomas Borgese names his mother Josephine Borgese. The 1938 petition says she was born in New York on January 18, 1904. The 1927 marriage index gives age 33, born about 1894. Both stay. Dad's Ancestry tree gives death February 20, 1993, Hackensack; that tree date is likely.",
+      "summary": "Mother of Thomas Borgese (1929-2005). Birth name Josephine Farinella. Nana said Josephine was one of eight siblings, five girls and three boys. Harvested censuses cover the Farinella household in 1910, 1915, and 1920. The 1993 New Jersey death index is in the harvest.",
       "birth_date": "1904-01-18",
       "birth_place": "New York",
-      "death_date": "1993-02-20",
+      "death_date": "1993-02",
       "death_place": "Hackensack, New Jersey"
+    },
+    {
+      "id": "linda-lovisolo",
+      "name": "Linda Lovisolo",
+      "birth_name": "Linda Lovisolo",
+      "married_names": [],
+      "also_known_as": [
+        "Linda"
+      ],
+      "living": true,
+      "parents": [
+        "mario-lovisolo",
+        "pasqualina-saracco"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Daughter of Pasqualina Saracco and Mario Lovisolo. Living: name and family links only."
     },
     {
       "id": "lucci",
@@ -1026,12 +1296,16 @@
     },
     {
       "id": "lucia-cherry",
-      "name": "Lucia Cherry (years unknown)",
-      "birth_name": "Lucia Cherry",
-      "married_names": [],
-      "also_known_as": [
-        "Luccia",
+      "name": "Lucia Della Costanza (years unknown)",
+      "birth_name": "Lucia Ceri",
+      "married_names": [
         "Lucia Della Costanza"
+      ],
+      "also_known_as": [
+        "Lucia Ceri",
+        "Lucia",
+        "Luccia",
+        "Cherry"
       ],
       "living": false,
       "parents": [],
@@ -1042,23 +1316,29 @@
         "maria-della-costanza"
       ],
       "places": [
-        "Pesaro"
+        "Pesaro",
+        "Cattolica"
       ],
       "sources": [
         "src-nana-call-2026-12-05",
         "src-bwn-ep1-nana",
-        "src-1922-verdi-mariotti"
+        "src-1922-verdi-mariotti",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Great-grandmother of Gloria Borgese, on her mother's side. Gloria Borgese spelled the first name L-U-C-I-A. She started the last name as C-E and was cut off, so Cherry may not be the full spelling. The 1922 passenger list names a grandmother Lucia Della Costanza of Pesaro. Whether Della Costanza is a married surname or the form the clerk wrote is not settled, so the display name stays Lucia Cherry. Birth and death dates are not in a record we have."
+      "summary": "Birth name Lucia Ceri, pronounced Cherry. Married name Lucia Della Costanza, confirmed on the 1922 Giuseppe Verdi passenger list that names grandmother Lucia Della Costanza of Pesaro. Nana said Lucia married a poor man surnamed Della Costanza and was cut off from her wealthy family. Nana thinks a cleric the family met was likely Lucia Ceri's brother. Birth and death dates are not in a record we have."
     },
     {
       "id": "maria-della-costanza",
-      "name": "Maria Della Costanza (d. 1959)",
+      "name": "Maria Mariotti (1884-1959)",
       "birth_name": "Maria Della Costanza",
-      "married_names": [],
+      "married_names": [
+        "Maria Mariotti",
+        "Marie Mariotti"
+      ],
       "also_known_as": [
-        "Maria Mariotti"
+        "Marie Mariotti",
+        "Maria Della Costanza"
       ],
       "living": false,
       "parents": [
@@ -1072,25 +1352,51 @@
         "guido-mariotti-1904",
         "elisa-mariotti-1907",
         "tersilla-mariotti",
-        "raphael-mariotti-1911",
-        "tessie-1930",
-        "ralph-1930"
+        "raphael-mariotti-1911"
       ],
       "places": [
         "Pesaro",
         "Cattolica",
-        "New York"
+        "New York",
+        "Queens, New York"
       ],
       "sources": [
         "src-1922-verdi-mariotti",
         "src-1925-saracco-mariotti-marriage",
         "src-nana-call-2026-12-05",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-1959-maria-mariotti-death-index",
+        "src-1962-ralph-mariotti-death",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Grandmother of Gloria Borgese. Birth name Maria Della Costanza. The 1922 passenger list and the 1925 marriage index use Della Costanza. A married surname Mariotti is a family story and a tree note; no record we have opened proves she used that married surname, so the display name stays Della Costanza. Gloria Borgese said she died in 1959. Dad's Ancestry tree gives April 10, 1959, Flushing, New York; that tree date is likely, not a record we opened. Birthplace Cattolica is a family story. The passenger list gives Pesaro as last residence.",
-      "death_date": 1959,
-      "death_place": "New York"
+      "summary": "Mother of Elisa Mariotti. Birth name Maria Della Costanza. The 1959 New York City death index lists Marie Mariotti, age 75, died April 10, Queens, certificate 4399, so the married name Mariotti is confirmed. Ralph Mariotti's 1962 death certificate gives the mother's maiden name as Maria Della Costanza. Nana said Maria's mother was Lucia Ceri.",
+      "birth_date": 1884,
+      "birth_place": "Italy",
+      "death_date": "1959-04-10",
+      "death_place": "Queens, New York"
+    },
+    {
+      "id": "mario-lovisolo",
+      "name": "Mario Lovisolo",
+      "birth_name": "Mario Lovisolo",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [],
+      "spouses": [
+        "pasqualina-saracco"
+      ],
+      "children": [
+        "anna-lovisolo",
+        "linda-lovisolo"
+      ],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Husband of Pasqualina Saracco. Living status unknown: name and family links only."
     },
     {
       "id": "mary-farinella",
@@ -1133,6 +1439,23 @@
       "summary": "Named as Rosalia Ocello's husband. Gloria Borgese thinks Mimmo is a nickname. Living: name and family links only."
     },
     {
+      "id": "montreal-tontini-cousin",
+      "name": "Montreal cousin",
+      "birth_name": "Montreal cousin",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story, December 23, 2026: Nana described a female first cousin of Enrico Mariotti and Giuseppe Tontini who lived in Montreal and had two sons. Nana lost touch. The Connecticut Tontinis kept contact. The cousin's name was not given. No parent link is drawn. Living status is not established by a record, so this page stays name and family story only."
+    },
+    {
       "id": "nympha-farinella",
       "name": "Nympha Farinella (years unknown)",
       "birth_name": "Nympha Farinella",
@@ -1154,6 +1477,28 @@
       "summary": "Named by Gloria Borgese as one of Josephine's sisters. Dad's Ancestry tree also lists a Nympha with a question mark."
     },
     {
+      "id": "palma-ronga",
+      "name": "Palma Ronga",
+      "birth_name": "Palma Ronga",
+      "married_names": [],
+      "also_known_as": [
+        "Palma"
+      ],
+      "living": true,
+      "parents": [
+        "danielle-ronga",
+        "dina-saracco"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Daughter of Claudina Saracco and Danielle Ronga. Living: name and family links only."
+    },
+    {
       "id": "palmerina-soave",
       "name": "Palmerina Soave (years unknown)",
       "birth_name": "Palmerina Soave",
@@ -1167,10 +1512,10 @@
         "angelo-saracco"
       ],
       "children": [
-        "pierino-saracco",
         "saracco-sister-oldest",
-        "giovanni-saracco-1903",
+        "pierino-saracco",
         "pasqualina-saracco",
+        "giovanni-saracco-1903",
         "dina-saracco"
       ],
       "places": [
@@ -1186,24 +1531,34 @@
     },
     {
       "id": "pasqualina-saracco",
-      "name": "Pasqualina Saracco (years unknown)",
+      "name": "Pasqualina Saracco (1905-1993)",
       "birth_name": "Pasqualina Saracco",
       "married_names": [],
-      "also_known_as": [],
+      "also_known_as": [
+        "Pasqualina Lovisolo"
+      ],
       "living": false,
       "parents": [
         "angelo-saracco",
         "palmerina-soave"
       ],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "mario-lovisolo"
+      ],
+      "children": [
+        "anna-lovisolo",
+        "linda-lovisolo"
+      ],
       "places": [],
       "sources": [
         "src-nana-call-2026-12-05",
-        "src-dna-match-leads"
+        "src-dna-match-leads",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Named by Gloria Borgese as a Saracco sister. Married name not remembered. A DNA-match lead asks about a Pasqualina Saracco; that lead is not proved to be this person."
+      "summary": "Sister of Giovanni Saracco. Nana placed her third among the five siblings. She married Mario Lovisolo. Nana said their daughters were Anna and Linda, and told the doll-naming story about the name Linda. The married surname is a family story; no record we opened uses it as a confirmed married name, so the display name stays Saracco.",
+      "birth_date": 1905,
+      "death_date": 1993
     },
     {
       "id": "paul-borgese",
@@ -1263,14 +1618,17 @@
         "src-1942-draft-paul-borgese",
         "src-ssdi-paul-borgese",
         "src-bwn-holiday-nana",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-1961-paolo-passenger-list",
+        "src-1979-paolo-nj-death-index",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "summary": "Father of Thomas Borgese. Records give birth December 15, 1895, Misilmeri. The family and Dad's Ancestry tree say December 18. Both stay. Arrived New York February 3, 1921, on the Sofia. Married Josephine Farinella April 24, 1927. Died January 1979. An Ancestry citation gives January 13, 1979; that day is likely, not a record we opened.",
+      "summary": "Father of Thomas Borgese (1929-2005). Records give birth December 15, 1895, Misilmeri. Nana said the family celebrated December 18. Both stay. The 1979 New Jersey death index lists Paul Borgese, died January 9, 1979, age 83. A 1961 New York passenger list is in the harvest. Nana said Paolo had a brother Giovanni, called John, and at least one other brother, the father of Thomas Borgese (1915-1972).",
       "birth_date": "1895-12-15",
       "birth_place": "Misilmeri, Palermo, Italy",
-      "death_date": "1979-01",
-      "death_place": "Hackensack, New Jersey"
+      "death_date": "1979-01-09",
+      "death_place": "New Jersey"
     },
     {
       "id": "paul-sibling-unknown",
@@ -1325,31 +1683,40 @@
       "married_names": [],
       "also_known_as": [],
       "living": false,
-      "parents": [],
+      "parents": [
+        "francesco-farinella",
+        "rosa-leone"
+      ],
       "spouses": [
         "josephine-citta-farinella-1911"
       ],
-      "children": [],
+      "children": [
+        "rose-farinella-peter",
+        "frank-farinella-peter"
+      ],
       "places": [
         "Hempstead, New York",
         "Middle Village, Queens, New York"
       ],
       "sources": [
         "src-findagrave-peter-farinella-1962",
-        "src-gravestone-sweeps-2026"
+        "src-gravestone-sweeps-2026",
+        "src-dad-ancestry-tree",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "likely",
-      "summary": "Find a Grave memorial 306500836 lists Peter Farinella, born 1907, died 27 October 1962 in Hempstead, Nassau County, New York, and buried at Saint John Cemetery and Mausoleum, Middle Village, Queens, Section 43, Row A-49-15. The stone photograph reads FARINELLA / JOSEPHINE 1911–1943 | 49/15 | PETER 1907–1962. The memorial lists spouse Josephine Citta Farinella. This Peter is a likely candidate, still needing verification, for Josephine Farinella's brother Peter, born about 1908 on Dad's Ancestry tree. His grave is next to Anthony Farinella, 1910-1951. He is not yet placed as a proved brother on this tree.",
+      "summary": "Nana said Josephine's brother Peter had a daughter Rose and a son Frank. Dad's Ancestry tree lists Peter about 1908. Find a Grave memorial 306500836 lists Peter Farinella, 1907-1962, buried with Josephine Citta Farinella. The identification of that grave with Josephine's brother is likely.",
       "birth_date": 1907,
       "death_date": "1962-10-27",
       "death_place": "Hempstead, Nassau County, New York"
     },
     {
       "id": "pierino-saracco",
-      "name": "Pierino Saracco (years unknown)",
-      "birth_name": "Pierino Saracco",
+      "name": "Peter Saracco (years unknown)",
+      "birth_name": "Peter Saracco",
       "married_names": [],
       "also_known_as": [
+        "Pierino",
         "Peter",
         "Pino"
       ],
@@ -1366,39 +1733,21 @@
       ],
       "sources": [
         "src-nana-call-2026-12-05",
-        "src-bwn-ep1-nana"
+        "src-bwn-ep1-nana",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Older brother of Giovanni, called Peter and Pino. Gloria Borgese said he emigrated to Argentina and had a cardboard-box factory. She did not say in one sentence that Pierino is the Argentina brother; that identification is likely."
-    },
-    {
-      "id": "ralph-1930",
-      "name": "Ralph (1930 census index)",
-      "birth_name": "Ralph",
-      "married_names": [],
-      "also_known_as": [],
-      "living": false,
-      "parents": [
-        "enrico-mariotti-1878",
-        "maria-della-costanza"
-      ],
-      "spouses": [],
-      "children": [],
-      "places": [
-        "Manhattan, New York"
-      ],
-      "sources": [
-        "src-1930-census-enrico-mariotti"
-      ],
-      "confidence": "likely",
-      "summary": "A name on the 1930 census index for Enrico Marriotti's household. Not treated as a proved second name for Raphael Mariotti."
+      "summary": "Brother of Giovanni Saracco, called Peter and Pierino. Nana placed him second among the five siblings. Earlier family stories said a brother emigrated to Argentina."
     },
     {
       "id": "raphael-mariotti-1911",
-      "name": "Raphael Mariotti (1911-1962)",
-      "birth_name": "Raphael Mariotti",
+      "name": "Ralph Mariotti (1911-1962)",
+      "birth_name": "Raffaello Mariotti",
       "married_names": [],
       "also_known_as": [
+        "Ralph Mariotti",
+        "Raphael Mariotti",
+        "Raffaello",
         "Pino"
       ],
       "living": false,
@@ -1409,28 +1758,35 @@
       "spouses": [],
       "children": [],
       "places": [
-        "Las Vegas"
+        "Italy",
+        "Las Vegas, Nevada",
+        "Long Island, New York"
       ],
       "sources": [
         "src-nana-call-2026-12-05",
         "src-bwn-ep1-nana",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-1962-ralph-mariotti-death",
+        "src-1929-ralph-mariotti-naturalization",
+        "src-1930-census-enrico-mariotti-image",
+        "src-nana-interview-2026-12-22"
       ],
-      "confidence": "family-story",
-      "summary": "Uncle of Gloria Borgese. Always called Pino. Dad's Ancestry tree gives birth November 10, 1911, and death November 14, 1962, Las Vegas. A 1930 census index name Ralph is not treated as proved to be Raphael.",
+      "confidence": "confirmed",
+      "summary": "Youngest of the four Mariotti children. Nana called him Raffaello and Pino. His 1962 Nevada death certificate uses Ralph Mariotti, born November 10, 1911, Italy, died November 14, 1962, Las Vegas, and names father Enrico Mariotti and mother Maria Della Costanza. Informant Mrs. John Saracco. Naturalized in 1929.",
       "birth_date": "1911-11-10",
+      "birth_place": "Italy",
       "death_date": "1962-11-14",
-      "death_place": "Las Vegas"
+      "death_place": "Las Vegas, Nevada"
     },
     {
       "id": "rosa-leone",
-      "name": "Rose Farrinella (b. about 1880)",
+      "name": "Rose Farrinella (b. about 1884)",
       "birth_name": "Rosa Leone",
       "married_names": [
         "Rose Farrinella"
       ],
       "also_known_as": [
-        "Rose Farrinella",
+        "Rosa Leone",
         "Rose"
       ],
       "living": false,
@@ -1439,26 +1795,30 @@
         "francesco-farinella"
       ],
       "children": [
-        "josephine-farinella-1904",
-        "francis-farinella",
-        "nympha-farinella",
-        "mary-farinella",
         "florence-farinella",
+        "josephine-farinella-1904",
+        "mary-farinella",
+        "peter-farinella-1907",
         "anthony-farinella",
-        "farinella-brother-1",
-        "farinella-brother-2"
+        "charlie-farinella",
+        "nympha-farinella",
+        "francis-farinella"
       ],
       "places": [
         "Italy",
-        "New York"
+        "New York",
+        "Manhattan, New York"
       ],
       "sources": [
         "src-1950-census-borgese",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-farinella-censuses-1910-1920",
+        "src-1940-census-rosa-leone",
+        "src-rosa-leone-naturalization-index"
       ],
       "confidence": "likely",
-      "summary": "Birth name Rosa Leone. The 1950 census lists Rose Farrinella, born in Italy, with Paul Borgese as her son-in-law. Dad's Ancestry tree names Rosa Leone as Josephine's mother. The 1950 census supports the mother-in-law link and the married form Farrinella. The other children are Gloria Borgese's list; it is not proved that Rose was the mother of each of them.",
-      "birth_date": "about 1880",
+      "summary": "Birth name Rosa Leone. The 1950 census lists Rose Farrinella. Harvested records include the 1910-1920 household censuses, the 1940 census as widowed head of household, and a naturalization index.",
+      "birth_date": "about 1884",
       "birth_place": "Italy"
     },
     {
@@ -1538,11 +1898,34 @@
       "summary": "Also spelled Rosalía and Rosalie. Married Mimmo Tubiolo. Thomas Borgese and Gloria Borgese were her godparents. Living: name and family links only."
     },
     {
+      "id": "rose-farinella-peter",
+      "name": "Rose Farinella",
+      "birth_name": "Rose Farinella",
+      "married_names": [],
+      "also_known_as": [
+        "Rose"
+      ],
+      "living": true,
+      "parents": [
+        "peter-farinella-1907"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "summary": "Daughter of Peter Farinella. Living: name and family links only."
+    },
+    {
       "id": "saracco-sister-oldest",
       "name": "Saracco sister (oldest, years unknown)",
       "birth_name": "Saracco sister",
       "married_names": [],
-      "also_known_as": [],
+      "also_known_as": [
+        "Margaret"
+      ],
       "living": false,
       "parents": [
         "angelo-saracco",
@@ -1556,17 +1939,42 @@
       ],
       "sources": [
         "src-nana-call-2026-12-05",
-        "src-bwn-ep1-nana"
+        "src-bwn-ep1-nana",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "summary": "Oldest Saracco sister. Given name not remembered. Gloria Borgese said she came to the United States before Giovanni, married, and later returned and built a house in the home town."
+      "summary": "Oldest Saracco sibling in Nana's December 22, 2026 estimate. Given name not confirmed. Nana wondered whether the name was Margaret and said she was not confident."
+    },
+    {
+      "id": "stephen-hugo-tontini",
+      "name": "Stephen Hugo Tontini",
+      "birth_name": "Stephen Hugo Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Steve"
+      ],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "likely",
+      "summary": "Likely linked to Ugo Stephen Tontini and Eside Margaret Vagnini Tontini in the December 23, 2026 research notes. Nana's family story calls Ugo's son Steve. Living: name and family links only."
     },
     {
       "id": "tersilla-mariotti",
-      "name": "Tersilla Mariotti (d. 1987)",
+      "name": "Tersilla Mariotti (1909-1987)",
       "birth_name": "Tersilla Mariotti",
       "married_names": [],
       "also_known_as": [
+        "Tessie Mariotti",
+        "Tessie",
         "Pina"
       ],
       "living": false,
@@ -1574,39 +1982,53 @@
         "enrico-mariotti-1878",
         "maria-della-costanza"
       ],
+      "spouses": [
+        "giovanni-alerot"
+      ],
+      "children": [],
+      "places": [
+        "Pesaro",
+        "New York"
+      ],
+      "sources": [
+        "src-nana-call-2026-12-05",
+        "src-bwn-ep1-nana",
+        "src-dad-ancestry-tree",
+        "src-1938-tersilla-naturalization",
+        "src-1934-tersilla-alerot-marriage",
+        "src-1930-census-enrico-mariotti-image",
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "confirmed",
+      "summary": "Third child of Enrico Mariotti and Maria Della Costanza. Nana called her Tersilla and Pina. Her 1938 declaration of intention uses Tessie Mariotti and gives birth January 5, 1909, Pesaro. The 1938 form still uses Mariotti, so the display name stays Mariotti. A 1934 marriage-license index names Tersilla, age 25, and the harvest identifies Giovanni Alerot as the groom. Dad's Ancestry tree gives death April 1987.",
+      "birth_date": "1909-01-05",
+      "birth_place": "Pesaro, Italy",
+      "death_date": "1987-04"
+    },
+    {
+      "id": "theresa-ronga-clutz",
+      "name": "Theresa Clutz",
+      "birth_name": "Theresa Ronga",
+      "married_names": [
+        "Theresa Clutz"
+      ],
+      "also_known_as": [
+        "Theresa Ronga Clutz"
+      ],
+      "living": true,
+      "parents": [
+        "danielle-ronga",
+        "dina-saracco"
+      ],
       "spouses": [],
       "children": [],
       "places": [],
       "sources": [
-        "src-nana-call-2026-12-05",
-        "src-bwn-ep1-nana",
-        "src-dad-ancestry-tree"
+        "src-nana-interview-2026-12-22",
+        "src-nana-tontini-2026-12-23"
       ],
       "confidence": "family-story",
-      "summary": "Aunt of Gloria Borgese. Always called Pina. Married name not remembered. Dad's Ancestry tree gives about 1909 and death April 1987. A 1930 census index name Tessie is not treated as proved to be Tersilla.",
-      "death_date": "1987-04"
-    },
-    {
-      "id": "tessie-1930",
-      "name": "Tessie (1930 census index)",
-      "birth_name": "Tessie",
-      "married_names": [],
-      "also_known_as": [],
-      "living": false,
-      "parents": [
-        "enrico-mariotti-1878",
-        "maria-della-costanza"
-      ],
-      "spouses": [],
-      "children": [],
-      "places": [
-        "Manhattan, New York"
-      ],
-      "sources": [
-        "src-1930-census-enrico-mariotti"
-      ],
-      "confidence": "likely",
-      "summary": "A name on the 1930 census index for Enrico Marriotti's household. Not treated as a proved second name for Tersilla Mariotti."
+      "summary": "Daughter of Claudina Saracco and Danielle Ronga. Living: name and family links only. On December 23, 2026, Nana confirmed Theresa Clutz from a Facebook photograph."
     },
     {
       "id": "thomas-borgese-1915",
@@ -1615,7 +2037,9 @@
       "married_names": [],
       "also_known_as": [],
       "living": false,
-      "parents": [],
+      "parents": [
+        "borgese-brother-of-paul"
+      ],
       "spouses": [
         "rosalia-borgese-hackensack"
       ],
@@ -1632,10 +2056,11 @@
         "src-1972-thomas-borgese-obit-record",
         "src-1972-thomas-borgese-obit-star-ledger",
         "src-1972-dicamillo-borgese-engagement",
-        "src-findagrave-thomas-borgese-1972"
+        "src-findagrave-thomas-borgese-1972",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "likely",
-      "summary": "A different Thomas Borgese from Thomas Borgese (1929-2005). Born February 25, 1915, Palermo, died October 1972. The Record and The Star-Ledger of October 12, 1972, say he lived at 779 Summit Ave., Hackensack; that he was the widower of Rosalia; that he was the father of Joseph and Peter Borgese; and that he was the son of Mrs. Anna Borgese, then living. Funeral Saturday, October 14, 1972, from J. Rocciola Funeral Home; Mass at Holy Trinity R.C. Church; interment St. Joseph's Cemetery. The August 11, 1972 engagement notice also names him as the father of Peter Anthony Borgese and names the late Mrs. Rosalia Borgese. Find a Grave memorial 273883746 is a possible match with no photo; it lists death on 6 October 1972 in Palermo and burial at Saint Joseph's Cemetery, Hackensack. That memorial still needs verification. Link to our family is unproven. He is not the father of Thomas Borgese (1929-2005).",
+      "summary": "A different Thomas Borgese from Thomas Borgese (1929-2005). Born February 25, 1915, Palermo, died October 1972, Hackensack. The 1972 notices name him as widower of Rosalia and father of Joseph and Peter. Nana said he was Paolo Borgese's nephew, the son of a brother of Paolo who was not Giovanni, and that he had a food importing or exporting business. The harvested World War II draft card labeled Thomas Borgese is the 1929 card and is not this man's record.",
       "birth_date": "1915-02-25",
       "birth_place": "Palermo, Italy",
       "death_date": "1972-10",
@@ -1699,6 +2124,7 @@
       "children": [
         "giovanni-borgese-1886",
         "paul-borgese-1895",
+        "borgese-brother-of-paul",
         "paul-sibling-unknown"
       ],
       "places": [
@@ -1712,6 +2138,68 @@
       "confidence": "confirmed",
       "summary": "Father of Paul Borgese, named on the 1921 arrival list and the 1927 marriage record. Also named as father of Giovanni on the 1886 Misilmeri birth act. Years of his own birth and death are not in the notes.",
       "birth_place": "Misilmeri, Palermo, Italy"
+    },
+    {
+      "id": "ugo-stephen-tontini-1919",
+      "name": "Ugo Stephen Tontini (1919-2008)",
+      "birth_name": "Ugo Stephen Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Ugo Tontina"
+      ],
+      "living": false,
+      "parents": [
+        "giuseppe-tontini-1890"
+      ],
+      "spouses": [
+        "eside-margaret-vagnini-1919"
+      ],
+      "children": [
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "places": [
+        "Derby, Connecticut"
+      ],
+      "sources": [
+        "src-ssdi-ugo-tontini",
+        "src-findagrave-eside-tontini",
+        "src-derby-marriage-ugo-eside-1940",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Sorted By Name Social Security Death Master File extract, accessed December 23, 2026, gives Ugo Stephen Tontini, born 28 September 1919, died 15 April 2008, last residence Derby, Connecticut.\n\nConfirmed: the Connecticut marriage index lists Ugo Tontina and Eside Vagnini, married 10 June 1940 in Derby, Connecticut. Source: https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743. The index spelling is Tontina. This is an index entry, not the certificate.\n\nConfirmed: Find a Grave memorial 233336716 for Eside Margaret Vagnini Tontini lists spouse Ugo Stephen Tontini (1919-2008), married 1940. Source: https://www.findagrave.com/memorial/233336716/eside_margaret-tontini, accessed December 23, 2026.\n\nFamily story, December 23, 2026: Nana said Ugo was a son of Giuseppe, and that Ugo had Joseph, Steve, and a daughter Francis. The records cited above do not name Ugo's parents. Joseph P. Tontini and Stephen Hugo Tontini are linked as likely children. Francis is linked from the family story only.",
+      "birth_date": "1919-09-28",
+      "death_date": "2008-04-15",
+      "death_place": "Derby, Connecticut"
+    },
+    {
+      "id": "walter-p-tontini-1915",
+      "name": "Walter P. Tontini (1915-1992)",
+      "birth_name": "Walter P. Tontini",
+      "married_names": [],
+      "also_known_as": [],
+      "living": false,
+      "parents": [
+        "giuseppe-tontini-1890"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [
+        "Italy",
+        "Derby, Connecticut"
+      ],
+      "sources": [
+        "src-ssdi-walter-tontini",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Sorted By Name extract, accessed December 23, 2026, gives Walter P. Tontini, born 8 December 1915 in Italy, died November 1992, last residence Derby, Connecticut. Source: https://sortedbyname.com/letter_t/tontini/index_2.html.\n\nConfirmed: the Social Security application names his father as JOSEPH TONTINI. Joseph is the American form of Giuseppe Tontini used on that application.\n\nLikely, unconfirmed spelling: the same application extract names his mother as IDA SONQEN. That spelling comes from the extract. Her maiden name is not confirmed, and no separate person page uses that spelling as a proved name.\n\nFamily story, December 23, 2026: Nana named Walter as a son of Giuseppe, alongside Ugo.",
+      "birth_date": "1915-12-08",
+      "birth_place": "Italy",
+      "death_date": "1992-11",
+      "death_place": "Derby, Connecticut"
     }
   ],
   "sources": [
@@ -1771,6 +2259,18 @@
       "summary": "Giovanni Borgese, age 26, single, residence Misilmeri, ship San Giorgio from Palermo. Father Tommaso Borgese. Cousin Giovanni Pisa. The image was not opened."
     },
     {
+      "id": "src-1915-enrico-canada-border",
+      "title": "Enrico Mariotti Canada border crossing, 1915",
+      "type": "manifest",
+      "date_covered": 1915,
+      "url": "",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested Ancestry scan of Enrico Mariotti's 1915 Canada border crossing."
+    },
+    {
       "id": "src-1921-enrico-declaration",
       "title": "Enrico Mariotti declaration of intention, 1921, certificate 265029",
       "type": "civil-record",
@@ -1813,6 +2313,19 @@
       "summary": "FamilySearch JNVJ-8QQ, image 916. Elisa, 15, residence Pesaro, father Enrico. On the line above is Maria Della Costanza. The relative left behind is the grandmother, Lucia Della Costanza of Pesaro. Also on the list, in an uncertain reading: Mariotti Versilia and Rafaela."
     },
     {
+      "id": "src-1925-census-enrico-mariotti",
+      "title": "1925 New York State census, Enrico Mariotti household",
+      "type": "census",
+      "date_covered": 1925,
+      "url": "",
+      "people": [
+        "enrico-mariotti-1878",
+        "maria-della-costanza"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested Ancestry scan of the 1925 New York State census for Enrico Mariotti."
+    },
+    {
       "id": "src-1925-saracco-mariotti-marriage",
       "title": "New York City marriage index, August 30, 1925, Manhattan, certificate 22020",
       "type": "civil-record",
@@ -1830,6 +2343,31 @@
       "summary": "Index only. Elisa, 18, born Pesaro, parents Enrico and Maria Della Costanza. Giovanni Saracco, 22, born Castelnuovo Belbo, parents Angelo and Palmarina Soave. The certificate image was not available."
     },
     {
+      "id": "src-1925-saracco-mariotti-marriage-license",
+      "title": "New York City marriage license, Giovanni Saracco and Elisa Mariotti, 1925",
+      "type": "civil-record",
+      "date_covered": 1925,
+      "url": "",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested two-page 1925 marriage license for Elisa Mariotti and Giovanni Saracco."
+    },
+    {
+      "id": "src-1927-giovanni-saracco-manifest",
+      "title": "Giovanni Saracco Ellis Island manifest, 1927",
+      "type": "manifest",
+      "date_covered": 1927,
+      "url": "",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested 1927 Ellis Island passenger manifest for Giovanni Saracco."
+    },
+    {
       "id": "src-1927-paul-josephine-marriage",
       "title": "New York City marriage certificate index, April 24, 1927, Manhattan, certificate 10984",
       "type": "civil-record",
@@ -1845,6 +2383,18 @@
       "summary": "Paolo Borgese, age 31, of Miselmeri, parents Tommaso Borgese and Angela Portanova. Bride Giuseppina Farinella, age 33, born about 1894 in New York City. The age on this index conflicts with the January 18, 1904 birth date on the 1938 petition. Both stay."
     },
     {
+      "id": "src-1929-ralph-mariotti-naturalization",
+      "title": "Ralph Mariotti naturalization, 1929",
+      "type": "civil-record",
+      "date_covered": 1929,
+      "url": "",
+      "people": [
+        "raphael-mariotti-1911"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested Ancestry scans of Ralph Mariotti's 1929 naturalization papers and index card."
+    },
+    {
       "id": "src-1930-census-enrico-mariotti",
       "title": "1930 U.S. census index, Manhattan, Enrico Marriotti household",
       "type": "census",
@@ -1852,11 +2402,28 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:X4K6-6R7",
       "people": [
         "enrico-mariotti-1878",
-        "tessie-1930",
-        "ralph-1930"
+        "tersilla-mariotti",
+        "raphael-mariotti-1911"
       ],
       "confidence": "likely",
-      "summary": "Index only. Enrico 51; Ralph 19; Tessie 21; a garbled given name read as Goietto, 26. These index names are not treated as proved second names for Tersilla or Raphael."
+      "summary": "Index names included Ralph and Tessie. The harvested 1930 census image and later vital records identify those names with Raphael and Tersilla."
+    },
+    {
+      "id": "src-1930-census-enrico-mariotti-image",
+      "title": "1930 U.S. census, Manhattan, Enrico Mariotti household",
+      "type": "census",
+      "date_covered": 1930,
+      "url": "",
+      "people": [
+        "enrico-mariotti-1878",
+        "maria-della-costanza",
+        "guido-mariotti-1904",
+        "elisa-mariotti-1907",
+        "tersilla-mariotti",
+        "raphael-mariotti-1911"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested 1930 census image of the Enrico Mariotti household in Manhattan. The earlier index names Tessie and Ralph match Tersilla and Raphael."
     },
     {
       "id": "src-1934-elisa-return-trips",
@@ -1869,6 +2436,19 @@
       ],
       "confidence": "likely",
       "summary": "Index lines for return trips on the Rex (https://www.familysearch.org/ark:/61903/1:1:24JC-43C) and the Conte di Savoia. These are later crossings, not the 1922 arrival."
+    },
+    {
+      "id": "src-1934-tersilla-alerot-marriage",
+      "title": "New York City marriage license index, Tersilla Mariotti, 1934",
+      "type": "civil-record",
+      "date_covered": 1934,
+      "url": "",
+      "people": [
+        "tersilla-mariotti",
+        "giovanni-alerot"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested 1934 marriage-license index page. The bride line reads Tersilla, age 25. Dad's Ancestry harvest identifies the groom as Giovanni Alerot."
     },
     {
       "id": "src-1937-john-saracco-naturalization-index",
@@ -1899,6 +2479,30 @@
       "summary": "FamilySearch 7QDK-TMN2, film M1972, image 418. The petition says Paul Borgese was born in Misilmeri on December 15, 1895; that he married Josephine on April 24, 1927; that she was born in New York on January 18, 1904; that their son Thomas was born January 21, 1929; and that he arrived at New York on February 3, 1921, on the ship Sofia, as Paolo Borgese. Witness Anthony Farinella. Certificate 318254. A machine transcript of the same image misreads some words."
     },
     {
+      "id": "src-1938-tersilla-naturalization",
+      "title": "Tessie Mariotti declaration of intention, January 31, 1938",
+      "type": "civil-record",
+      "date_covered": "1938-01-31",
+      "url": "",
+      "people": [
+        "tersilla-mariotti"
+      ],
+      "confidence": "confirmed",
+      "summary": "Declaration of intention of Tessie Mariotti, born Pesaro, Italy, January 5, 1909. The form is dated January 31, 1938. This record confirms Tessie as Tersilla."
+    },
+    {
+      "id": "src-1939-enrico-mariotti-burial",
+      "title": "Enrico Mariotti burial, St. Charles Cemetery, Pinelawn, May 15, 1939",
+      "type": "civil-record",
+      "date_covered": "1939-05-15",
+      "url": "https://www.ancestry.com/search/collections/61778/records/2480876",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "confidence": "confirmed",
+      "summary": "Dad's Ancestry profile records burial on May 15, 1939, at St. Charles Cemetery, Pinelawn, New York, citing the New York City death index."
+    },
+    {
       "id": "src-1940-census-borgese",
       "title": "1940 U.S. census, Manhattan, enumeration district 31-686, sheet 62A",
       "type": "census",
@@ -1911,6 +2515,18 @@
       ],
       "confidence": "confirmed",
       "summary": "Paul age 42, Josephine age 36, Thomas age 11, in the same house since 1935. Census ages imply later birth years than the dated records. The dated records stay."
+    },
+    {
+      "id": "src-1940-census-rosa-leone",
+      "title": "1940 U.S. census, Rosa Leone, Manhattan",
+      "type": "census",
+      "date_covered": 1940,
+      "url": "",
+      "people": [
+        "rosa-leone"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested 1940 census scan listing Rosa Leone as widowed head of household in New York."
     },
     {
       "id": "src-1940-census-saracco",
@@ -2004,6 +2620,45 @@
       "summary": "Candidate clipping only. The photograph of this notice is posted on Find a Grave memorial 109317715. The clipping is headed \"Carlo Mirto, Retired Barber,\" from the Poughkeepsie New Yorker, Saturday, November 14, 1959.\n\nThe notice says Carlo (Charles) Mirto died at 71 at his home after a brief illness, after operating barber shops for 54 years, including the Columbia barbershop. It gives a birth in Italy on March 7, 1888. The stone and the memorial say 1889. Both readings stay. Survivors named include his wife and children. Funeral at Torsone Memorial Funeral Home, requiem at Holy Trinity church, burial in St. Peter's Cemetery.\n\nThis clipping belongs to the candidate memorial. It is not confirmed as the cousin Carlo Mirto named on Paolo Borgese's 1921 passenger list. Our Carlo's canonical name and dates stay unchanged."
     },
     {
+      "id": "src-1959-maria-mariotti-death-index",
+      "title": "New York City death index, 1959, Marie Mariotti, Queens, certificate 4399",
+      "type": "civil-record",
+      "date_covered": "1959-04-10",
+      "url": "",
+      "people": [
+        "maria-della-costanza"
+      ],
+      "confidence": "confirmed",
+      "summary": "The 1959 New York City death index lists MARIOTTI MARIE, age 75, died April 10, Queens, certificate 4399. The married surname Mariotti is on the index."
+    },
+    {
+      "id": "src-1961-paolo-passenger-list",
+      "title": "Paolo Borgese New York passenger list, 1961",
+      "type": "manifest",
+      "date_covered": 1961,
+      "url": "",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested 1961 New York passenger list for Paolo Borgese."
+    },
+    {
+      "id": "src-1962-ralph-mariotti-death",
+      "title": "Nevada certificate of death, Ralph Mariotti, November 14, 1962, Las Vegas",
+      "type": "civil-record",
+      "date_covered": "1962-11-14",
+      "url": "",
+      "people": [
+        "raphael-mariotti-1911",
+        "enrico-mariotti-1878",
+        "maria-della-costanza",
+        "elisa-mariotti-1907"
+      ],
+      "confidence": "confirmed",
+      "summary": "Nevada death certificate: Ralph Mariotti, born November 10, 1911, Italy, died November 14, 1962, Las Vegas. Father Enrico Mariotti. Mother's maiden name Maria Della Costanza. Informant Mrs. John Saracco. Burial or cremation listed as November 17, 1962, Long Island, New York."
+    },
+    {
       "id": "src-1969-john-saracco-obit",
       "title": "Daily News, New York, July 24, 1969, page 69, death notice of John Saracco",
       "type": "obituary",
@@ -2060,6 +2715,30 @@
       ],
       "confidence": "confirmed",
       "summary": "Confirmed death notice. The Star-Ledger (Newark, NJ), Thursday, October 12, 1972, page 56. The same notice also ran October 13, page 64.\n\nThe clipping names Thomas Borgese of 779 Summit, the late Rosalia, loving father of Joseph and Peter Borgese, devoted son of Mrs. Anna Borgese. Funeral from the J. Rocciola Funeral Home, 119 Essex St., Hackensack, on Saturday, Oct. 14, at 8:30 A.M. Burial Mass Holy Trinity R.C. Church, 9:30 A.M. Interment St. Joseph's Cemetery. Visiting hours Thursday 7-10 P.M., Friday 2-4 and 7-10 P.M.\n\nThis notice agrees with The Record of the same date. Joseph Borgese and Peter Borgese are living relatives and appear here as names only."
+    },
+    {
+      "id": "src-1979-paolo-nj-death-index",
+      "title": "New Jersey death index, Paul Borgese, January 9, 1979",
+      "type": "civil-record",
+      "date_covered": "1979-01-09",
+      "url": "",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "confidence": "confirmed",
+      "summary": "New Jersey Index of Deaths for 1979 lists BORGESE, PAUL, certificate 02381, died 01/09/79, age 83."
+    },
+    {
+      "id": "src-1993-josephine-nj-death-index",
+      "title": "New Jersey death index, Josephine Farinella Borgese, February 1993",
+      "type": "civil-record",
+      "date_covered": "1993-02",
+      "url": "",
+      "people": [
+        "josephine-farinella-1904"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested New Jersey death index entry for Josephine Farinella Borgese, February 1993, Hackensack."
     },
     {
       "id": "src-2005-thomas-borgese-obit",
@@ -2135,11 +2814,10 @@
       "url": "https://youtu.be/CMMEK5L47no",
       "people": [
         "gloria-borgese",
-        "auntie-madeline",
         "jesse"
       ],
       "confidence": "family-story",
-      "summary": "YouTube episode 2. [Auntie Madeline](https://youtu.be/CMMEK5L47no?t=4025). Living relatives are names only."
+      "summary": "YouTube episode 2. [A conversation that once mentioned Auntie Madeline](https://youtu.be/CMMEK5L47no?t=4025). Nana later said Auntie Madeline is unrelated to this tree. Living relatives are names only."
     },
     {
       "id": "src-bwn-ep3-nana",
@@ -2291,6 +2969,19 @@
       "summary": "The family called Elisa Noni. This is a family story, not a record."
     },
     {
+      "id": "src-derby-marriage-ugo-eside-1940",
+      "title": "Connecticut marriage index, Ugo Tontina and Eside Vagnini, Derby, 10 June 1940",
+      "type": "civil-record",
+      "date_covered": "1940-06-10",
+      "url": "https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743",
+      "people": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Connecticut Index of Marriages, 1897-2001, as published on Open Public Records and accessed December 23, 2026. The index lists groom Ugo Tontina and bride Eside Vagnini, married 10 June 1940 in Derby, Connecticut. The index spelling is Tontina. This is an index entry, not the marriage certificate."
+    },
+    {
       "id": "src-dna-match-leads",
       "title": "DNA match leads listed for a family call, December 10, 2026",
       "type": "dna-match",
@@ -2304,6 +2995,20 @@
       ],
       "confidence": "likely",
       "summary": "Match names and research questions only. Kit numbers and centimorgan counts stay out of this public layer. No one was contacted."
+    },
+    {
+      "id": "src-farinella-censuses-1910-1920",
+      "title": "Frank Farinella household censuses, 1910, 1915, and 1920, Manhattan",
+      "type": "census",
+      "date_covered": "1910/1920",
+      "url": "",
+      "people": [
+        "francesco-farinella",
+        "rosa-leone",
+        "josephine-farinella-1904"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested census scans for the Frank Farinella and Rosa Leone household, including Josephine."
     },
     {
       "id": "src-findagrave-anthony-farinella-1951",
@@ -2340,6 +3045,19 @@
       ],
       "confidence": "likely",
       "summary": "Memorial 177758544, opened. Birth unknown. Find a Grave shows death 23 July 1986 and burial at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No grave photo. The memorial says the death date is the interment date. A plot search returned only Delia Mariotti and Guido Mariotti in that grave. The burial record itself is likely. Nothing on the memorial says how Delia was related to Guido Mariotti. That relationship is unknown."
+    },
+    {
+      "id": "src-findagrave-eside-tontini",
+      "title": "Find a Grave memorial 233336716, Eside Margaret Vagnini Tontini, accessed December 23, 2026",
+      "type": "gravestone",
+      "date_covered": "2004-12-15",
+      "url": "https://www.findagrave.com/memorial/233336716/eside_margaret-tontini",
+      "people": [
+        "eside-margaret-vagnini-1919",
+        "ugo-stephen-tontini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Find a Grave memorial 233336716, accessed December 23, 2026. Eside Margaret Vagnini Tontini, born 3 October 1919, died 15 December 2004 in Derby, New Haven County, Connecticut, buried at Mount Saint Peter Cemetery, Derby, plot Sec J3. The memorial lists spouse Ugo Stephen Tontini (1919-2008), married 1940."
     },
     {
       "id": "src-findagrave-guido-mariotti-1990",
@@ -2441,6 +3159,18 @@
       "summary": "Thirty-five photographs from the cemetery in Castelnuovo Belbo. No stone in this set names Saracco, Palmarina, Ronga, Pasqualina, Dina, or Pierino. Soave stones are possible natal-family leads only. None is proven to be our family."
     },
     {
+      "id": "src-giovanni-alerot-naturalization",
+      "title": "Giovanni Alerot naturalization papers",
+      "type": "civil-record",
+      "date_covered": "1930s",
+      "url": "",
+      "people": [
+        "giovanni-alerot"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested Ancestry scan of Giovanni Alerot's naturalization papers, page 2."
+    },
+    {
       "id": "src-giuseppe-verdi-ship-history",
       "title": "History of the steamship Giuseppe Verdi",
       "type": "newspaper",
@@ -2471,6 +3201,20 @@
       "summary": "Search log so the same sweeps are not repeated. On 20 December 2026, Find a Grave sweep 2 covered Farinella, Leone, Della Costanza, Portanova, Mirto, and Cherry, plus the saved Mariotti and Saracco dumps. No confirmed matches turned up outside the two Farinella candidates, Anthony Farinella and Peter Farinella. The Carlo Mirto memorial remains a candidate only.\n\nThe same day, a BillionGraves browser sweep covered Borgese, Saracco, Mariotti, Farinella, Della Costanza, Soave, Portanova, and Mirto, and Saint Charles Resurrection Cemetery in Farmingdale, New York. That cemetery index is only about 1 percent indexed, with 2,724 records. The sweep found zero clear matches.\n\nOn 21 December 2026 the candidate memorials with photos were opened again and the stone photographs were read. John Saracco's stone and the 1969 Daily News notice confirm memorial 253760675. Thomas A. Borgese's stone was read; the January 11 versus January 21 birth-day conflict stays. Carlo Mirto, Anthony Farinella, Peter Farinella, and the shared Farinella stones remain candidates that still need verification. Thomas Borgese (1915-1972), Guido Mariotti, and Delia Mariotti still have no grave photo."
     },
     {
+      "id": "src-harvest-ancestry-scans-2026-12-22",
+      "title": "Ancestry harvest scans added December 22, 2026",
+      "type": "family-tree",
+      "date_covered": "2026-12-22",
+      "url": "https://www.ancestry.com/family-tree/tree/173495800/listofallpeople",
+      "people": [
+        "paul-borgese-1895",
+        "enrico-mariotti-1878",
+        "giovanni-saracco-1903"
+      ],
+      "confidence": "confirmed",
+      "summary": "Inventory of confirmed Ancestry scans harvested for tree 173495800. Unverified hints stay off confirmed biographies."
+    },
+    {
       "id": "src-joan-facebook-cousin-lead",
       "title": "Facebook cousin lead reported by Joan Ripple, December 20, 2026",
       "type": "facebook",
@@ -2485,6 +3229,18 @@
       ],
       "confidence": "family-story",
       "summary": "Joan Ripple said a Facebook profile is her father's first cousins. The profile is for Anna Borgese, who lives in and is from Misilmeri. Being Facebook friends does not prove the family link. Living people's profile URLs and personal details are not copied here."
+    },
+    {
+      "id": "src-kessler-giuseppe-birth-date",
+      "title": "Lisa Kessler Ancestry tree birth date for Giuseppe Tontini, noted December 22-23, 2026",
+      "type": "family-tree",
+      "date_covered": "2026-12-23",
+      "url": "",
+      "people": [
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "likely",
+      "summary": "Lisa Kessler's public Ancestry tree, already logged with the 26 cM DNA match, lists Giuseppe Tontini born 4 July 1890 in Pesaro/Fano, Marche, later of Derby, Connecticut. The tree stops at Giuseppe with unknown parents. The birth date matches the Social Security Death Master File extract. The birth place remains a tree statement until a civil birth act is opened. No public tree URL was recorded in the notes."
     },
     {
       "id": "src-mbl-thomas-borgese",
@@ -2563,6 +3319,50 @@
       "summary": "Names added after the call: Rosalía's mother, maiden name Borgese, married name Ocello; husband Giuseppe Ocello. Rosalía, maiden name Ocello, married name Tubiolo; husband Mimmo."
     },
     {
+      "id": "src-nana-interview-2026-12-22",
+      "title": "Nana interview with Dante Borgese, December 22, 2026",
+      "type": "interview",
+      "date_covered": "2026-12-22",
+      "url": "",
+      "people": [
+        "gloria-borgese",
+        "paul-borgese-1895",
+        "thomas-borgese-1915",
+        "elisa-mariotti-1907",
+        "guido-mariotti-1904",
+        "tersilla-mariotti",
+        "raphael-mariotti-1911",
+        "lucia-cherry",
+        "maria-della-costanza",
+        "giovanni-saracco-1903",
+        "pasqualina-saracco",
+        "dina-saracco",
+        "josephine-farinella-1904"
+      ],
+      "confidence": "family-story",
+      "summary": "In-person oral history recorded by Dante Borgese with Gloria Borgese on December 22, 2026. Family stories stay marked as family story unless a record corroborates them."
+    },
+    {
+      "id": "src-nana-tontini-2026-12-23",
+      "title": "Nana oral history on the Tontini cousins, relayed by Dante Borgese, December 23, 2026",
+      "type": "interview",
+      "date_covered": "2026-12-23",
+      "url": "",
+      "people": [
+        "gloria-borgese",
+        "giuseppe-tontini-1890",
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919",
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini",
+        "montreal-tontini-cousin",
+        "theresa-ronga-clutz"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story relayed by Dante Borgese from Nana, Gloria Borgese, on December 23, 2026. Nana said Giuseppe had sons Ugo and Walter, and that Ugo had Joseph, Steve, and a daughter Francis. She said she receives Christmas cards from Joseph and Francis. She also said a female first cousin of Enrico Mariotti and Giuseppe Tontini lived in Montreal with two sons, that Nana lost touch, and that the Connecticut Tontinis kept contact. The cousin's name was not given. On the same day, Nana confirmed Theresa Clutz from a Facebook photograph. These statements stay family story unless a record corroborates them."
+    },
+    {
       "id": "src-numident-thomas-borgese",
       "title": "Social Security NUMIDENT for Thomas Anthony Borgese",
       "type": "civil-record",
@@ -2577,6 +3377,30 @@
       "summary": "Birth in New York City in January 1929. Both the 11th and the 21st appear in the transcriptions. Death June 8, 2005. Parents Paul Borgese and Josephine Farinella. Army service 25 April 1951 to 2 February 1952 is on the sortedbyname transcription: https://sortedbyname.com/letter_b/borgese/index_7.html"
     },
     {
+      "id": "src-paul-j-regents-clipping",
+      "title": "Queens Regents Scholarship listing naming Paul J. Borgese as an alternate",
+      "type": "newspaper",
+      "date_covered": "undated",
+      "url": "",
+      "people": [
+        "paul-borgese"
+      ],
+      "confidence": "confirmed",
+      "summary": "Newspaper clipping listing Paul J. Borgese as an alternate. Living person: name only on the archive pages."
+    },
+    {
+      "id": "src-rosa-leone-naturalization-index",
+      "title": "Rosa Leone NYC naturalization petition index",
+      "type": "civil-record",
+      "date_covered": "undated",
+      "url": "",
+      "people": [
+        "rosa-leone"
+      ],
+      "confidence": "confirmed",
+      "summary": "Harvested NYC index to naturalization petitions for Rosa Leone."
+    },
+    {
       "id": "src-ssdi-elisa-saracco",
       "title": "Social Security Death Index, Elise Saracco",
       "type": "civil-record",
@@ -2589,6 +3413,18 @@
       "summary": "Born May 31, 1907, died August 28, 2010, Barnstable, Massachusetts. The Falmouth Enterprise issue date is August 31, 2010. Both dates stay: death day and publication day."
     },
     {
+      "id": "src-ssdi-giuseppe-tontini",
+      "title": "Social Security Death Master File extract for Giuseppe Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "1979-08",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_1.html",
+      "people": [
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract of the Social Security Death Master File, accessed December 23, 2026. The extract lists Giuseppe Tontini, born 4 July 1890, died August 1979, last residence Derby, Connecticut. The Social Security number is kept out of this public archive. The same birth date appears on Lisa Kessler's Ancestry tree for Giuseppe Tontini of Pesaro/Fano and Derby, Connecticut. That tree is a separate source and does not, by itself, prove the birth place."
+    },
+    {
       "id": "src-ssdi-paul-borgese",
       "title": "Social Security Death Index, Paul Borgese",
       "type": "civil-record",
@@ -2599,9 +3435,71 @@
       ],
       "confidence": "confirmed",
       "summary": "Born December 15, 1895, died January 1979, last residence zip 07601, Hackensack, New Jersey. The day of death is not given. The index does not name a wife or son. A sortedbyname.com transcription of the Death Master File gives the same birth and death month: https://sortedbyname.com/letter_b/borgese/index_6.html"
+    },
+    {
+      "id": "src-ssdi-ugo-tontini",
+      "title": "Social Security Death Master File extract for Ugo Stephen Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "2008-04-15",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_2.html",
+      "people": [
+        "ugo-stephen-tontini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract of the Social Security Death Master File, accessed December 23, 2026. Ugo Stephen Tontini was born 28 September 1919 and died 15 April 2008, last residence Derby, Connecticut. This extract, as recorded in the December 23 research notes, does not name his parents."
+    },
+    {
+      "id": "src-ssdi-walter-tontini",
+      "title": "Social Security Death Master File and application extract for Walter P. Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "1992-11",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_2.html",
+      "people": [
+        "walter-p-tontini-1915",
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract, accessed December 23, 2026. Walter P. Tontini was born 8 December 1915 in Italy and died November 1992, last residence Derby, Connecticut. The Social Security application names his father as JOSEPH TONTINI and his mother as IDA SONQEN. The mother's spelling is taken from the extract and is not confirmed as her maiden name."
+    },
+    {
+      "id": "src-wwii-draft-john-saracco",
+      "title": "World War II draft card, John Saracco",
+      "type": "civil-record",
+      "date_covered": 1942,
+      "url": "",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907"
+      ],
+      "confidence": "confirmed",
+      "summary": "Draft card for John Saracco, born June 4, 1903, Italy. The person who will always know his address is Elsie Saracco."
+    },
+    {
+      "id": "src-wwii-draft-thomas-borgese-1929",
+      "title": "World War II draft card, Thomas A. Borgese, born January 21, 1929",
+      "type": "civil-record",
+      "date_covered": 1942,
+      "url": "",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "confidence": "confirmed",
+      "summary": "Draft card for Thomas A. Borgese, born January 21, 1929, New York City. This card belongs to Thomas Borgese (1929-2005), not Thomas Borgese (1915-1972)."
     }
   ],
   "stories": [
+    {
+      "id": "story-auntie-madeline-unrelated",
+      "title": "Auntie Madeline is not on this tree",
+      "people": [
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said Auntie Madeline was the aunt of Dante's mother and is unrelated to the Borgese, Saracco, and Mariotti tree."
+    },
     {
       "id": "story-castelnuovo-italy-stay",
       "title": "The family stay in Castelnuovo Belbo",
@@ -2651,6 +3549,20 @@
       "body": "Elisa's 2010 obituary says she was stranded five hours in a subway during the November 1965 blackout, pulled out through a manhole, and hitchhiked home. Nana told the same story on camera: [blackout](https://youtu.be/-fDU4qgpLS4?t=343)."
     },
     {
+      "id": "story-enrico-sister-land",
+      "title": "Enrico Mariotti's sister and the Pesaro land",
+      "people": [
+        "enrico-mariotti-1878",
+        "enrico-mariotti-sister",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said Enrico's parents lived outside Pesaro and left the land to his sister, who had married the neighbor's son. Enrico was unhappy about being cut out, and later forgave them."
+    },
+    {
       "id": "story-epiphany-gifts",
       "title": "Christmas tree kept until Epiphany",
       "people": [
@@ -2662,6 +3574,23 @@
       ],
       "confidence": "family-story",
       "body": "Nana said the tree stayed up until January 6, Epiphany, and that when her mother was a little girl presents were given on January 6, not Christmas Day. [Epiphany](https://youtu.be/YDgsYOMEG3g?t=544)."
+    },
+    {
+      "id": "story-farinella-eight-siblings",
+      "title": "Josephine Farinella's eight siblings",
+      "people": [
+        "josephine-farinella-1904",
+        "peter-farinella-1907",
+        "charlie-farinella",
+        "anthony-farinella",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22",
+        "src-dad-ancestry-tree"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said Josephine was one of eight siblings, five girls and three boys. She named Peter, with a daughter Rose and a son Frank, and said another brother may have been Charlie."
     },
     {
       "id": "story-giovanni-called-john",
@@ -2709,8 +3638,37 @@
       "body": "Nana said Tom's family followed the southern Italian naming order. Josephine offered to give up the tradition if the baby were named after a child named Joanne who had died young. The compromise name was Joan. [Naming tradition](https://youtu.be/-fDU4qgpLS4?t=2393). [Joan](https://youtu.be/-fDU4qgpLS4?t=2489)."
     },
     {
+      "id": "story-linda-doll-name",
+      "title": "The doll named Linda",
+      "people": [
+        "pasqualina-saracco",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said that while playing dolls she named her doll Linda. Years later, Pasqualina's daughter Anna named a baby sister Linda after that favorite name. Living relatives are named only."
+    },
+    {
+      "id": "story-lucia-ceri-marriage",
+      "title": "Lucia Ceri and the Della Costanza marriage",
+      "people": [
+        "lucia-cherry",
+        "della-costanza-husband",
+        "maria-della-costanza",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22",
+        "src-1922-verdi-mariotti"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said Maria's mother was Lucia Ceri, pronounced Cherry, and that Lucia married a poor man surnamed Della Costanza. The 1922 passenger list names Lucia Della Costanza of Pesaro. Nana thinks a cleric the family met was likely Lucia Ceri's brother."
+    },
+    {
       "id": "story-lucia-cherry-disowned",
-      "title": "Lucia Cherry disowned for marrying a poor man",
+      "title": "Lucia Ceri disowned for marrying a poor man",
       "people": [
         "lucia-cherry",
         "della-costanza-husband",
@@ -2719,10 +3677,11 @@
       ],
       "sources": [
         "src-nana-call-2026-12-05",
-        "src-bwn-ep1-nana"
+        "src-bwn-ep1-nana",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "family-story",
-      "body": "Nana said Lucia was born into a wealthy family, was educated, and was disowned because she married a poor man. Nana assumed, and said she did not know for sure, that he worked on the estate. Lucia then worked as a governess. Quote from the December 5 call: \"And then she was disowned by the family because she married a poor man.\""
+      "body": "Nana said Lucia Ceri was born into a wealthy family, was educated, and was disowned because she married a poor man surnamed Della Costanza. Quote from the December 5 call: \"And then she was disowned by the family because she married a poor man.\""
     },
     {
       "id": "story-mariotti-estate-and-crossings",
@@ -2740,6 +3699,50 @@
       ],
       "confidence": "family-story",
       "body": "Nana said Enrico would have inherited the family land and did not, because he wanted to emigrate. His parents left the estate to his sister, who married the son of the adjoining land. Enrico came to the United States alone, later took his oldest son, and later brought the rest of the family. Nana said he made up with his parents before the final departure."
+    },
+    {
+      "id": "story-mariotti-four-children",
+      "title": "The four Mariotti children",
+      "people": [
+        "guido-mariotti-1904",
+        "elisa-mariotti-1907",
+        "tersilla-mariotti",
+        "raphael-mariotti-1911",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "On December 22, 2026, Nana said Elisa had two brothers and one sister, in birth order Guido, Elisa, Tersilla, and Raffaello. Census and vital records later support the same four children under the names Guido, Elisa, Tessie or Tersilla, and Ralph."
+    },
+    {
+      "id": "story-montreal-tontini-cousin",
+      "title": "The Montreal cousin Nana lost touch with",
+      "people": [
+        "gloria-borgese",
+        "enrico-mariotti-1878",
+        "giuseppe-tontini-1890",
+        "montreal-tontini-cousin"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana said a female first cousin of Enrico Mariotti and Giuseppe Tontini lived in Montreal with two sons. Nana lost touch with her. The Connecticut Tontinis kept contact. The cousin's name was not given. Alceo (Albert) Tontini of Montreal does not match this description."
+    },
+    {
+      "id": "story-noni-wartime-letters",
+      "title": "Noni's wartime letters from northern Italy",
+      "people": [
+        "elisa-mariotti-1907",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said an aunt in northern Italy wrote during World War II about shortages under Mussolini. Elisa sent foods such as coffee and sometimes clothing. The aunt's name is still unknown."
     },
     {
       "id": "story-north-and-south",
@@ -2772,10 +3775,11 @@
         "src-1938-paul-borgese-naturalization",
         "src-ssdi-paul-borgese",
         "src-bwn-holiday-nana",
-        "src-dad-ancestry-tree"
+        "src-dad-ancestry-tree",
+        "src-nana-interview-2026-12-22"
       ],
       "confidence": "confirmed",
-      "body": "Records say December 15, 1895: the 1942 draft card, the 1938 naturalization petition, and the Social Security Death Index. The Holiday Special says [December 18th was Grandpa's birthday](https://youtu.be/YDgsYOMEG3g?t=494). Dad's Ancestry tree also says December 18. Both dates stay. The podcast line is a family story, not a record."
+      "body": "Records say December 15, 1895: the 1942 draft card, the 1938 naturalization petition, and the Social Security Death Index. The Holiday Special says [December 18th was Grandpa's birthday](https://youtu.be/YDgsYOMEG3g?t=494). On December 22, 2026, Nana said she thinks December 18, at least that is when she celebrated it. Both dates stay."
     },
     {
       "id": "story-rosalia-godparents",
@@ -2798,6 +3802,23 @@
       "body": "Nana said Rosalía's mother was Paul Borgese's niece, that the parents lived with Paul and Josephine, and that Tom and Nana were Rosalía's godparents. Later Rosalía and her husband came for a honeymoon. On episode 5 Nana also said Rosalía's mother called from Italy after 9/11: [honeymoon and the call](https://youtu.be/-fDU4qgpLS4?t=1302)."
     },
     {
+      "id": "story-saracco-five-siblings",
+      "title": "Giovanni Saracco's five siblings",
+      "people": [
+        "giovanni-saracco-1903",
+        "saracco-sister-oldest",
+        "pierino-saracco",
+        "pasqualina-saracco",
+        "dina-saracco",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22"
+      ],
+      "confidence": "family-story",
+      "body": "Nana listed Giovanni's five siblings as an unnamed daughter, perhaps Margaret, Peter called Pierino, Pasqualina, Giovanni, and Dina. She identified Dina as Claudina Saracco."
+    },
+    {
       "id": "story-saracco-sisters-order",
       "title": "Birth order of Giovanni Saracco's sisters",
       "people": [
@@ -2815,6 +3836,35 @@
       "body": "On December 5, 2026, Nana said the three sisters were two older and one younger than Giovanni. In the 2024 video she said one older sister and two younger. Same five children otherwise. Both versions stay."
     },
     {
+      "id": "story-theresa-clutz-facebook",
+      "title": "Nana recognized Theresa Clutz from a photograph",
+      "people": [
+        "gloria-borgese",
+        "theresa-ronga-clutz"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana confirmed Theresa Clutz from a Facebook photograph. This identifies the person Nana was shown. It does not add dates or contact details."
+    },
+    {
+      "id": "story-thomas-borgese-nephew",
+      "title": "Thomas Borgese of Hackensack",
+      "people": [
+        "thomas-borgese-1915",
+        "paul-borgese-1895",
+        "giovanni-borgese-1886",
+        "gloria-borgese"
+      ],
+      "sources": [
+        "src-nana-interview-2026-12-22",
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "confidence": "family-story",
+      "body": "Nana said Paolo Borgese kept a relationship with his nephew Thomas Borgese of Hackensack, and that Thomas was the son of a brother who was not Giovanni. She said Thomas had a food importing or exporting business and two sons."
+    },
+    {
       "id": "story-tom-promotion-fight",
       "title": "Thomas Borgese and the promotion fight",
       "people": [
@@ -2827,6 +3877,24 @@
       ],
       "confidence": "family-story",
       "body": "Nana said Tom was held back from full professor, later became full professor, and that a suit against the City University was heard by Judge Constance Baker Motley and won. The obituary confirms his Lehman College career. The lawsuit detail is a family story until a court record is attached. [Lawsuit](https://youtu.be/S3F1B7vPMyY?t=2220)."
+    },
+    {
+      "id": "story-tontini-christmas-cards",
+      "title": "Tontini cousins and the Christmas cards",
+      "people": [
+        "gloria-borgese",
+        "giuseppe-tontini-1890",
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919",
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana said Giuseppe Tontini had sons Ugo and Walter. She said Ugo had Joseph, Steve, and a daughter Francis, and that she receives Christmas cards from Joseph and Francis. The cards and the household list stay family story. Walter's Social Security application separately names his father as Joseph Tontini."
     },
     {
       "id": "story-verdi-1922-sailing",
@@ -2926,6 +3994,19 @@
       "confidence": "confirmed"
     },
     {
+      "id": "img-alerot-nat-p2",
+      "file": "assets/records/ancestry/giovanni-alerot-naturalization-p2.jpg",
+      "people": [
+        "giovanni-alerot"
+      ],
+      "sources": [
+        "src-giovanni-alerot-naturalization"
+      ],
+      "date_approx": "1930s",
+      "caption": "Giovanni Alerot naturalization papers, page 2.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-castelnuovo-hall",
       "file": "assets/photos/places/castelnuovo-belbo-town-hall.jpg",
       "people": [
@@ -2967,6 +4048,46 @@
       "confidence": "confirmed"
     },
     {
+      "id": "img-elisa-1922-verdi",
+      "file": "assets/records/ancestry/elisa-mariotti-1922-verdi-manifest.jpg",
+      "people": [
+        "elisa-mariotti-1907",
+        "maria-della-costanza"
+      ],
+      "sources": [
+        "src-1922-verdi-mariotti"
+      ],
+      "date_approx": 1922,
+      "caption": "Elisa Mariotti Giuseppe Verdi passenger manifest, 1922.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-elisa-1934-savoia",
+      "file": "assets/records/ancestry/elisa-saracco-1934-conte-di-savoia-manifest.jpg",
+      "people": [
+        "elisa-mariotti-1907"
+      ],
+      "sources": [
+        "src-1934-elisa-return-trips"
+      ],
+      "date_approx": 1934,
+      "caption": "Elisa Saracco Conte di Savoia manifest, 1934.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-elisa-1944-nat-index",
+      "file": "assets/records/ancestry/elisa-saracco-1944-naturalization-index.jpg",
+      "people": [
+        "elisa-mariotti-1907"
+      ],
+      "sources": [
+        "src-1942-elisa-naturalization"
+      ],
+      "date_approx": 1944,
+      "caption": "Elisa Saracco naturalization index.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-engagement-dicamillo-borgese-1972",
       "file": "assets/records/obits/the-record-1972-08-11-dicamillo-borgese-engagement.jpg",
       "people": [
@@ -2979,6 +4100,161 @@
       ],
       "date_approx": "1972-08-11",
       "caption": "The Record, August 11, 1972, page 15. Engagement notice naming Peter Anthony Borgese as the son of Thomas Borgese and the late Rosalia Borgese. Living people's addresses, schools, and employers are blacked out.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1910-florida",
+      "file": "assets/records/ancestry/enrico-mariotti-1910-florida-manifest.jpg",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "sources": [
+        "src-harvest-ancestry-scans-2026-12-22"
+      ],
+      "date_approx": 1910,
+      "caption": "Enrico Mariotti Florida manifest, 1910.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1915-canada",
+      "file": "assets/records/ancestry/enrico-mariotti-1915-canada-border-crossing.jpg",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "sources": [
+        "src-1915-enrico-canada-border"
+      ],
+      "date_approx": 1915,
+      "caption": "Enrico Mariotti Canada border crossing, 1915.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1918-draft",
+      "file": "assets/records/ancestry/enrico-mariotti-1918-wwi-draft.jpg",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "sources": [
+        "src-harvest-ancestry-scans-2026-12-22"
+      ],
+      "date_approx": 1918,
+      "caption": "Enrico Mariotti World War I draft card.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1925-census",
+      "file": "assets/records/ancestry/enrico-mariotti-1925-ny-state-census.jpg",
+      "people": [
+        "enrico-mariotti-1878",
+        "maria-della-costanza"
+      ],
+      "sources": [
+        "src-1925-census-enrico-mariotti"
+      ],
+      "date_approx": 1925,
+      "caption": "1925 New York State census, Enrico Mariotti household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1929-declaration",
+      "file": "assets/records/ancestry/enrico-mariotti-1929-naturalization-declaration.jpg",
+      "people": [
+        "enrico-mariotti-1878"
+      ],
+      "sources": [
+        "src-harvest-ancestry-scans-2026-12-22"
+      ],
+      "date_approx": 1929,
+      "caption": "Enrico Mariotti naturalization declaration, 1929.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-enrico-1930-census",
+      "file": "assets/records/ancestry/enrico-mariotti-1930-census-manhattan.jpg",
+      "people": [
+        "enrico-mariotti-1878",
+        "maria-della-costanza",
+        "guido-mariotti-1904",
+        "elisa-mariotti-1907",
+        "tersilla-mariotti",
+        "raphael-mariotti-1911"
+      ],
+      "sources": [
+        "src-1930-census-enrico-mariotti-image"
+      ],
+      "date_approx": 1930,
+      "caption": "1930 U.S. census, Manhattan, Enrico Mariotti household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-farinella-1910-census",
+      "file": "assets/records/ancestry/josephine-farinella-1910-census-manhattan.jpg",
+      "people": [
+        "francesco-farinella",
+        "rosa-leone",
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-farinella-censuses-1910-1920"
+      ],
+      "date_approx": 1910,
+      "caption": "1910 census, Manhattan, Frank Farinella household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-farinella-1915-census",
+      "file": "assets/records/ancestry/josephine-farinella-1915-ny-state-census.jpg",
+      "people": [
+        "francesco-farinella",
+        "rosa-leone",
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-farinella-censuses-1910-1920"
+      ],
+      "date_approx": 1915,
+      "caption": "1915 New York State census, Frank Farinella household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-farinella-1920-census",
+      "file": "assets/records/ancestry/josephine-farinella-1920-census-manhattan.jpg",
+      "people": [
+        "francesco-farinella",
+        "rosa-leone",
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-farinella-censuses-1910-1920"
+      ],
+      "date_approx": 1920,
+      "caption": "1920 census, Manhattan, Frank Farinella household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-giovanni-borgese-1905",
+      "file": "assets/records/ancestry/giovanni-borgese-1905-ellis-island-manifest-misilmeri.jpg",
+      "people": [
+        "giovanni-borgese-1886"
+      ],
+      "sources": [
+        "src-1905-giovanni-borgese-manifest"
+      ],
+      "date_approx": 1905,
+      "caption": "Giovanni Borgese Ellis Island manifest, 1905, residence Misilmeri.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-giovanni-borgese-1912",
+      "file": "assets/records/ancestry/giovanni-borgese-1912-ellis-island-manifest.jpg",
+      "people": [
+        "giovanni-borgese-1886"
+      ],
+      "sources": [
+        "src-1912-giovanni-borgese-manifest"
+      ],
+      "date_approx": 1912,
+      "caption": "Giovanni Borgese Ellis Island manifest, 1912.",
       "confidence": "confirmed"
     },
     {
@@ -3017,7 +4293,7 @@
         "src-gio-castelnuovo-graves"
       ],
       "date_approx": "2026-12",
-      "caption": "Cemetery photo 7253, a later Giovanni Soave, not Nana's father.",
+      "caption": "Castelnuovo Belbo cemetery stone for a later Giovanni Soave.",
       "confidence": "likely"
     },
     {
@@ -3119,6 +4395,60 @@
       "confidence": "likely"
     },
     {
+      "id": "img-josephine-1993-death",
+      "file": "assets/records/ancestry/josephine-farinella-1993-nj-death-index.jpg",
+      "people": [
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-1993-josephine-nj-death-index"
+      ],
+      "date_approx": 1993,
+      "caption": "1993 New Jersey death index, Josephine Farinella Borgese.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-maria-1959-death",
+      "file": "assets/records/ancestry/maria-della-costanza-1959-nyc-death-index.jpg",
+      "people": [
+        "maria-della-costanza"
+      ],
+      "sources": [
+        "src-1959-maria-mariotti-death-index"
+      ],
+      "date_approx": 1959,
+      "caption": "1959 New York City death index, Marie Mariotti, Queens, certificate 4399.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-marriage-1925-p1",
+      "file": "assets/records/ancestry/elisa-mariotti-giovanni-saracco-1925-marriage-license-p1.jpg",
+      "people": [
+        "elisa-mariotti-1907",
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-1925-saracco-mariotti-marriage-license"
+      ],
+      "date_approx": 1925,
+      "caption": "1925 marriage license, Elisa Mariotti and Giovanni Saracco, page 1.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-marriage-1925-p2",
+      "file": "assets/records/ancestry/giovanni-saracco-elisa-mariotti-1925-marriage-license-p2.jpg",
+      "people": [
+        "elisa-mariotti-1907",
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-1925-saracco-mariotti-marriage-license"
+      ],
+      "date_approx": 1925,
+      "caption": "1925 marriage license, Elisa Mariotti and Giovanni Saracco, page 2.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-misilmeri-1884",
       "file": "assets/records/misilmeri-1884-births-index-borgese.jpg",
       "people": [
@@ -3142,6 +4472,125 @@
       ],
       "date_approx": 1892,
       "caption": "Misilmeri birth index, 1892. Tommaso is not among the fathers listed.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-daily-news-1969",
+      "file": "assets/records/newspapers/Daily_News_1969_07_24_69.jpg",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-1969-john-saracco-obit"
+      ],
+      "date_approx": "1969-07-24",
+      "caption": "Daily News, July 24, 1969, John Saracco death notice.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-engagement-1972",
+      "file": "assets/records/newspapers/Di_Camillo_Borgese_engagement_Thomas_and_Rosalia_Borgese_son_Peter.jpg",
+      "people": [
+        "thomas-borgese-1915",
+        "peter-anthony-borgese",
+        "rosalia-borgese-hackensack"
+      ],
+      "sources": [
+        "src-1972-dicamillo-borgese-engagement"
+      ],
+      "date_approx": "1972-08-11",
+      "caption": "1972 engagement notice naming Peter Borgese, son of Thomas and Rosalia.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-record-1972-10-12-17",
+      "file": "assets/records/newspapers/The_Record_1972_10_12_17.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "The Record, October 12, 1972, page with Thomas Borgese notice.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-record-1972-10-12-40",
+      "file": "assets/records/newspapers/The_Record_1972_10_12_40.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "The Record, October 12, 1972, Thomas Borgese obituary page.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-record-1972-10-13-15",
+      "file": "assets/records/newspapers/The_Record_1972_10_13_15.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-13",
+      "caption": "The Record, October 13, 1972, Thomas Borgese notice.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-record-1972-10-13-24",
+      "file": "assets/records/newspapers/The_Record_1972_10_13_24.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-13",
+      "caption": "The Record, October 13, 1972, additional Thomas Borgese notice.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-record-obit-1972",
+      "file": "assets/records/newspapers/Thomas_Borgese_obituary_The_Record_Oct_12_1972_p40.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-record"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "The Record, October 12, 1972, Thomas Borgese obituary.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-regents-paul-j",
+      "file": "assets/records/newspapers/Paul_J_Borgese_Queens_Regents_Scholarship_Awards_alternate_John_Adams_HS_Ozone_Park.jpg",
+      "people": [
+        "paul-borgese"
+      ],
+      "sources": [
+        "src-paul-j-regents-clipping"
+      ],
+      "date_approx": "undated",
+      "caption": "Queens Regents Scholarship listing naming Paul J. Borgese as an alternate.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-news-star-ledger-1972",
+      "file": "assets/records/newspapers/Thomas_Borgese_death_notice_Star_Ledger_Oct_12_1972.jpg",
+      "people": [
+        "thomas-borgese-1915"
+      ],
+      "sources": [
+        "src-1972-thomas-borgese-obit-star-ledger"
+      ],
+      "date_approx": "1972-10-12",
+      "caption": "Star-Ledger, October 12, 1972, Thomas Borgese death notice.",
       "confidence": "confirmed"
     },
     {
@@ -3309,6 +4758,125 @@
       "confidence": "confirmed"
     },
     {
+      "id": "img-paolo-1921-manifest",
+      "file": "assets/records/ancestry/paolo-borgese-1921-ellis-island-manifest.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1921-sofia-paolo-borgese"
+      ],
+      "date_approx": 1921,
+      "caption": "Paolo Borgese Ellis Island manifest, 1921.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paolo-1961-list",
+      "file": "assets/records/ancestry/paolo-borgese-1961-ny-passenger-list.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1961-paolo-passenger-list"
+      ],
+      "date_approx": 1961,
+      "caption": "Paolo Borgese New York passenger list, 1961.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paolo-1979-death",
+      "file": "assets/records/ancestry/paolo-borgese-1979-nj-death-index.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1979-paolo-nj-death-index"
+      ],
+      "date_approx": 1979,
+      "caption": "1979 New Jersey death index, Paul Borgese, died January 9, 1979.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-1940-census",
+      "file": "assets/records/ancestry/paul-borgess-1940-census-manhattan.jpg",
+      "people": [
+        "paul-borgese-1895",
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-1940-census-borgese"
+      ],
+      "date_approx": 1940,
+      "caption": "1940 census, Manhattan, Paul Borgese household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-1942-draft-harvest",
+      "file": "assets/records/ancestry/paul-borgese-1942-wwii-draft-card.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1942-draft-paul-borgese"
+      ],
+      "date_approx": 1942,
+      "caption": "World War II draft card, Paul Borgese, harvested Ancestry scan.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-1950-census",
+      "file": "assets/records/ancestry/paul-borgese-1950-census-queens.jpg",
+      "people": [
+        "paul-borgese-1895",
+        "josephine-farinella-1904"
+      ],
+      "sources": [
+        "src-1950-census-borgese"
+      ],
+      "date_approx": 1950,
+      "caption": "1950 census, Queens, Paul Borgese household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-nat-index",
+      "file": "assets/records/ancestry/paul-borgese-naturalization-index-card.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1938-paul-borgese-naturalization"
+      ],
+      "date_approx": 1938,
+      "caption": "Paul Borgese naturalization index card.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-nat-p1",
+      "file": "assets/records/ancestry/paul-borgese-naturalization-petition-p1.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1938-paul-borgese-naturalization"
+      ],
+      "date_approx": 1938,
+      "caption": "Paul Borgese naturalization petition, page 1.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-paul-nat-p2",
+      "file": "assets/records/ancestry/paul-borgese-naturalization-p2.jpg",
+      "people": [
+        "paul-borgese-1895"
+      ],
+      "sources": [
+        "src-1938-paul-borgese-naturalization"
+      ],
+      "date_approx": 1938,
+      "caption": "Paul Borgese naturalization papers, page 2.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-pesaro",
       "file": "assets/photos/places/pesaro-panorama.jpg",
       "people": [
@@ -3338,6 +4906,47 @@
       "confidence": "confirmed"
     },
     {
+      "id": "img-ralph-1929-nat",
+      "file": "assets/records/ancestry/ralph-mariotti-1929-naturalization.jpg",
+      "people": [
+        "raphael-mariotti-1911"
+      ],
+      "sources": [
+        "src-1929-ralph-mariotti-naturalization"
+      ],
+      "date_approx": 1929,
+      "caption": "Ralph Mariotti naturalization papers, 1929.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-ralph-1962-death",
+      "file": "assets/records/ancestry/ralph-mariotti-1962-nevada-death-certificate.jpg",
+      "people": [
+        "raphael-mariotti-1911",
+        "enrico-mariotti-1878",
+        "maria-della-costanza"
+      ],
+      "sources": [
+        "src-1962-ralph-mariotti-death"
+      ],
+      "date_approx": 1962,
+      "caption": "Nevada death certificate, Ralph Mariotti, November 14, 1962.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-ralph-nat-index",
+      "file": "assets/records/ancestry/ralph-mariotti-naturalization-index.jpg",
+      "people": [
+        "raphael-mariotti-1911"
+      ],
+      "sources": [
+        "src-1929-ralph-mariotti-naturalization"
+      ],
+      "date_approx": 1929,
+      "caption": "Ralph Mariotti naturalization index card.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-roma-ship",
       "file": "assets/photos/ships/roma.jpg",
       "people": [
@@ -3351,6 +4960,100 @@
       "confidence": "likely"
     },
     {
+      "id": "img-rosa-1940-census",
+      "file": "assets/records/ancestry/rosa-leone-1940-census-manhattan.jpg",
+      "people": [
+        "rosa-leone"
+      ],
+      "sources": [
+        "src-1940-census-rosa-leone"
+      ],
+      "date_approx": 1940,
+      "caption": "1940 census, Rosa Leone, Manhattan.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-rosa-nat-index",
+      "file": "assets/records/ancestry/rosa-leone-nyc-naturalization-index.jpg",
+      "people": [
+        "rosa-leone"
+      ],
+      "sources": [
+        "src-rosa-leone-naturalization-index"
+      ],
+      "date_approx": "undated",
+      "caption": "Rosa Leone NYC naturalization petition index.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-saracco-1921-pesaro",
+      "file": "assets/records/ancestry/giovanni-saracco-1921-pesaro-manifest.jpg",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-harvest-ancestry-scans-2026-12-22"
+      ],
+      "date_approx": 1921,
+      "caption": "Giovanni Saracco passenger manifest, 1921.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-saracco-1927-ellis",
+      "file": "assets/records/ancestry/giovanni-saracco-1927-ellis-island-manifest.jpg",
+      "people": [
+        "giovanni-saracco-1903"
+      ],
+      "sources": [
+        "src-1927-giovanni-saracco-manifest"
+      ],
+      "date_approx": 1927,
+      "caption": "Giovanni Saracco Ellis Island manifest, 1927.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-saracco-1940-census",
+      "file": "assets/records/ancestry/saracco-family-1940-census-queens.jpg",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907"
+      ],
+      "sources": [
+        "src-1940-census-saracco"
+      ],
+      "date_approx": 1940,
+      "caption": "1940 census, Queens, Saracco household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-saracco-1950-census",
+      "file": "assets/records/ancestry/saracco-family-1950-census-queens.jpg",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907"
+      ],
+      "sources": [
+        "src-1950-census-saracco"
+      ],
+      "date_approx": 1950,
+      "caption": "1950 census, Queens, Saracco household.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-saracco-wwii-draft",
+      "file": "assets/records/ancestry/giovanni-saracco-wwii-draft-card.jpg",
+      "people": [
+        "giovanni-saracco-1903",
+        "elisa-mariotti-1907"
+      ],
+      "sources": [
+        "src-wwii-draft-john-saracco"
+      ],
+      "date_approx": 1942,
+      "caption": "World War II draft card for John Saracco, born June 4, 1903.",
+      "confidence": "confirmed"
+    },
+    {
       "id": "img-savoia-ship",
       "file": "assets/photos/ships/conte-di-savoia.jpg",
       "people": [
@@ -3362,6 +5065,46 @@
       "date_approx": 1934,
       "caption": "Steamship Conte di Savoia, named on a 1934 return-trip index.",
       "confidence": "likely"
+    },
+    {
+      "id": "img-tersilla-1934-marriage",
+      "file": "assets/records/ancestry/tersilla-mariotti-giovanni-alerot-1934-marriage-license.jpg",
+      "people": [
+        "tersilla-mariotti",
+        "giovanni-alerot"
+      ],
+      "sources": [
+        "src-1934-tersilla-alerot-marriage"
+      ],
+      "date_approx": 1934,
+      "caption": "1934 marriage-license index, Tersilla Mariotti.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-tersilla-nat-p1",
+      "file": "assets/records/ancestry/tersilla-mariotti-naturalization-p1.jpg",
+      "people": [
+        "tersilla-mariotti"
+      ],
+      "sources": [
+        "src-1938-tersilla-naturalization"
+      ],
+      "date_approx": 1938,
+      "caption": "Tessie Mariotti declaration of intention, January 31, 1938, born Pesaro January 5, 1909.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "img-thomas-1929-draft",
+      "file": "assets/records/ancestry/thomas-borgese-wwii-draft-card.jpg",
+      "people": [
+        "thomas-borgese-1929"
+      ],
+      "sources": [
+        "src-wwii-draft-thomas-borgese-1929"
+      ],
+      "date_approx": 1942,
+      "caption": "World War II draft card for Thomas A. Borgese, born January 21, 1929.",
+      "confidence": "confirmed"
     },
     {
       "id": "img-transcript",
@@ -3391,5 +5134,5 @@
       "confidence": "likely"
     }
   ],
-  "open_questions": "# Open questions\n\nLiving people are named only. No living birth dates, ages, addresses, or contact details belong on this page.\n\n## For Nana\n\n1. Records say Paul Borgese was born on December 15, 1895. The Holiday Special and the family tree say December 18. Which day did the family celebrate?\n   - people: [paul-borgese-1895, gloria-borgese]\n   - sources: [src-bwn-holiday-nana, src-1942-draft-paul-borgese]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n2. On December 5 you said Giovanni had two older sisters and one younger. In the 2024 video you said one older and two younger. Can the three sisters be listed again, oldest to youngest?\n   - people: [giovanni-saracco-1903, saracco-sister-oldest, pasqualina-saracco, dina-saracco]\n   - sources: [src-nana-call-2026-12-05, src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n3. What was Tersilla Mariotti's married name, Pasqualina Saracco's married name, and the oldest Saracco sister's given name?\n   - people: [tersilla-mariotti, pasqualina-saracco, saracco-sister-oldest]\n   - sources: [src-nana-call-2026-12-05]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n4. Angelo Saracco died during the family stay in Castelnuovo Belbo. Do you remember the year, or even the season?\n   - people: [angelo-saracco, gloria-borgese]\n   - sources: [src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n5. Who is Lucci in the family?\n   - people: [lucci]\n   - sources: [src-nana-call-2026-12-05, src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n## For Joan\n\n1. Is Anna Borgese of Misilmeri herself a first cousin of Thomas Borgese, or the daughter of a first cousin? Who were her parents?\n   - people: [anna-borgese-misilmeri, joan-ripple, thomas-borgese-1929]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n2. How are the Tubiolo and Ocello names on that Facebook lead related to Anna, and is the Rosalia Ocello there the same Rosalia whose godparents were Thomas and Gloria?\n   - people: [anna-borgese-misilmeri, rosalia-ocello, joan-ripple]\n   - sources: [src-joan-facebook-cousin-lead, src-nana-chat-2026-12-05]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n## For Dad\n\n1. May record-proven ancestors, such as Angelo Saracco and Palmerina Soave, be added to the Ancestry tree?\n   - people: [andrew-borgese, angelo-saracco, palmerina-soave]\n   - sources: [src-1903-giovanni-saracco-birth, src-dad-ancestry-tree]\n   - who_can_answer: [Dad]\n   - confidence: confirmed\n\n2. Which DNA matches, if any, should the family contact? The bot does not send those messages.\n   - people: [andrew-borgese, palmerina-soave, pasqualina-saracco]\n   - sources: [src-dna-match-leads]\n   - who_can_answer: [Dad]\n   - confidence: likely\n\n## For Paul\n\n1. Do you know how Anna Borgese of Misilmeri is related, or who the couple are in the cover photograph on that profile?\n   - people: [paul-borgese, anna-borgese-misilmeri]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Paul]\n   - confidence: family-story\n\n## For Records\n\n1. Josephine Farinella's birth: the 1938 petition says January 18, 1904; the 1927 marriage index gives age 33, about 1894. Which record image settles the day?\n   - people: [josephine-farinella-1904]\n   - sources: [src-1938-paul-borgese-naturalization, src-1927-paul-josephine-marriage]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n2. Thomas Borgese's birth day: January 11 or January 21, 1929?\n   - people: [thomas-borgese-1929]\n   - sources: [src-numident-thomas-borgese, src-1938-paul-borgese-naturalization]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n3. Enrico Mariotti's birth day: March 21 or May 21, 1878? And can the 1939 death image be opened?\n   - people: [enrico-mariotti-1878]\n   - sources: [src-1921-enrico-declaration, src-dad-ancestry-tree]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n4. Palmerina Soave's father is not on Giovanni's 1903 birth act. The marriage act of Angelo Saracco and Palmerina Soave should name both sets of parents.\n   - people: [palmerina-soave, angelo-saracco, giovanni-saracco-1903]\n   - sources: [src-1903-giovanni-saracco-birth]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n5. Elisa Mariotti's birth act: Pesaro city registers are not online. Cattolica 1906 and 1907 indexes have no Mariotti.\n   - people: [elisa-mariotti-1907]\n   - sources: [src-cattolica-birth-indexes-1906-1907, src-1942-elisa-naturalization]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n6. Can any Castelnuovo Belbo Soave stone be tied to Palmerina by a civil record? None is confirmed from the photographs alone.\n   - people: [palmerina-soave]\n   - sources: [src-gio-castelnuovo-graves]\n   - who_can_answer: [Records]\n   - confidence: likely"
+  "open_questions": "# Open questions\n\nLiving people are named only. No living birth dates, ages, addresses, or contact details belong on this page.\n\n## For Nana\n\n1. Records say Paul Borgese was born on December 15, 1895. On December 22, 2026, Nana said the family celebrated December 18. Both dates stay. Is there a record that explains the family day?\n   - people: [paul-borgese-1895, gloria-borgese]\n   - sources: [src-bwn-holiday-nana, src-1942-draft-paul-borgese, src-nana-interview-2026-12-22]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n2. Nana's December 22, 2026 list of Giovanni Saracco's siblings is a family story: an unnamed older sister, perhaps Margaret, Peter, Pasqualina, Giovanni, and Dina. Can a record confirm the oldest sister's given name?\n   - people: [giovanni-saracco-1903, saracco-sister-oldest, pasqualina-saracco, dina-saracco]\n   - sources: [src-nana-interview-2026-12-22]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n3. Tersilla's 1938 declaration still uses Mariotti. Can a record confirm a married surname? What was the oldest Saracco sister's given name?\n   - people: [tersilla-mariotti, saracco-sister-oldest]\n   - sources: [src-nana-call-2026-12-05, src-1938-tersilla-naturalization]\n   - who_can_answer: [Records]\n   - confidence: family-story\n\n4. Angelo Saracco died during the family stay in Castelnuovo Belbo. Do you remember the year, or even the season?\n   - people: [angelo-saracco, gloria-borgese]\n   - sources: [src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n5. Who is Lucci in the family?\n   - people: [lucci]\n   - sources: [src-nana-call-2026-12-05, src-bwn-ep1-nana]\n   - who_can_answer: [Nana]\n   - confidence: family-story\n\n## For Joan\n\n1. Is Anna Borgese of Misilmeri herself a first cousin of Thomas Borgese, or the daughter of a first cousin? Who were her parents?\n   - people: [anna-borgese-misilmeri, joan-ripple, thomas-borgese-1929]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n2. How are the Tubiolo and Ocello names on that Facebook lead related to Anna, and is the Rosalia Ocello there the same Rosalia whose godparents were Thomas and Gloria?\n   - people: [anna-borgese-misilmeri, rosalia-ocello, joan-ripple]\n   - sources: [src-joan-facebook-cousin-lead, src-nana-chat-2026-12-05]\n   - who_can_answer: [Joan]\n   - confidence: family-story\n\n## For Dad\n\n1. May record-proven ancestors, such as Angelo Saracco and Palmerina Soave, be added to the Ancestry tree?\n   - people: [andrew-borgese, angelo-saracco, palmerina-soave]\n   - sources: [src-1903-giovanni-saracco-birth, src-dad-ancestry-tree]\n   - who_can_answer: [Dad]\n   - confidence: confirmed\n\n2. Which DNA matches, if any, should the family contact? The bot does not send those messages.\n   - people: [andrew-borgese, palmerina-soave, pasqualina-saracco]\n   - sources: [src-dna-match-leads]\n   - who_can_answer: [Dad]\n   - confidence: likely\n\n## For Paul\n\n1. Do you know how Anna Borgese of Misilmeri is related, or who the couple are in the cover photograph on that profile?\n   - people: [paul-borgese, anna-borgese-misilmeri]\n   - sources: [src-joan-facebook-cousin-lead]\n   - who_can_answer: [Paul]\n   - confidence: family-story\n\n## For Records\n\n1. Josephine Farinella's birth: the 1938 petition says January 18, 1904; the 1927 marriage index gives age 33, about 1894. Which record image settles the day?\n   - people: [josephine-farinella-1904]\n   - sources: [src-1938-paul-borgese-naturalization, src-1927-paul-josephine-marriage]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n2. Thomas Borgese's birth day: January 11 or January 21, 1929?\n   - people: [thomas-borgese-1929]\n   - sources: [src-numident-thomas-borgese, src-1938-paul-borgese-naturalization]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n3. Enrico Mariotti's birth day: March 21 or May 21, 1878? And can the 1939 death image be opened?\n   - people: [enrico-mariotti-1878]\n   - sources: [src-1921-enrico-declaration, src-dad-ancestry-tree]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n4. Palmerina Soave's father is not on Giovanni's 1903 birth act. The marriage act of Angelo Saracco and Palmerina Soave should name both sets of parents.\n   - people: [palmerina-soave, angelo-saracco, giovanni-saracco-1903]\n   - sources: [src-1903-giovanni-saracco-birth]\n   - who_can_answer: [Records]\n   - confidence: confirmed\n\n5. Elisa Mariotti's birth act: Pesaro city registers are not online. Cattolica 1906 and 1907 indexes have no Mariotti.\n   - people: [elisa-mariotti-1907]\n   - sources: [src-cattolica-birth-indexes-1906-1907, src-1942-elisa-naturalization]\n   - who_can_answer: [Records]\n   - confidence: likely\n\n6. Can any Castelnuovo Belbo Soave stone be tied to Palmerina by a civil record? None is confirmed from the photographs alone.\n   - people: [palmerina-soave]\n   - sources: [src-gio-castelnuovo-graves]\n   - who_can_answer: [Records]\n   - confidence: likely"
 }

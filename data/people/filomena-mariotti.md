@@ -10,6 +10,7 @@ spouses:
   - fortunato-mariotti
 children:
   - enrico-mariotti-1878
+  - enrico-mariotti-sister
 places: []
 sources:
   - src-dad-ancestry-tree

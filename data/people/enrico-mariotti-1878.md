@@ -17,23 +17,27 @@ children:
   - elisa-mariotti-1907
   - tersilla-mariotti
   - raphael-mariotti-1911
-  - tessie-1930
-  - ralph-1930
 places:
   - Pesaro
   - New York
-  - Connecticut
+  - Manhattan, New York
+  - Pinelawn, New York
 sources:
   - src-1921-enrico-declaration
   - src-1922-verdi-mariotti
   - src-1925-saracco-mariotti-marriage
   - src-dad-ancestry-tree
   - src-bwn-ep4-nana
+  - src-1939-enrico-mariotti-burial
+  - src-1915-enrico-canada-border
+  - src-1925-census-enrico-mariotti
+  - src-1930-census-enrico-mariotti-image
+  - src-nana-interview-2026-12-22
 confidence: confirmed
-birth_date: 1878-03-21
-birth_place: "Pesaro, Italy"
+birth_date: 1878
+birth_place: Pesaro, Italy
 death_date: 1939-05-12
-death_place: "Queens, New York"
+death_place: New York
 ---
 
-Maternal grandfather of Gloria Borgese, also called Henry. The 1921 declaration index says born March 21, 1878, in Pesaro. A death-index note gives May 21, 1878. Both days stay. Dad's Ancestry tree and a New York death index give death on May 12, 1939, in Queens; the death image was not fully opened, so the death date stays likely. Gloria Borgese said she thinks he died when she was a child; that timing is a family story and is not turned into a year here.
+Father of Guido, Elisa, Tersilla, and Raffaello. Also called Henry. A 1921 declaration index says March 21, 1878; Dad's Ancestry profile says May 21, 1878. Both days stay. Death May 12, 1939. Burial May 15, 1939, St. Charles Cemetery, Pinelawn. Harvested records include a 1915 Canada border crossing and the 1925 and 1930 censuses. Nana said Enrico had a sister who inherited the family land outside Pesaro, and that he later forgave his parents.

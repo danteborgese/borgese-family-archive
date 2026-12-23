@@ -14,4 +14,4 @@ sources:
 confidence: family-story
 ---
 
-A cousin on the Mariotti side. No last name was given. Living: name only.
+A cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Joseph Tontini among the Connecticut cousins. These notes do not say that Joe and Joseph P. Tontini are the same person.

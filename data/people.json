@@ -978,94 +978,6 @@
     "stories": []
   },
   {
-    "id": "tessie-1930",
-    "displayName": "Tessie",
-    "alsoKnownAs": [],
-    "living": false,
-    "confidence": "possible",
-    "summary": "Possible. The 1930 census index lists a Tessie, age 21, in Enrico Marriotti's household in Manhattan. The image was not opened. Nana named a sister Tersilla. The index does not say they are the same person.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "1930 census index",
-        "value": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Tessie is 21. The surname on the index is spelled Marriotti. The image was not opened. This is not proof she is Tersilla, called Pina.",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-census-1930-enrico"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
-    "id": "ralph-1930",
-    "displayName": "Ralph",
-    "alsoKnownAs": [],
-    "living": false,
-    "confidence": "possible",
-    "summary": "Possible. The 1930 census index lists a Ralph, age 19, in Enrico Marriotti's household in Manhattan. The image was not opened. Nana named a brother Raphael, called Pino. The index does not say they are the same person.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "1930 census index",
-        "value": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Ralph is 19. The surname on the index is spelled Marriotti. The image was not opened. This is not proof he is Raphael.",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-census-1930-enrico"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
-    "id": "versilia-1922",
-    "displayName": "Versilia",
-    "alsoKnownAs": [
-      "Versilia(?)"
-    ],
-    "living": false,
-    "confidence": "possible",
-    "summary": "Possible. On the 1922 Giuseppe Verdi image, a line after Elisa and Maria was read as Mariotti \"Versilia(?)\". The reading is uncertain. The image was only partly read.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "An uncertain line on the 1922 list",
-        "value": "Possible. The partly read image of the September 8, 1922 Giuseppe Verdi list has a Mariotti line read as \"Versilia(?)\". The question mark is the uncertainty in the reading. No age was copied from that line.",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-verdi-1922"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
-    "id": "rafaela-1922",
-    "displayName": "Rafaela",
-    "alsoKnownAs": [
-      "Rafaela(?)"
-    ],
-    "living": false,
-    "confidence": "possible",
-    "summary": "Possible. On the 1922 Giuseppe Verdi image, a line was read as \"Rafaela(?)\". The reading is uncertain. The image was only partly read.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "An uncertain line on the 1922 list",
-        "value": "Possible. The partly read image of the September 8, 1922 Giuseppe Verdi list has a line read as \"Rafaela(?)\". The question mark is the uncertainty in the reading. No age was copied from that line.",
-        "confidence": "possible",
-        "sourceIds": [
-          "src-verdi-1922"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
     "id": "angelo-saracco",
     "displayName": "Angelo Saracco",
     "alsoKnownAs": [
@@ -2398,48 +2310,6 @@
     "stories": []
   },
   {
-    "id": "farinella-brother-1",
-    "displayName": "A Farinella brother",
-    "alsoKnownAs": [],
-    "living": false,
-    "confidence": "family-story",
-    "summary": "One of two Farinella sons whose names Nana could not recall. She said there were three boys. She named only Anthony.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "Not named",
-        "value": "Nana said she knew the other boys and could not bring the names back. This card holds a place. It is not a person we can search for yet.",
-        "confidence": "family-story",
-        "sourceIds": [
-          "src-nana-call"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
-    "id": "farinella-brother-2",
-    "displayName": "Another Farinella brother",
-    "alsoKnownAs": [],
-    "living": false,
-    "confidence": "family-story",
-    "summary": "The second Farinella son whose name Nana could not recall.",
-    "birth": null,
-    "death": null,
-    "facts": [
-      {
-        "label": "Not named",
-        "value": "Same as his brother: one of the eight, name not remembered. The two cards are not in age order.",
-        "confidence": "family-story",
-        "sourceIds": [
-          "src-nana-call"
-        ]
-      }
-    ],
-    "stories": []
-  },
-  {
     "id": "thomas-borgese",
     "displayName": "Tom Borgese",
     "alsoKnownAs": [
@@ -2803,7 +2673,7 @@
     "displayName": "Rosalia Ocello",
     "alsoKnownAs": [
       "Rosalia Tubiolo",
-      "Rosal\u00eda",
+      "Rosalía",
       "Rosalie"
     ],
     "living": true,
@@ -2983,65 +2853,6 @@
       }
     ],
     "stories": []
-  },
-  {
-    "id": "auntie-madeline",
-    "displayName": "Auntie Madeline",
-    "alsoKnownAs": [
-      "Madeline"
-    ],
-    "living": false,
-    "confidence": "family-story",
-    "summary": "Dante called her Auntie Madeline, his mother's aunt. Nana said she had died. The podcast does not say whether she was a sister of Enrico Mariotti or of Maria Della Costanza.",
-    "birth": null,
-    "death": {
-      "date": "Before the 2024 interview",
-      "place": "Not named.",
-      "confidence": "family-story",
-      "sourceIds": [
-        "src-podcast-ep2"
-      ],
-      "note": "Nana said she passed away quite a while ago. No day and no place."
-    },
-    "facts": [
-      {
-        "label": "Elisa's aunt, side unknown",
-        "value": "Dante called her \"your mother's aunt.\" Nana agreed: \"yes auntie madlin.\" The captions also hear madine. She lived next door to Leticia Robichek, a Board of Education speech supervisor, and knew her well. Nana said she had died quite a while before the interview. Which side of Elisa's family she belongs to is not said. A favorite aunt in northern Italy, on Elisa's page, is not stated to be the same woman.",
-        "confidence": "family-story",
-        "sourceIds": [
-          "src-podcast-ep2"
-        ],
-        "quotes": [
-          {
-            "text": "yes auntie madlin",
-            "at": 4025,
-            "sourceId": "src-podcast-ep2",
-            "speakerVerified": false
-          },
-          {
-            "text": "your mother's aunt",
-            "at": 4025,
-            "sourceId": "src-podcast-ep2",
-            "speakerVerified": false
-          }
-        ]
-      }
-    ],
-    "stories": [
-      {
-        "quote": "yes auntie madlin auntie madlin",
-        "context": "Nana, after Dante called her his mother's aunt. Episode 2. The captions hear madlin.",
-        "sourceIds": [
-          "src-podcast-ep2"
-        ],
-        "url": "https://www.youtube.com/watch?v=CMMEK5L47no&t=4025",
-        "when": "about 67:05",
-        "captionNote": "Uploaded captions. The name is heard as madlin and madine. We spell Madeline.",
-        "at": 4025,
-        "quoteSourceId": "src-podcast-ep2",
-        "speakerVerified": false
-      }
-    ]
   },
   {
     "id": "jesse",

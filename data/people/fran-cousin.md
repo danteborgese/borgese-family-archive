@@ -14,4 +14,4 @@ sources:
 confidence: family-story
 ---
 
-Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only.
+Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Francis among Ugo Tontini's children. These notes do not say that Fran and Francis are the same person.

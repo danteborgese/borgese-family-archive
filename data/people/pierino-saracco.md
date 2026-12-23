@@ -1,9 +1,10 @@
 ---
 id: pierino-saracco
-name: Pierino Saracco (years unknown)
-birth_name: Pierino Saracco
+name: Peter Saracco (years unknown)
+birth_name: Peter Saracco
 married_names: []
 also_known_as:
+  - Pierino
   - Peter
   - Pino
 living: false
@@ -18,7 +19,8 @@ places:
 sources:
   - src-nana-call-2026-12-05
   - src-bwn-ep1-nana
+  - src-nana-interview-2026-12-22
 confidence: family-story
 ---
 
-Older brother of Giovanni, called Peter and Pino. Gloria Borgese said he emigrated to Argentina and had a cardboard-box factory. She did not say in one sentence that Pierino is the Argentina brother; that identification is likely.
+Brother of Giovanni Saracco, called Peter and Pierino. Nana placed him second among the five siblings. Earlier family stories said a brother emigrated to Argentina.
