@@ -56,6 +56,16 @@ BRANCHES = {
             "delia-mariotti",
         },
     },
+    "tontini": {
+        "label": "Tontini",
+        "color": "#8A7560",
+        "ids": {
+            "giuseppe-tontini-1890", "walter-p-tontini-1915",
+            "ugo-stephen-tontini-1919", "eside-margaret-vagnini-1919",
+            "joseph-p-tontini", "stephen-hugo-tontini", "francis-tontini",
+            "montreal-tontini-cousin",
+        },
+    },
 }
 
 PLACE_ALIASES = {
@@ -217,6 +227,8 @@ def main() -> None:
         "fano": {"lat": 43.8405, "lng": 13.0167, "region": "Marche, Italy"},
         "fano, italy": {"lat": 43.8405, "lng": 13.0167, "region": "Marche, Italy"},
         "pesaro, italy": {"lat": 43.9098, "lng": 12.9131, "region": "Marche, Italy"},
+        "derby, connecticut": {"lat": 41.3207, "lng": -73.0890, "region": "New Haven County, Connecticut"},
+        "montreal": {"lat": 45.5019, "lng": -73.5674, "region": "Quebec, Canada"},
     }
     coords.update(extra_coords)
 

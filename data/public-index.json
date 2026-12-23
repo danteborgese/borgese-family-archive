@@ -2,9 +2,9 @@
   "generated_from": "data/people, data/sources, data/stories, data/photos",
   "privacy": "Living people are names and family links only. No living birth dates, ages, addresses, or contact details.",
   "counts": {
-    "people": 73,
-    "sources": 86,
-    "stories": 25,
+    "people": 81,
+    "sources": 93,
+    "stories": 28,
     "photos": 88
   },
   "people": [
@@ -531,6 +531,40 @@
       "summary": "Nana said Enrico Mariotti had a sister who inherited the parents' land outside Pesaro after marrying the son of the next-door neighbor. Her given name is not known."
     },
     {
+      "id": "eside-margaret-vagnini-1919",
+      "name": "Eside Margaret Tontini (1919-2004)",
+      "birth_name": "Eside Margaret Vagnini",
+      "married_names": [
+        "Eside Margaret Tontini",
+        "Eside Margaret Vagnini Tontini"
+      ],
+      "also_known_as": [
+        "Eside Vagnini"
+      ],
+      "living": false,
+      "parents": [],
+      "spouses": [
+        "ugo-stephen-tontini-1919"
+      ],
+      "children": [
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "places": [
+        "Derby, Connecticut"
+      ],
+      "sources": [
+        "src-findagrave-eside-tontini",
+        "src-derby-marriage-ugo-eside-1940"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: Find a Grave memorial 233336716, accessed December 23, 2026, gives Eside Margaret Vagnini Tontini, born 3 October 1919, died 15 December 2004 in Derby, New Haven County, Connecticut, buried at Mount Saint Peter Cemetery, Derby, plot Sec J3. Source: https://www.findagrave.com/memorial/233336716/eside_margaret-tontini.\n\nConfirmed: the Connecticut marriage index lists bride Eside Vagnini and groom Ugo Tontina, married 10 June 1940 in Derby, Connecticut. Source: https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743.\n\nThe children linked here follow the same confidence as on Ugo Stephen Tontini's page: Joseph P. Tontini and Stephen Hugo Tontini are likely, and Francis is a family story.",
+      "birth_date": "1919-10-03",
+      "death_date": "2004-12-15",
+      "death_place": "Derby, Connecticut"
+    },
+    {
       "id": "filomena-mariotti",
       "name": "Filomena (years unknown)",
       "birth_name": "Filomena",
@@ -612,7 +646,7 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only."
+      "summary": "Gloria Borgese called Fran Joe's sister, a cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Francis among Ugo Tontini's children. These notes do not say that Fran and Francis are the same person."
     },
     {
       "id": "francesco-farinella",
@@ -692,6 +726,26 @@
       ],
       "confidence": "family-story",
       "summary": "Named by Gloria Borgese as one of Josephine's sisters. She warned she might need to fill in blanks."
+    },
+    {
+      "id": "francis-tontini",
+      "name": "Francis",
+      "birth_name": "Francis",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story, December 23, 2026: Nana named Francis as a child of Ugo and said Francis sends Christmas cards. No last name was independently confirmed on a record in these notes. Living: name and family links only."
     },
     {
       "id": "frank-farinella-peter",
@@ -865,6 +919,39 @@
       "summary": "Named as Rosalía's father. Treated as living: name and family links only."
     },
     {
+      "id": "giuseppe-tontini-1890",
+      "name": "Giuseppe Tontini (1890-1979)",
+      "birth_name": "Giuseppe Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Joseph Tontini"
+      ],
+      "living": false,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919"
+      ],
+      "places": [
+        "Derby, Connecticut",
+        "Pesaro",
+        "Fano"
+      ],
+      "sources": [
+        "src-ssdi-giuseppe-tontini",
+        "src-ssdi-walter-tontini",
+        "src-kessler-giuseppe-birth-date",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Social Security Death Master File extract, accessed December 23, 2026 via Sorted By Name, gives Giuseppe Tontini, also known as Joseph Tontini, born 4 July 1890 and died August 1979, last residence Derby, Connecticut. Source: https://sortedbyname.com/letter_t/tontini/index_1.html.\n\nLikely: Lisa Kessler's Ancestry tree gives the same birth date and places the birth in Pesaro/Fano, Marche. That place is a tree statement, not a civil birth act.\n\nConfirmed as a parent link for Walter only: Walter P. Tontini's Social Security application names his father as JOSEPH TONTINI. Source: https://sortedbyname.com/letter_t/tontini/index_2.html, accessed December 23, 2026.\n\nFamily story, December 23, 2026: Nana said Giuseppe had sons Ugo and Walter. Ugo is shown as a son on that family story. The records opened for Ugo do not name his father.\n\nThis page does not make Giuseppe a child of Enrico Mariotti, Maria Mariotti, or Stefano Tontini. That parentage is still a research lead.",
+      "birth_date": "1890-07-04",
+      "birth_place": "Pesaro/Fano, Italy",
+      "death_date": "1979-08",
+      "death_place": "Derby, Connecticut"
+    },
+    {
       "id": "gloria-borgese",
       "name": "Gloria Borgese",
       "birth_name": "Gloria Saracco",
@@ -1031,7 +1118,7 @@
         "src-bwn-ep1-nana"
       ],
       "confidence": "family-story",
-      "summary": "A cousin on the Mariotti side. No last name was given. Living: name only."
+      "summary": "A cousin on the Mariotti side. No last name was given. Living: name only. A later family story names Joseph Tontini among the Connecticut cousins. These notes do not say that Joe and Joseph P. Tontini are the same person."
     },
     {
       "id": "john-ripple",
@@ -1074,6 +1161,28 @@
       ],
       "confidence": "confirmed",
       "summary": "Named as a son of Thomas Borgese and Rosalia. Living: name and family links only."
+    },
+    {
+      "id": "joseph-p-tontini",
+      "name": "Joseph P. Tontini",
+      "birth_name": "Joseph P. Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Joseph Tontini"
+      ],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "likely",
+      "summary": "Likely son of Ugo Stephen Tontini and Eside Margaret Vagnini Tontini, from the December 23, 2026 research notes. Nana's family story names Joseph as a son of Ugo and says Joseph sends Christmas cards. Living: name and family links only."
     },
     {
       "id": "josephine-citta-farinella-1911",
@@ -1328,6 +1437,23 @@
       ],
       "confidence": "family-story",
       "summary": "Named as Rosalia Ocello's husband. Gloria Borgese thinks Mimmo is a nickname. Living: name and family links only."
+    },
+    {
+      "id": "montreal-tontini-cousin",
+      "name": "Montreal cousin",
+      "birth_name": "Montreal cousin",
+      "married_names": [],
+      "also_known_as": [],
+      "living": true,
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story, December 23, 2026: Nana described a female first cousin of Enrico Mariotti and Giuseppe Tontini who lived in Montreal and had two sons. Nana lost touch. The Connecticut Tontinis kept contact. The cousin's name was not given. No parent link is drawn. Living status is not established by a record, so this page stays name and family story only."
     },
     {
       "id": "nympha-farinella",
@@ -1820,6 +1946,28 @@
       "summary": "Oldest Saracco sibling in Nana's December 22, 2026 estimate. Given name not confirmed. Nana wondered whether the name was Margaret and said she was not confident."
     },
     {
+      "id": "stephen-hugo-tontini",
+      "name": "Stephen Hugo Tontini",
+      "birth_name": "Stephen Hugo Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Steve"
+      ],
+      "living": true,
+      "parents": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "likely",
+      "summary": "Likely linked to Ugo Stephen Tontini and Eside Margaret Vagnini Tontini in the December 23, 2026 research notes. Nana's family story calls Ugo's son Steve. Living: name and family links only."
+    },
+    {
       "id": "tersilla-mariotti",
       "name": "Tersilla Mariotti (1909-1987)",
       "birth_name": "Tersilla Mariotti",
@@ -1876,10 +2024,11 @@
       "children": [],
       "places": [],
       "sources": [
-        "src-nana-interview-2026-12-22"
+        "src-nana-interview-2026-12-22",
+        "src-nana-tontini-2026-12-23"
       ],
       "confidence": "family-story",
-      "summary": "Daughter of Claudina Saracco and Danielle Ronga. Living: name and family links only."
+      "summary": "Daughter of Claudina Saracco and Danielle Ronga. Living: name and family links only. On December 23, 2026, Nana confirmed Theresa Clutz from a Facebook photograph."
     },
     {
       "id": "thomas-borgese-1915",
@@ -1989,6 +2138,68 @@
       "confidence": "confirmed",
       "summary": "Father of Paul Borgese, named on the 1921 arrival list and the 1927 marriage record. Also named as father of Giovanni on the 1886 Misilmeri birth act. Years of his own birth and death are not in the notes.",
       "birth_place": "Misilmeri, Palermo, Italy"
+    },
+    {
+      "id": "ugo-stephen-tontini-1919",
+      "name": "Ugo Stephen Tontini (1919-2008)",
+      "birth_name": "Ugo Stephen Tontini",
+      "married_names": [],
+      "also_known_as": [
+        "Ugo Tontina"
+      ],
+      "living": false,
+      "parents": [
+        "giuseppe-tontini-1890"
+      ],
+      "spouses": [
+        "eside-margaret-vagnini-1919"
+      ],
+      "children": [
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "places": [
+        "Derby, Connecticut"
+      ],
+      "sources": [
+        "src-ssdi-ugo-tontini",
+        "src-findagrave-eside-tontini",
+        "src-derby-marriage-ugo-eside-1940",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Sorted By Name Social Security Death Master File extract, accessed December 23, 2026, gives Ugo Stephen Tontini, born 28 September 1919, died 15 April 2008, last residence Derby, Connecticut.\n\nConfirmed: the Connecticut marriage index lists Ugo Tontina and Eside Vagnini, married 10 June 1940 in Derby, Connecticut. Source: https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743. The index spelling is Tontina. This is an index entry, not the certificate.\n\nConfirmed: Find a Grave memorial 233336716 for Eside Margaret Vagnini Tontini lists spouse Ugo Stephen Tontini (1919-2008), married 1940. Source: https://www.findagrave.com/memorial/233336716/eside_margaret-tontini, accessed December 23, 2026.\n\nFamily story, December 23, 2026: Nana said Ugo was a son of Giuseppe, and that Ugo had Joseph, Steve, and a daughter Francis. The records cited above do not name Ugo's parents. Joseph P. Tontini and Stephen Hugo Tontini are linked as likely children. Francis is linked from the family story only.",
+      "birth_date": "1919-09-28",
+      "death_date": "2008-04-15",
+      "death_place": "Derby, Connecticut"
+    },
+    {
+      "id": "walter-p-tontini-1915",
+      "name": "Walter P. Tontini (1915-1992)",
+      "birth_name": "Walter P. Tontini",
+      "married_names": [],
+      "also_known_as": [],
+      "living": false,
+      "parents": [
+        "giuseppe-tontini-1890"
+      ],
+      "spouses": [],
+      "children": [],
+      "places": [
+        "Italy",
+        "Derby, Connecticut"
+      ],
+      "sources": [
+        "src-ssdi-walter-tontini",
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "confirmed",
+      "summary": "Confirmed: the Sorted By Name extract, accessed December 23, 2026, gives Walter P. Tontini, born 8 December 1915 in Italy, died November 1992, last residence Derby, Connecticut. Source: https://sortedbyname.com/letter_t/tontini/index_2.html.\n\nConfirmed: the Social Security application names his father as JOSEPH TONTINI. Joseph is the American form of Giuseppe Tontini used on that application.\n\nLikely, unconfirmed spelling: the same application extract names his mother as IDA SONQEN. That spelling comes from the extract. Her maiden name is not confirmed, and no separate person page uses that spelling as a proved name.\n\nFamily story, December 23, 2026: Nana named Walter as a son of Giuseppe, alongside Ugo.",
+      "birth_date": "1915-12-08",
+      "birth_place": "Italy",
+      "death_date": "1992-11",
+      "death_place": "Derby, Connecticut"
     }
   ],
   "sources": [
@@ -2758,6 +2969,19 @@
       "summary": "The family called Elisa Noni. This is a family story, not a record."
     },
     {
+      "id": "src-derby-marriage-ugo-eside-1940",
+      "title": "Connecticut marriage index, Ugo Tontina and Eside Vagnini, Derby, 10 June 1940",
+      "type": "civil-record",
+      "date_covered": "1940-06-10",
+      "url": "https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743",
+      "people": [
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Connecticut Index of Marriages, 1897-2001, as published on Open Public Records and accessed December 23, 2026. The index lists groom Ugo Tontina and bride Eside Vagnini, married 10 June 1940 in Derby, Connecticut. The index spelling is Tontina. This is an index entry, not the marriage certificate."
+    },
+    {
       "id": "src-dna-match-leads",
       "title": "DNA match leads listed for a family call, December 10, 2026",
       "type": "dna-match",
@@ -2821,6 +3045,19 @@
       ],
       "confidence": "likely",
       "summary": "Memorial 177758544, opened. Birth unknown. Find a Grave shows death 23 July 1986 and burial at Saint Charles Cemetery, East Farmingdale, New York, Section 11, Row Q, Grave 204. No grave photo. The memorial says the death date is the interment date. A plot search returned only Delia Mariotti and Guido Mariotti in that grave. The burial record itself is likely. Nothing on the memorial says how Delia was related to Guido Mariotti. That relationship is unknown."
+    },
+    {
+      "id": "src-findagrave-eside-tontini",
+      "title": "Find a Grave memorial 233336716, Eside Margaret Vagnini Tontini, accessed December 23, 2026",
+      "type": "gravestone",
+      "date_covered": "2004-12-15",
+      "url": "https://www.findagrave.com/memorial/233336716/eside_margaret-tontini",
+      "people": [
+        "eside-margaret-vagnini-1919",
+        "ugo-stephen-tontini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Find a Grave memorial 233336716, accessed December 23, 2026. Eside Margaret Vagnini Tontini, born 3 October 1919, died 15 December 2004 in Derby, New Haven County, Connecticut, buried at Mount Saint Peter Cemetery, Derby, plot Sec J3. The memorial lists spouse Ugo Stephen Tontini (1919-2008), married 1940."
     },
     {
       "id": "src-findagrave-guido-mariotti-1990",
@@ -2994,6 +3231,18 @@
       "summary": "Joan Ripple said a Facebook profile is her father's first cousins. The profile is for Anna Borgese, who lives in and is from Misilmeri. Being Facebook friends does not prove the family link. Living people's profile URLs and personal details are not copied here."
     },
     {
+      "id": "src-kessler-giuseppe-birth-date",
+      "title": "Lisa Kessler Ancestry tree birth date for Giuseppe Tontini, noted December 22-23, 2026",
+      "type": "family-tree",
+      "date_covered": "2026-12-23",
+      "url": "",
+      "people": [
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "likely",
+      "summary": "Lisa Kessler's public Ancestry tree, already logged with the 26 cM DNA match, lists Giuseppe Tontini born 4 July 1890 in Pesaro/Fano, Marche, later of Derby, Connecticut. The tree stops at Giuseppe with unknown parents. The birth date matches the Social Security Death Master File extract. The birth place remains a tree statement until a civil birth act is opened. No public tree URL was recorded in the notes."
+    },
+    {
       "id": "src-mbl-thomas-borgese",
       "title": "Marine Biological Laboratory historical person page for Thomas Borgese",
       "type": "civil-record",
@@ -3094,6 +3343,26 @@
       "summary": "In-person oral history recorded by Dante Borgese with Gloria Borgese on December 22, 2026. Family stories stay marked as family story unless a record corroborates them."
     },
     {
+      "id": "src-nana-tontini-2026-12-23",
+      "title": "Nana oral history on the Tontini cousins, relayed by Dante Borgese, December 23, 2026",
+      "type": "interview",
+      "date_covered": "2026-12-23",
+      "url": "",
+      "people": [
+        "gloria-borgese",
+        "giuseppe-tontini-1890",
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919",
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini",
+        "montreal-tontini-cousin",
+        "theresa-ronga-clutz"
+      ],
+      "confidence": "family-story",
+      "summary": "Family story relayed by Dante Borgese from Nana, Gloria Borgese, on December 23, 2026. Nana said Giuseppe had sons Ugo and Walter, and that Ugo had Joseph, Steve, and a daughter Francis. She said she receives Christmas cards from Joseph and Francis. She also said a female first cousin of Enrico Mariotti and Giuseppe Tontini lived in Montreal with two sons, that Nana lost touch, and that the Connecticut Tontinis kept contact. The cousin's name was not given. On the same day, Nana confirmed Theresa Clutz from a Facebook photograph. These statements stay family story unless a record corroborates them."
+    },
+    {
       "id": "src-numident-thomas-borgese",
       "title": "Social Security NUMIDENT for Thomas Anthony Borgese",
       "type": "civil-record",
@@ -3144,6 +3413,18 @@
       "summary": "Born May 31, 1907, died August 28, 2010, Barnstable, Massachusetts. The Falmouth Enterprise issue date is August 31, 2010. Both dates stay: death day and publication day."
     },
     {
+      "id": "src-ssdi-giuseppe-tontini",
+      "title": "Social Security Death Master File extract for Giuseppe Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "1979-08",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_1.html",
+      "people": [
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract of the Social Security Death Master File, accessed December 23, 2026. The extract lists Giuseppe Tontini, born 4 July 1890, died August 1979, last residence Derby, Connecticut. The Social Security number is kept out of this public archive. The same birth date appears on Lisa Kessler's Ancestry tree for Giuseppe Tontini of Pesaro/Fano and Derby, Connecticut. That tree is a separate source and does not, by itself, prove the birth place."
+    },
+    {
       "id": "src-ssdi-paul-borgese",
       "title": "Social Security Death Index, Paul Borgese",
       "type": "civil-record",
@@ -3154,6 +3435,31 @@
       ],
       "confidence": "confirmed",
       "summary": "Born December 15, 1895, died January 1979, last residence zip 07601, Hackensack, New Jersey. The day of death is not given. The index does not name a wife or son. A sortedbyname.com transcription of the Death Master File gives the same birth and death month: https://sortedbyname.com/letter_b/borgese/index_6.html"
+    },
+    {
+      "id": "src-ssdi-ugo-tontini",
+      "title": "Social Security Death Master File extract for Ugo Stephen Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "2008-04-15",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_2.html",
+      "people": [
+        "ugo-stephen-tontini-1919"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract of the Social Security Death Master File, accessed December 23, 2026. Ugo Stephen Tontini was born 28 September 1919 and died 15 April 2008, last residence Derby, Connecticut. This extract, as recorded in the December 23 research notes, does not name his parents."
+    },
+    {
+      "id": "src-ssdi-walter-tontini",
+      "title": "Social Security Death Master File and application extract for Walter P. Tontini, Sorted By Name, accessed December 23, 2026",
+      "type": "civil-record",
+      "date_covered": "1992-11",
+      "url": "https://sortedbyname.com/letter_t/tontini/index_2.html",
+      "people": [
+        "walter-p-tontini-1915",
+        "giuseppe-tontini-1890"
+      ],
+      "confidence": "confirmed",
+      "summary": "Sorted By Name extract, accessed December 23, 2026. Walter P. Tontini was born 8 December 1915 in Italy and died November 1992, last residence Derby, Connecticut. The Social Security application names his father as JOSEPH TONTINI and his mother as IDA SONQEN. The mother's spelling is taken from the extract and is not confirmed as her maiden name."
     },
     {
       "id": "src-wwii-draft-john-saracco",
@@ -3411,6 +3717,21 @@
       "body": "On December 22, 2026, Nana said Elisa had two brothers and one sister, in birth order Guido, Elisa, Tersilla, and Raffaello. Census and vital records later support the same four children under the names Guido, Elisa, Tessie or Tersilla, and Ralph."
     },
     {
+      "id": "story-montreal-tontini-cousin",
+      "title": "The Montreal cousin Nana lost touch with",
+      "people": [
+        "gloria-borgese",
+        "enrico-mariotti-1878",
+        "giuseppe-tontini-1890",
+        "montreal-tontini-cousin"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana said a female first cousin of Enrico Mariotti and Giuseppe Tontini lived in Montreal with two sons. Nana lost touch with her. The Connecticut Tontinis kept contact. The cousin's name was not given. Alceo (Albert) Tontini of Montreal does not match this description."
+    },
+    {
       "id": "story-noni-wartime-letters",
       "title": "Noni's wartime letters from northern Italy",
       "people": [
@@ -3515,6 +3836,19 @@
       "body": "On December 5, 2026, Nana said the three sisters were two older and one younger than Giovanni. In the 2024 video she said one older sister and two younger. Same five children otherwise. Both versions stay."
     },
     {
+      "id": "story-theresa-clutz-facebook",
+      "title": "Nana recognized Theresa Clutz from a photograph",
+      "people": [
+        "gloria-borgese",
+        "theresa-ronga-clutz"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana confirmed Theresa Clutz from a Facebook photograph. This identifies the person Nana was shown. It does not add dates or contact details."
+    },
+    {
       "id": "story-thomas-borgese-nephew",
       "title": "Thomas Borgese of Hackensack",
       "people": [
@@ -3543,6 +3877,24 @@
       ],
       "confidence": "family-story",
       "body": "Nana said Tom was held back from full professor, later became full professor, and that a suit against the City University was heard by Judge Constance Baker Motley and won. The obituary confirms his Lehman College career. The lawsuit detail is a family story until a court record is attached. [Lawsuit](https://youtu.be/S3F1B7vPMyY?t=2220)."
+    },
+    {
+      "id": "story-tontini-christmas-cards",
+      "title": "Tontini cousins and the Christmas cards",
+      "people": [
+        "gloria-borgese",
+        "giuseppe-tontini-1890",
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919",
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
+      ],
+      "sources": [
+        "src-nana-tontini-2026-12-23"
+      ],
+      "confidence": "family-story",
+      "body": "Family story, December 23, 2026: Nana said Giuseppe Tontini had sons Ugo and Walter. She said Ugo had Joseph, Steve, and a daughter Francis, and that she receives Christmas cards from Joseph and Francis. The cards and the household list stay family story. Walter's Social Security application separately names his father as Joseph Tontini."
     },
     {
       "id": "story-verdi-1922-sailing",

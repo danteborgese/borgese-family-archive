@@ -1,6 +1,6 @@
 {
   "note": "Research leads are kept separate from confirmed tree facts. A lead is not a biography.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "leads": [
     {
       "id": "lead-maria-mariotti-tontini-sister",
@@ -9,11 +9,19 @@
       "confidence": "high",
       "person_ids": [
         "enrico-mariotti-1878",
-        "enrico-mariotti-sister"
+        "enrico-mariotti-sister",
+        "giuseppe-tontini-1890",
+        "walter-p-tontini-1915",
+        "ugo-stephen-tontini-1919",
+        "eside-margaret-vagnini-1919",
+        "joseph-p-tontini",
+        "stephen-hugo-tontini",
+        "francis-tontini"
       ],
       "places": [
         "Pesaro, Italy",
-        "Fano, Italy"
+        "Fano, Italy",
+        "Derby, Connecticut"
       ],
       "dna_matches": [
         {
@@ -28,11 +36,22 @@
         "The public Ballerini-Carboni Family Tree lists Maria Mariotti, born 14 March 1857 in Pesaro, died 14 March 1929, married to Stefano Tontini, mother of Giuseppe Tontini born 4 July 1890 in Fano, with a sibling listed as Eugenio Mariotti (1879-1939).",
         "The Eugenio Mariotti dates closely match Enrico Mariotti (1878-1939).",
         "Nana's 22 December 2026 family story says Enrico had a sister who married locally outside Pesaro.",
-        "Family story, 22 December 2026: when asked whether Enrico Mariotti's sister married Stefano Tontini, Nana replied, \"Interesting! Tontini is the name of my cousins in Ct. We may talk tomorrow.\" That reply strongly corroborates the Derby, Connecticut Giuseppe Tontini line and the Lisa Kessler 26 cM DNA match."
+        "Family story, 22 December 2026: when asked whether Enrico Mariotti's sister married Stefano Tontini, Nana replied, \"Interesting! Tontini is the name of my cousins in Ct. We may talk tomorrow.\" That reply strongly corroborates the Derby, Connecticut Giuseppe Tontini line and the Lisa Kessler 26 cM DNA match.",
+        "Confirmed, December 23, 2026: Social Security Death Master File extract via https://sortedbyname.com/letter_t/tontini/index_1.html lists Giuseppe Tontini, born 4 July 1890, died August 1979, last residence Derby, Connecticut. The birth date matches Lisa Kessler's Ancestry tree.",
+        "Confirmed, December 23, 2026: Walter P. Tontini, born 8 December 1915 in Italy, died November 1992, last residence Derby, Connecticut. His Social Security application names father JOSEPH TONTINI and mother IDA SONQEN. The mother's spelling is unconfirmed. https://sortedbyname.com/letter_t/tontini/index_2.html",
+        "Confirmed, December 23, 2026: Ugo Stephen Tontini, born 28 September 1919, died 15 April 2008, last residence Derby, Connecticut. Find a Grave memorial 233336716 lists him as spouse of Eside Margaret Vagnini Tontini, married 1940.",
+        "Confirmed, December 23, 2026: Connecticut marriage index lists Ugo Tontina and Eside Vagnini, married 10 June 1940 in Derby. https://www.open-public-records.com/marriage-records/connecticut/derby/ugo-tontina-and-eside-vagnini-1940-3098743",
+        "Confirmed, December 23, 2026: Eside Margaret Vagnini Tontini, born 3 October 1919, died 15 December 2004 in Derby, buried Mount Saint Peter Cemetery, Sec J3. https://www.findagrave.com/memorial/233336716/eside_margaret-tontini",
+        "Likely, December 23, 2026: Joseph P. Tontini and Stephen Hugo Tontini are linked in the research notes to Ugo and Eside. Living people, names only.",
+        "Family story, December 23, 2026: Nana said Giuseppe had sons Ugo and Walter, and that Ugo had Joseph, Steve, and daughter Francis. She receives Christmas cards from Joseph and Francis."
       ],
       "conflicts_or_caveats": [
         "There is a 21-year age gap between Maria Mariotti (about 1857) and Enrico Mariotti (about 1878).",
-        "The 1923 Giulio Cesare passenger manifest attached in that tree is for a Maria Tontini born about 1878, which is the wrong age for this candidate."
+        "The 1923 Giulio Cesare passenger manifest attached in that tree is for a Maria Tontini born about 1878, which is the wrong age for this candidate.",
+        "Giuseppe's Derby records confirm the Connecticut Tontini household. They do not name Maria Mariotti or Stefano Tontini as his parents.",
+        "Ugo's Social Security extract, marriage index, and Find a Grave spouse link do not name Giuseppe as Ugo's father. That parent link rests on Nana's December 23, 2026 family story.",
+        "IDA SONQEN is an extract spelling for Walter's mother. It is not treated as a confirmed maiden name.",
+        "Joe and Fran, named earlier as Mariotti-side cousins without surnames, are not merged with Joseph P. Tontini or Francis."
       ],
       "negative_search_log": [
         {
@@ -56,6 +75,10 @@
         {
           "date": "2026-12-22",
           "note": "Family story: Nana said Tontini is the name of her cousins in Connecticut and that they may talk tomorrow. This corroborates the Derby, CT Giuseppe Tontini / Lisa Kessler 26 cM match, and it is not yet a confirmed record."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Derby records confirm Giuseppe, Walter, Ugo, and Eside. The Maria Mariotti / Stefano Tontini parent link stays testing. Nana's Tontini cousin story is logged as family story."
         }
       ],
       "puzzle_pieces": [
@@ -82,6 +105,30 @@
           "where_to_look": "Ancestry / Ellis Island passenger lists",
           "what_it_proves": "This manifest is the wrong age for Maria Mariotti born 1857, so it does not support the lead.",
           "status": "found"
+        },
+        {
+          "what_to_look_for": "Social Security Death Master File extract for Giuseppe Tontini, born 4 July 1890",
+          "where_to_look": "https://sortedbyname.com/letter_t/tontini/index_1.html, accessed December 23, 2026",
+          "what_it_proves": "Giuseppe, also known as Joseph, died in August 1979 with last residence Derby, Connecticut. It does not name his parents.",
+          "status": "found"
+        },
+        {
+          "what_to_look_for": "Walter P. Tontini Social Security application naming his parents",
+          "where_to_look": "https://sortedbyname.com/letter_t/tontini/index_2.html, accessed December 23, 2026",
+          "what_it_proves": "Walter's father is named JOSEPH TONTINI. The mother's extract spelling IDA SONQEN remains unconfirmed.",
+          "status": "found"
+        },
+        {
+          "what_to_look_for": "Ugo Stephen Tontini and Eside Margaret Vagnini marriage and death records",
+          "where_to_look": "Derby marriage index, Find a Grave memorial 233336716, and the Sorted By Name extract",
+          "what_it_proves": "Ugo and Eside married in Derby on 10 June 1940. These records do not name Ugo's parents.",
+          "status": "found"
+        },
+        {
+          "what_to_look_for": "A record naming Giuseppe Tontini as Ugo Stephen Tontini's father",
+          "where_to_look": "Ugo's birth, marriage, or death record, or a Derby household record",
+          "what_it_proves": "Whether Nana's statement that Ugo was Giuseppe's son is corroborated.",
+          "status": "needed"
         }
       ]
     },
@@ -369,6 +416,91 @@
           "what_to_look_for": "Maria Della Costanza's later records as Marie Mariotti",
           "where_to_look": "1959 NYC death index, certificate 4399, already in the archive",
           "what_it_proves": "Maria died in 1959 as Marie Mariotti, so Enrico was not a widower free to remarry in 1930.",
+          "status": "found"
+        }
+      ]
+    },
+    {
+      "id": "lead-montreal-tontini-cousin",
+      "title": "Unnamed female first cousin in Montreal",
+      "status": "open",
+      "confidence": "low",
+      "person_ids": [
+        "enrico-mariotti-1878",
+        "giuseppe-tontini-1890",
+        "montreal-tontini-cousin"
+      ],
+      "places": [
+        "Montreal"
+      ],
+      "dna_matches": [],
+      "supporting_evidence": [
+        "Family story, December 23, 2026: Nana said a female first cousin of Enrico Mariotti and Giuseppe Tontini lived in Montreal with two sons. Nana lost touch. The Connecticut Tontinis kept contact. The cousin's name was not given."
+      ],
+      "conflicts_or_caveats": [
+        "No name, dates, or records were given for this cousin.",
+        "The story calls her a first cousin of both Enrico and Giuseppe. That wording is family story and is not drawn as a parent link."
+      ],
+      "negative_search_log": [
+        {
+          "date": "2026-12-23",
+          "source_checked": "Alceo (Albert) Tontini (1920-2015) of Montreal",
+          "outcome": "Ruled out for this description. Alceo was male, and the children named for him were Howard, Silvana, and Jo-Anne. He is not the female cousin with two sons."
+        }
+      ],
+      "needs_family_input": true,
+      "family_question": "Does anyone remember the name of the female cousin in Montreal, or the names of her two sons?",
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "note": "Lead opened from Nana's family story. Alceo Tontini was tested against the description and ruled out."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "The Montreal cousin's name and her two sons",
+          "where_to_look": "Family memory, Christmas correspondence, and Connecticut Tontini relatives",
+          "what_it_proves": "Who the cousin was, and how she was related to Enrico Mariotti and Giuseppe Tontini.",
+          "status": "needed"
+        },
+        {
+          "what_to_look_for": "Alceo (Albert) Tontini of Montreal as the cousin Nana described",
+          "where_to_look": "December 23, 2026 research notes",
+          "what_it_proves": "Alceo does not match. He was male, and the children named were Howard, Silvana, and Jo-Anne.",
+          "status": "found"
+        }
+      ]
+    },
+    {
+      "id": "lead-theresa-clutz-facebook",
+      "title": "Theresa Clutz identified by Nana from a Facebook photograph",
+      "status": "confirmed",
+      "confidence": "medium",
+      "person_ids": [
+        "theresa-ronga-clutz",
+        "gloria-borgese"
+      ],
+      "places": [],
+      "dna_matches": [],
+      "supporting_evidence": [
+        "Family story, December 23, 2026: Nana confirmed Theresa Clutz from a Facebook photograph. This is a Saracco-branch identification, separate from the Tontini lead."
+      ],
+      "conflicts_or_caveats": [
+        "The photograph URL was not recorded in the notes. Living person: name and family links only."
+      ],
+      "negative_search_log": [],
+      "needs_family_input": false,
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "note": "Nana confirmed Theresa Clutz from a Facebook photograph."
+        }
+      ],
+      "puzzle_pieces": [
+        {
+          "what_to_look_for": "Nana's identification of Theresa Clutz",
+          "where_to_look": "Facebook photograph shown to Nana on December 23, 2026",
+          "what_it_proves": "Nana recognized Theresa Clutz. The photograph itself is not stored in this archive.",
           "status": "found"
         }
       ]

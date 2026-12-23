@@ -274,7 +274,8 @@ function generationMap() {
 
 function fitTree(layout, wrap) {
   const rect = wrap.getBoundingClientRect();
-  const scale = Math.min((rect.width - 36) / layout.width, (rect.height - 36) / layout.height, 1);
+  const fitHeight = layout.fitHeight || layout.height;
+  const scale = Math.min((rect.width - 36) / layout.width, (rect.height - 36) / fitHeight, 1);
   const x = (rect.width - layout.width * scale) / 2;
   const y = Math.max(12, (rect.height - layout.height * scale) / 2 - 10);
   return { x, y, k: Math.max(0.22, scale) };
@@ -345,6 +346,7 @@ function renderFan(stage) {
 
   stage.innerHTML = `
     <section class="view fan-wrap" id="fan-wrap">
+      <p class="fan-note">The fan shows direct ancestors. The Tontini cousin branch is on the Tree view, and it is not drawn as a proved line from Enrico Mariotti.</p>
       <svg class="fan-svg" viewBox="0 0 ${size} ${size}" id="fan-svg">
         <g id="fan-pan" transform="translate(${state.fan.x} ${state.fan.y}) scale(${state.fan.k})">${slices}</g>
       </svg>
@@ -420,7 +422,7 @@ function renderArtifacts(stage) {
   const kinds = [...new Set(state.archive.artifacts.map((a) => a.kind))];
   const filters = `
     <div class="filters">
-      ${["all", "borgese", "farinella", "saracco", "mariotti"].map((b) => `<button class="chip ${b === "all" ? "" : b}" data-filter="branch" data-value="${b}" aria-pressed="${state.filters.branch === b}">${b === "all" ? "All branches" : state.archive.branches[b].label}</button>`).join("")}
+      ${["all", "borgese", "farinella", "saracco", "mariotti", "tontini"].map((b) => `<button class="chip ${b === "all" ? "" : b}" data-filter="branch" data-value="${b}" aria-pressed="${state.filters.branch === b}">${b === "all" ? "All branches" : state.archive.branches[b].label}</button>`).join("")}
       <select data-filter="person">
         <option value="all">All people</option>
         ${people.map((p) => `<option value="${p.id}" ${state.filters.person === p.id ? "selected" : ""}>${shortName(p)}</option>`).join("")}
@@ -558,6 +560,7 @@ function renderSummary(stage) {
       ${chapter("Farinella", ["francesco-farinella", "rosa-leone", "josephine-farinella-1904", "peter-farinella-1907", "anthony-farinella", "charlie-farinella"])}
       ${chapter("Saracco", ["angelo-saracco", "palmerina-soave", "saracco-sister-oldest", "pierino-saracco", "pasqualina-saracco", "giovanni-saracco-1903", "dina-saracco"])}
       ${chapter("Mariotti", ["lucia-cherry", "maria-della-costanza", "enrico-mariotti-1878", "guido-mariotti-1904", "elisa-mariotti-1907", "tersilla-mariotti", "raphael-mariotti-1911"])}
+      ${chapter("Tontini cousin branch", ["giuseppe-tontini-1890", "walter-p-tontini-1915", "ugo-stephen-tontini-1919", "eside-margaret-vagnini-1919", "joseph-p-tontini", "stephen-hugo-tontini", "francis-tontini"])}
       <h2>Open Research Leads</h2>
       <p>These leads are kept separate from confirmed tree facts. A lead is not a biography.</p>
       ${leads().map((lead) => renderLeadCard(lead)).join("")}

@@ -18,6 +18,7 @@ const EXCLUDE = new Set([
   "joe-cousin",
   "fran-cousin",
   "jesse",
+  "montreal-tontini-cousin",
 ]);
 
 const DIRECT = new Set([
@@ -51,6 +52,7 @@ const MARRIAGE_YEAR = {
   "giovanni-saracco-1903|elisa-mariotti-1907": "1925",
   "thomas-borgese-1929|gloria-borgese": "1958",
   "tersilla-mariotti|giovanni-alerot": "1934",
+  "eside-margaret-vagnini-1919|ugo-stephen-tontini-1919": "1940",
 };
 
 function cardName(person) {
@@ -59,6 +61,7 @@ function cardName(person) {
   if (person.id === "borgese-brother-of-paul") return "Paolo's brother";
   if (person.id === "paul-sibling-unknown") return "Unnamed sibling";
   if (person.id === "saracco-sister-oldest") return "Saracco sister";
+  if (person.id === "eside-margaret-vagnini-1919") return "Eside Tontini";
   if (person.married_names?.length && person.birth_name) return person.birth_name;
   return person.name.replace(/\s*\([^)]*\)\s*$/, "");
 }
@@ -79,31 +82,32 @@ export function layoutTraditionalTree(people) {
   const links = [];
   const placed = new Set();
 
-  function addPerson(id, x, y) {
+  function addPerson(id, x, y, w = CARD_W) {
     const person = byId[id];
     if (!person || EXCLUDE.has(id) || placed.has(id)) return null;
     placed.add(id);
-    const node = { id, person, x, y, w: CARD_W, h: CARD_H, direct: DIRECT.has(id) };
+    const node = { id, person, x, y, w, h: CARD_H, direct: DIRECT.has(id) };
     nodes.push(node);
     return node;
   }
 
-  function addCouple(leftId, rightId, x, y, year) {
-    const left = addPerson(leftId, x, y);
-    const right = rightId ? addPerson(rightId, x + CARD_W + COUPLE_GAP, y) : null;
+  function addCouple(leftId, rightId, x, y, year, cardW = CARD_W, gap = COUPLE_GAP) {
+    const left = addPerson(leftId, x, y, cardW);
+    const right = rightId ? addPerson(rightId, x + cardW + gap, y, cardW) : null;
     if (left && right) {
       const key = [leftId, rightId].sort().join("|");
       links.push({
         type: "marriage",
-        x1: left.x + CARD_W,
+        x1: left.x + cardW,
         y1: y + CARD_H / 2,
         x2: right.x,
         y2: y + CARD_H / 2,
         label: year || MARRIAGE_YEAR[key] || MARRIAGE_YEAR[[rightId, leftId].sort().join("|")] || "",
+        labelY: gap > COUPLE_GAP ? y - 16 : y + CARD_H / 2 - 8,
       });
     }
-    const mid = right ? (left.x + CARD_W + right.x) / 2 : left ? left.x + CARD_W / 2 : x;
-    return { left, right, mid, width: right ? CARD_W * 2 + COUPLE_GAP : CARD_W };
+    const mid = right ? (left.x + cardW + right.x) / 2 : left ? left.x + cardW / 2 : x;
+    return { left, right, mid, width: right ? cardW * 2 + gap : cardW };
   }
 
   function dropToChildren(parentMid, parentY, children) {
@@ -195,9 +199,28 @@ export function layoutTraditionalTree(people) {
   const dante = addCouple("dante-borgese", null, 1720, ROW[4]);
   dropToChildren(andrew.mid, ROW[3], [gio, dante]);
 
+  // Tontini cousin branch. Drawn apart from Enrico Mariotti.
+  // The Maria Mariotti / Stefano Tontini parent link is still a lead.
+  const tontiniY = 740;
+  const tontiniChildY = 870;
+  const tontiniGrandY = 1000;
+  const tontiniW = 168;
+  const giuseppe = addCouple("giuseppe-tontini-1890", null, 1960, tontiniY, "", tontiniW);
+  const walter = addCouple("walter-p-tontini-1915", null, 1960, tontiniChildY, "", tontiniW);
+  const ugoEside = addCouple("ugo-stephen-tontini-1919", "eside-margaret-vagnini-1919", 2160, tontiniChildY, "1940", tontiniW, 44);
+  const josephT = addCouple("joseph-p-tontini", null, 2080, tontiniGrandY, "", tontiniW);
+  const stephenT = addCouple("stephen-hugo-tontini", null, 2264, tontiniGrandY, "", tontiniW);
+  const francisT = addCouple("francis-tontini", null, 2448, tontiniGrandY, "", tontiniW);
+  if (giuseppe) dropToChildren(giuseppe.mid, tontiniY, [walter, ugoEside].filter(Boolean));
+  if (ugoEside) dropToChildren(ugoEside.mid, tontiniChildY, [josephT, stephenT, francisT].filter(Boolean));
+
   const width = 3480;
-  const height = 620;
-  return { nodes, links, width, height, placed };
+  const height = 1070;
+  const labels = [
+    { x: 1960, y: 692, text: "Tontini cousin branch", kind: "title" },
+    { x: 1960, y: 714, text: "Not linked to Enrico Mariotti. Walter's father is on his Social Security application. Ugo as Giuseppe's son is Nana's family story.", kind: "note" },
+  ];
+  return { nodes, links, width, height, placed, labels, fitHeight: 620 };
 }
 
 export function renderTraditionalTreeSvg(layout, helpers) {
@@ -218,14 +241,27 @@ export function renderTraditionalTreeSvg(layout, helpers) {
       const midX = (link.x1 + link.x2) / 2;
       return `
         <line class="tree-marriage" x1="${link.x1}" y1="${link.y1}" x2="${link.x2}" y2="${link.y2}"></line>
-        <circle class="tree-marriage-dot" cx="${midX}" cy="${link.y1}" r="3.2"></circle>
-        ${link.label ? `<text class="tree-marriage-year" x="${midX}" y="${link.y1 - 8}" text-anchor="middle">${link.label}</text>` : ""}`;
+        <circle class="tree-marriage-dot" cx="${midX}" cy="${link.y1}" r="3.2"></circle>`;
     }
     return `<line class="tree-line" x1="${link.x1}" y1="${link.y1}" x2="${link.x2}" y2="${link.y2}"></line>`;
   }).join("");
 
+  const marriageYears = layout.links.filter((link) => link.type === "marriage" && link.label).map((link) => {
+    const midX = (link.x1 + link.x2) / 2;
+    const labelY = link.labelY ?? link.y1 - 8;
+    return `<rect class="tree-marriage-year-bg" x="${midX - 16}" y="${labelY - 11}" width="32" height="14"></rect>
+      <text class="tree-marriage-year" x="${midX}" y="${labelY}" text-anchor="middle">${link.label}</text>`;
+  }).join("");
+
+  const labels = (layout.labels || []).map((label) => {
+    const cls = label.kind === "title" ? "tree-branch-label" : "tree-branch-note";
+    return `<text class="${cls}" x="${label.x}" y="${label.y}">${escapeXml(label.text)}</text>`;
+  }).join("");
+
   return `<svg class="traditional-tree" width="${layout.width}" height="${layout.height}" viewBox="0 0 ${layout.width} ${layout.height}">
+    <g class="tree-labels">${labels}</g>
     <g class="tree-links">${lines}</g>
+    <g class="tree-marriage-years">${marriageYears}</g>
     <g class="tree-cards">${cards}</g>
   </svg>`;
 }

@@ -274,6 +274,27 @@ a { color: inherit; }
   font-size: 11px;
   fill: #7a7166;
 }
+.tree-marriage-year-bg { fill: #F7F4EE; }
+.tree-branch-label {
+  font-family: var(--serif);
+  font-size: 18px;
+  fill: #3f3a34;
+}
+.tree-branch-note {
+  font-family: var(--sans);
+  font-size: 13px;
+  fill: #6b645c;
+}
+.fan-note {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 10px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  z-index: 2;
+}
 .tree-card { cursor: pointer; }
 .tree-card text { pointer-events: none; }
 .tree-card { overflow: hidden; }
