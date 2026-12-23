@@ -256,8 +256,61 @@ a { color: inherit; }
 .puzzle-head { display: flex; gap: 0.45rem; align-items: flex-start; }
 .tree-pan {
   transform-origin: 0 0;
-  padding: 1.4rem 1.4rem 7rem;
-  min-width: max-content;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.traditional-wrap { background: #F7F4EE; }
+.traditional-tree { display: block; overflow: visible; }
+.tree-line, .tree-marriage {
+  stroke: #C8BEB0;
+  stroke-width: 2.2;
+  fill: none;
+}
+.tree-marriage { stroke: #B5A998; }
+.tree-marriage-dot { fill: #B5A998; }
+.tree-marriage-year {
+  font-family: var(--sans);
+  font-size: 11px;
+  fill: #7a7166;
+}
+.tree-card { cursor: pointer; }
+.tree-card text { pointer-events: none; }
+.tree-card { overflow: hidden; }
+.tree-card rect {
+  fill: #fffdf8;
+  stroke: #ddd2c0;
+  stroke-width: 1;
+}
+.tree-card.direct rect {
+  stroke: #8d8173;
+  stroke-width: 1.4;
+}
+.tree-card.collateral rect { fill: #fbf8f2; }
+.tree-card-name {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 13px;
+  fill: #1c1917;
+}
+.tree-card-years {
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  font-size: 11px;
+  fill: #57534e;
+}
+.unlinked-drawer {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 4;
+  background: #fffdf8;
+  border: 1px solid #ddd2c0;
+  border-radius: 12px;
+  padding: 0.45rem 0.7rem;
+  max-width: 280px;
+}
+.unlinked-drawer summary {
+  cursor: pointer;
+  font-size: 0.85rem;
 }
 .gen-row { margin-bottom: 1.4rem; }
 .gen-label {

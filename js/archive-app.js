@@ -1,3 +1,5 @@
+import { layoutTraditionalTree, renderTraditionalTreeSvg, unlinkedPeople, cardName, cardYears } from "./traditional-tree.js";
+
 const VIEWS = ["tree", "artifacts", "timeline", "places", "summary"];
 const BASE = new URL(".", window.location.href);
 
@@ -7,6 +9,7 @@ const state = {
   rootId: "dante-borgese",
   fan: { x: 0, y: 0, k: 1 },
   treeMode: "tree",
+  treeFit: null,
   artifactsMode: "gallery",
   timelineMode: "stories",
   filters: { branch: "all", person: "all", kind: "all" },
@@ -269,56 +272,38 @@ function generationMap() {
   return gen;
 }
 
-function treeNode(person) {
-  const years = person.living ? "" : yearsLabel(person);
-  return `<button type="button" class="tree-node ${person.branch || ""}" data-person="${person.id}" tabindex="0">
-    <strong>${person.name.replace(/\s*\([^)]*\)\s*$/, "")}</strong>
-    ${years ? `<span>${years}</span>` : ""}
-  </button>`;
+function fitTree(layout, wrap) {
+  const rect = wrap.getBoundingClientRect();
+  const scale = Math.min((rect.width - 36) / layout.width, (rect.height - 36) / layout.height, 1);
+  const x = (rect.width - layout.width * scale) / 2;
+  const y = Math.max(12, (rect.height - layout.height * scale) / 2 - 10);
+  return { x, y, k: Math.max(0.22, scale) };
 }
 
 function renderTree(stage) {
-  const byId = peopleById();
-  const gen = generationMap();
-  const maxGen = Math.max(...Object.values(gen), 0);
-  const rows = [];
-  for (let g = 0; g <= maxGen; g += 1) {
-    const people = state.archive.people.filter((person) => gen[person.id] === g);
-    const groups = [];
-    const used = new Set();
-    people.forEach((person) => {
-      if (used.has(person.id)) return;
-      const parentKey = (person.parents || []).slice().sort().join("|") || `solo-${person.id}`;
-      const siblings = people.filter((other) => ((other.parents || []).slice().sort().join("|") || `solo-${other.id}`) === parentKey);
-      const order = (byId[person.parents?.[0]]?.children || []);
-      siblings.sort((a, b) => {
-        const ai = order.indexOf(a.id);
-        const bi = order.indexOf(b.id);
-        return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
-      });
-      siblings.forEach((sib) => used.add(sib.id));
-      const parents = (person.parents || []).map((pid) => byId[pid]).filter(Boolean);
-      groups.push({ parents, siblings });
-    });
-    rows.push(`
-      <section class="gen-row">
-        <p class="gen-label">Generation ${g + 1}</p>
-        <div class="gen-groups">
-          ${groups.map((group) => `
-            <div class="family-group">
-              ${group.parents.length ? `<p class="quiet">${group.parents.map((parent) => parent.name.replace(/\s*\([^)]*\)\s*$/, "")).join(" + ")}</p>` : `<p class="quiet">No parents named yet</p>`}
-              <div class="sib-row">${group.siblings.map(treeNode).join("")}</div>
-            </div>`).join("")}
-        </div>
-      </section>`);
-  }
+  const layout = layoutTraditionalTree(state.archive.people);
+  const candidates = unlinkedPeople(state.archive.people);
   stage.innerHTML = `
-    <section class="view fan-wrap" id="tree-wrap">
-      <div class="tree-pan" id="tree-pan" style="transform:translate(${state.fan.x}px, ${state.fan.y}px) scale(${state.fan.k})">
-        ${rows.join("")}
+    <section class="view fan-wrap traditional-wrap" id="tree-wrap">
+      <div class="tree-pan" id="tree-pan">
+        ${renderTraditionalTreeSvg(layout, { cardName, cardYears })}
       </div>
+      <details class="unlinked-drawer">
+        <summary>Unlinked candidates</summary>
+        <div class="person-pills">
+          ${candidates.map((person) => `<button type="button" data-person="${person.id}">${person.name}</button>`).join("")}
+        </div>
+      </details>
     </section>`;
-  bindPanZoom($("#tree-wrap"), $("#tree-pan"));
+  const wrap = $("#tree-wrap");
+  const pan = $("#tree-pan");
+  if (!state.treeFit) state.treeFit = fitTree(layout, wrap);
+  if (state.fan.k === 1 && state.fan.x === 0 && state.fan.y === 0) state.fan = { ...state.treeFit };
+  pan.style.transform = `translate(${state.fan.x}px, ${state.fan.y}px) scale(${state.fan.k})`;
+  bindPanZoom(wrap, pan);
+  wrap.querySelectorAll(".unlinked-drawer [data-person]").forEach((btn) => {
+    btn.addEventListener("click", () => openPerson(btn.dataset.person));
+  });
 }
 
 function renderFan(stage) {
@@ -768,10 +753,13 @@ function bindChrome() {
     if (act === "mode-tree" || act === "mode-fan") {
       state.treeMode = act === "mode-fan" ? "fan" : "tree";
       state.fan = { x: 0, y: 0, k: 1 };
+      state.treeFit = null;
     }
     if (act === "zoom-in") state.fan.k = Math.min(2.8, state.fan.k + 0.15);
     if (act === "zoom-out") state.fan.k = Math.max(0.45, state.fan.k - 0.15);
-    if (act === "zoom-reset") state.fan = { x: 0, y: 0, k: 1 };
+    if (act === "zoom-reset") {
+      state.fan = state.treeMode === "tree" && state.treeFit ? { ...state.treeFit } : { x: 0, y: 0, k: 1 };
+    }
     if (act === "gallery" || act === "index") state.artifactsMode = act;
     if (act === "stories" || act === "all") state.timelineMode = act;
     if (act === "fit-map" && state.map) state.map.fitBounds(state.archive.places.filter((p) => p.name !== "Palermo" && p.name !== "Italy").map((p) => [p.lat, p.lng]), { padding: [40, 40] });
